@@ -1,0 +1,3127 @@
+{
+  "metadata": {
+    "model_bert": "cahya/bert-base-indonesian-NER",
+    "spacy_pipeline": [
+      "sentencizer",
+      "indobert_ner",
+      "domain_ner"
+    ],
+    "domain_labels": [
+      "BANK_SAMPAH",
+      "KECAMATAN",
+      "KOTA",
+      "JENIS_PLASTIK",
+      "KODE_RESIN",
+      "PROSES_DAUR_ULANG",
+      "BENDA_PLASTIK",
+      "ORGANISASI"
+    ],
+    "total_artikel": 12,
+    "total_segmen": 24
+  },
+  "artikel": [
+    {
+      "id_artikel": "ART001",
+      "judul": "Ahli: Daur ulang solusi persoalan sampah plastik di kota besar",
+      "sumber": "ANTARA",
+      "tanggal_publikasi": "2020",
+      "url": "https://www.antaranews.com/berita/1687234/ahli-daur-ulang-solusi-persoalan-sampah-plastik-di-kota-besar?page=1",
+      "topik": "Klasifikasi resin dan sinonim",
+      "target_pengujian": "NER; ER",
+      "catatan_validasi": "Teks halaman artikel; klasifikasi Other bukan daftar lengkap seluruh bahan kode 7.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Kode 7 untuk OTHER. Ada empat jenis plastik yang termasuk dalam kategori ini, yaitu styrene acrylonitrile (SAN), acrylonitrile butadiene styrene (ABS), polycarbonate (PC) dan nylon).",
+          "sentences": [
+            "Kode 7 untuk OTHER.",
+            "Ada empat jenis plastik yang termasuk dalam kategori ini, yaitu styrene acrylonitrile (SAN), acrylonitrile butadiene styrene (ABS), polycarbonate (PC) dan nylon)."
+          ],
+          "token_count": 37,
+          "bert_baseline_ents": [
+            {
+              "text": "Kode 7",
+              "word": "kode 7",
+              "label": "PRD",
+              "score": 0.7183,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "text": "OTHER",
+              "word": "other",
+              "label": "PRD",
+              "score": 0.562,
+              "start": 13,
+              "end": 18
+            },
+            {
+              "text": "empat",
+              "word": "empat",
+              "label": "CRD",
+              "score": 0.9383,
+              "start": 24,
+              "end": 29
+            },
+            {
+              "text": "plastik",
+              "word": "plastik",
+              "label": "PRD",
+              "score": 0.549,
+              "start": 36,
+              "end": 43
+            },
+            {
+              "text": "styrene acrylonitrile",
+              "word": "styrene acrylonitrile",
+              "label": "PRD",
+              "score": 0.9843,
+              "start": 84,
+              "end": 105
+            },
+            {
+              "text": "SAN",
+              "word": "san",
+              "label": "PRD",
+              "score": 0.8522,
+              "start": 107,
+              "end": 110
+            },
+            {
+              "text": "acrylonitrile butadiene styrene",
+              "word": "acrylonitrile butadiene styrene",
+              "label": "PRD",
+              "score": 0.9699,
+              "start": 113,
+              "end": 144
+            },
+            {
+              "text": "ABS",
+              "word": "abs",
+              "label": "PRD",
+              "score": 0.4975,
+              "start": 146,
+              "end": 149
+            },
+            {
+              "text": "polycarbonate",
+              "word": "polycarbonate",
+              "label": "PRD",
+              "score": 0.9661,
+              "start": 152,
+              "end": 165
+            },
+            {
+              "text": "PC",
+              "word": "pc",
+              "label": "PRD",
+              "score": 0.8989,
+              "start": 167,
+              "end": 169
+            },
+            {
+              "text": "nylon",
+              "word": "nylon",
+              "label": "PRD",
+              "score": 0.9144,
+              "start": 175,
+              "end": 180
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "Kode 7",
+              "label": "KODE_RESIN",
+              "start_char": 0,
+              "end_char": 6
+            },
+            {
+              "text": "OTHER",
+              "label": "JENIS_PLASTIK",
+              "start_char": 13,
+              "end_char": 18
+            },
+            {
+              "text": "styrene acrylonitrile",
+              "label": "JENIS_PLASTIK",
+              "start_char": 84,
+              "end_char": 105
+            },
+            {
+              "text": "SAN",
+              "label": "JENIS_PLASTIK",
+              "start_char": 107,
+              "end_char": 110
+            },
+            {
+              "text": "acrylonitrile butadiene styrene",
+              "label": "JENIS_PLASTIK",
+              "start_char": 113,
+              "end_char": 144
+            },
+            {
+              "text": "ABS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 146,
+              "end_char": 149
+            },
+            {
+              "text": "polycarbonate",
+              "label": "JENIS_PLASTIK",
+              "start_char": 152,
+              "end_char": 165
+            },
+            {
+              "text": "PC",
+              "label": "JENIS_PLASTIK",
+              "start_char": 167,
+              "end_char": 169
+            },
+            {
+              "text": "nylon",
+              "label": "JENIS_PLASTIK",
+              "start_char": 175,
+              "end_char": 180
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "Kode 7",
+              "label": "KODE_RESIN",
+              "start_char": 0,
+              "end_char": 6,
+              "start_tok": 0,
+              "end_tok": 2,
+              "sources": [
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "OTHER",
+              "label": "JENIS_PLASTIK",
+              "start_char": 13,
+              "end_char": 18,
+              "start_tok": 3,
+              "end_tok": 4,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "styrene acrylonitrile",
+              "label": "JENIS_PLASTIK",
+              "start_char": 84,
+              "end_char": 105,
+              "start_tok": 16,
+              "end_tok": 18,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.9843
+            },
+            {
+              "text": "SAN",
+              "label": "JENIS_PLASTIK",
+              "start_char": 107,
+              "end_char": 110,
+              "start_tok": 19,
+              "end_tok": 20,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "acrylonitrile butadiene styrene",
+              "label": "JENIS_PLASTIK",
+              "start_char": 113,
+              "end_char": 144,
+              "start_tok": 22,
+              "end_tok": 25,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.9699
+            },
+            {
+              "text": "ABS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 146,
+              "end_char": 149,
+              "start_tok": 26,
+              "end_tok": 27,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "polycarbonate",
+              "label": "JENIS_PLASTIK",
+              "start_char": 152,
+              "end_char": 165,
+              "start_tok": 29,
+              "end_tok": 30,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.9661
+            },
+            {
+              "text": "PC",
+              "label": "JENIS_PLASTIK",
+              "start_char": 167,
+              "end_char": 169,
+              "start_tok": 31,
+              "end_tok": 32,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "nylon",
+              "label": "JENIS_PLASTIK",
+              "start_char": 175,
+              "end_char": 180,
+              "start_tok": 34,
+              "end_tok": 35,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.9144
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "PET juga dikenal sebagai PETE atau polyethylene terephthalate. HDPE memiliki sebutan PE-HD, PVC dapat ditulis V, sedangkan LDPE disebut pula PE-LD. Kode resin 5 merupakan PP dan kode 6 merupakan PS. Kategori Other mencakup antara lain PC, SAN, ABS, dan nilon.",
+          "sentences": [
+            "PET juga dikenal sebagai PETE atau polyethylene terephthalate.",
+            "HDPE memiliki sebutan PE-HD, PVC dapat ditulis V, sedangkan LDPE disebut pula PE-LD.",
+            "Kode resin 5 merupakan PP dan kode 6 merupakan PS.",
+            "Kategori Other mencakup antara lain PC, SAN, ABS, dan nilon."
+          ],
+          "token_count": 54,
+          "bert_baseline_ents": [
+            {
+              "text": "PET",
+              "word": "pet",
+              "label": "PRD",
+              "score": 0.7788,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "text": "PETE",
+              "word": "pete",
+              "label": "PRD",
+              "score": 0.898,
+              "start": 25,
+              "end": 29
+            },
+            {
+              "text": "polyethylene terephthalate",
+              "word": "polyethylene terephthalate",
+              "label": "PRD",
+              "score": 0.8734,
+              "start": 35,
+              "end": 61
+            },
+            {
+              "text": "HDPE",
+              "word": "hdpe",
+              "label": "PRD",
+              "score": 0.9543,
+              "start": 63,
+              "end": 67
+            },
+            {
+              "text": "PE-HD",
+              "word": "pe - hd",
+              "label": "PRD",
+              "score": 0.9215,
+              "start": 85,
+              "end": 90
+            },
+            {
+              "text": "PVC",
+              "word": "pvc",
+              "label": "PRD",
+              "score": 0.9382,
+              "start": 92,
+              "end": 95
+            },
+            {
+              "text": "V",
+              "word": "v",
+              "label": "PRD",
+              "score": 0.852,
+              "start": 110,
+              "end": 111
+            },
+            {
+              "text": "LDPE",
+              "word": "ldpe",
+              "label": "PRD",
+              "score": 0.9528,
+              "start": 123,
+              "end": 127
+            },
+            {
+              "text": "PE-LD",
+              "word": "pe - ld",
+              "label": "PRD",
+              "score": 0.8961,
+              "start": 141,
+              "end": 146
+            },
+            {
+              "text": "Kode resin 5",
+              "word": "kode resin 5",
+              "label": "PRD",
+              "score": 0.7027,
+              "start": 148,
+              "end": 160
+            },
+            {
+              "text": "PP",
+              "word": "pp",
+              "label": "PRD",
+              "score": 0.6943,
+              "start": 171,
+              "end": 173
+            },
+            {
+              "text": "6",
+              "word": "6",
+              "label": "CRD",
+              "score": 0.5638,
+              "start": 183,
+              "end": 184
+            },
+            {
+              "text": "PS",
+              "word": "ps",
+              "label": "PRD",
+              "score": 0.8227,
+              "start": 195,
+              "end": 197
+            },
+            {
+              "text": "PC",
+              "word": "pc",
+              "label": "PRD",
+              "score": 0.9117,
+              "start": 235,
+              "end": 237
+            },
+            {
+              "text": "SAN",
+              "word": "san",
+              "label": "PRD",
+              "score": 0.7475,
+              "start": 239,
+              "end": 242
+            },
+            {
+              "text": "ABS",
+              "word": "abs",
+              "label": "PRD",
+              "score": 0.7498,
+              "start": 244,
+              "end": 247
+            },
+            {
+              "text": "nilon",
+              "word": "nilon",
+              "label": "PRD",
+              "score": 0.634,
+              "start": 253,
+              "end": 258
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 0,
+              "end_char": 3
+            },
+            {
+              "text": "PETE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 25,
+              "end_char": 29
+            },
+            {
+              "text": "polyethylene terephthalate",
+              "label": "JENIS_PLASTIK",
+              "start_char": 35,
+              "end_char": 61
+            },
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 63,
+              "end_char": 67
+            },
+            {
+              "text": "PE-HD",
+              "label": "JENIS_PLASTIK",
+              "start_char": 85,
+              "end_char": 90
+            },
+            {
+              "text": "PVC",
+              "label": "JENIS_PLASTIK",
+              "start_char": 92,
+              "end_char": 95
+            },
+            {
+              "text": "V",
+              "label": "JENIS_PLASTIK",
+              "start_char": 110,
+              "end_char": 111
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 123,
+              "end_char": 127
+            },
+            {
+              "text": "PE-LD",
+              "label": "JENIS_PLASTIK",
+              "start_char": 141,
+              "end_char": 146
+            },
+            {
+              "text": "Kode resin 5",
+              "label": "KODE_RESIN",
+              "start_char": 148,
+              "end_char": 160
+            },
+            {
+              "text": "PP",
+              "label": "JENIS_PLASTIK",
+              "start_char": 171,
+              "end_char": 173
+            },
+            {
+              "text": "kode 6",
+              "label": "KODE_RESIN",
+              "start_char": 178,
+              "end_char": 184
+            },
+            {
+              "text": "PS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 195,
+              "end_char": 197
+            },
+            {
+              "text": "Other",
+              "label": "JENIS_PLASTIK",
+              "start_char": 208,
+              "end_char": 213
+            },
+            {
+              "text": "PC",
+              "label": "JENIS_PLASTIK",
+              "start_char": 235,
+              "end_char": 237
+            },
+            {
+              "text": "SAN",
+              "label": "JENIS_PLASTIK",
+              "start_char": 239,
+              "end_char": 242
+            },
+            {
+              "text": "ABS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 244,
+              "end_char": 247
+            },
+            {
+              "text": "nilon",
+              "label": "JENIS_PLASTIK",
+              "start_char": 253,
+              "end_char": 258
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 0,
+              "end_char": 3,
+              "start_tok": 0,
+              "end_tok": 1,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PETE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 25,
+              "end_char": 29,
+              "start_tok": 4,
+              "end_tok": 5,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "polyethylene terephthalate",
+              "label": "JENIS_PLASTIK",
+              "start_char": 35,
+              "end_char": 61,
+              "start_tok": 6,
+              "end_tok": 8,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": 0.8734
+            },
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 63,
+              "end_char": 67,
+              "start_tok": 9,
+              "end_tok": 10,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PE-HD",
+              "label": "JENIS_PLASTIK",
+              "start_char": 85,
+              "end_char": 90,
+              "start_tok": 12,
+              "end_tok": 15,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PVC",
+              "label": "JENIS_PLASTIK",
+              "start_char": 92,
+              "end_char": 95,
+              "start_tok": 16,
+              "end_tok": 17,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "V",
+              "label": "JENIS_PLASTIK",
+              "start_char": 110,
+              "end_char": 111,
+              "start_tok": 19,
+              "end_tok": 20,
+              "sources": [
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 123,
+              "end_char": 127,
+              "start_tok": 22,
+              "end_tok": 23,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PE-LD",
+              "label": "JENIS_PLASTIK",
+              "start_char": 141,
+              "end_char": 146,
+              "start_tok": 25,
+              "end_tok": 28,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "Kode resin 5",
+              "label": "KODE_RESIN",
+              "start_char": 148,
+              "end_char": 160,
+              "start_tok": 29,
+              "end_tok": 32,
+              "sources": [
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PP",
+              "label": "JENIS_PLASTIK",
+              "start_char": 171,
+              "end_char": 173,
+              "start_tok": 33,
+              "end_tok": 34,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "kode 6",
+              "label": "KODE_RESIN",
+              "start_char": 178,
+              "end_char": 184,
+              "start_tok": 35,
+              "end_tok": 37,
+              "sources": [
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 195,
+              "end_char": 197,
+              "start_tok": 38,
+              "end_tok": 39,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "Other",
+              "label": "JENIS_PLASTIK",
+              "start_char": 208,
+              "end_char": 213,
+              "start_tok": 41,
+              "end_tok": 42,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PC",
+              "label": "JENIS_PLASTIK",
+              "start_char": 235,
+              "end_char": 237,
+              "start_tok": 45,
+              "end_tok": 46,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "SAN",
+              "label": "JENIS_PLASTIK",
+              "start_char": 239,
+              "end_char": 242,
+              "start_tok": 47,
+              "end_tok": 48,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "ABS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 244,
+              "end_char": 247,
+              "start_tok": 49,
+              "end_tok": 50,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "nilon",
+              "label": "JENIS_PLASTIK",
+              "start_char": 253,
+              "end_char": 258,
+              "start_tok": 52,
+              "end_tok": 53,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART002",
+      "judul": "Kajian Produk Sampah Plastik Diterima oleh Bank Sampah Berdasarkan Resin Kode The Society of the Plastic Industry (SPI)",
+      "sumber": "Prosiding FTSP Series — Itenas",
+      "tanggal_publikasi": "2025-03-12",
+      "url": "https://eproceeding.itenas.ac.id/index.php/ftsp/article/view/3918",
+      "topik": "Plastik di bank sampah Bandung",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; temuan agregat, tidak membuktikan penerimaan resin pada setiap bank sampah.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Produk lainnya yang banyak ditemukan memiliki resin kode PET dan LDPE.",
+          "sentences": [
+            "Produk lainnya yang banyak ditemukan memiliki resin kode PET dan LDPE."
+          ],
+          "token_count": 12,
+          "bert_baseline_ents": [
+            {
+              "text": "resin kode PET",
+              "word": "resin kode pet",
+              "label": "PRD",
+              "score": 0.9433,
+              "start": 46,
+              "end": 60
+            },
+            {
+              "text": "LDPE",
+              "word": "ldpe",
+              "label": "PRD",
+              "score": 0.9678,
+              "start": 65,
+              "end": 69
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 57,
+              "end_char": 60
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 65,
+              "end_char": 69
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 57,
+              "end_char": 60,
+              "start_tok": 8,
+              "end_tok": 9,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 65,
+              "end_char": 69,
+              "start_tok": 10,
+              "end_tok": 11,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Kajian literatur tentang bank sampah di Kota Bandung menemukan bahwa kategori PP menonjol pada sampah peralatan makan, furnitur, ember dan tutup botol. PET serta LDPE juga banyak ditemukan.",
+          "sentences": [
+            "Kajian literatur tentang bank sampah di Kota Bandung menemukan bahwa kategori PP menonjol pada sampah peralatan makan, furnitur, ember dan tutup botol.",
+            "PET serta LDPE juga banyak ditemukan."
+          ],
+          "token_count": 32,
+          "bert_baseline_ents": [
+            {
+              "text": "bank sampah",
+              "word": "bank sampah",
+              "label": "ORG",
+              "score": 0.6711,
+              "start": 25,
+              "end": 36
+            },
+            {
+              "text": "Kota Bandung",
+              "word": "kota bandung",
+              "label": "GPE",
+              "score": 0.911,
+              "start": 40,
+              "end": 52
+            },
+            {
+              "text": "sampah",
+              "word": "sampah",
+              "label": "PRD",
+              "score": 0.5302,
+              "start": 95,
+              "end": 101
+            },
+            {
+              "text": "makan",
+              "word": "makan",
+              "label": "PRD",
+              "score": 0.5946,
+              "start": 112,
+              "end": 117
+            },
+            {
+              "text": "botol",
+              "word": "botol",
+              "label": "PRD",
+              "score": 0.5508,
+              "start": 145,
+              "end": 150
+            },
+            {
+              "text": "PET",
+              "word": "pet",
+              "label": "PRD",
+              "score": 0.9023,
+              "start": 152,
+              "end": 155
+            },
+            {
+              "text": "LDPE",
+              "word": "ldpe",
+              "label": "PRD",
+              "score": 0.9521,
+              "start": 162,
+              "end": 166
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "Kota Bandung",
+              "label": "KOTA",
+              "start_char": 40,
+              "end_char": 52
+            },
+            {
+              "text": "PP",
+              "label": "JENIS_PLASTIK",
+              "start_char": 78,
+              "end_char": 80
+            },
+            {
+              "text": "peralatan makan",
+              "label": "BENDA_PLASTIK",
+              "start_char": 102,
+              "end_char": 117
+            },
+            {
+              "text": "furnitur",
+              "label": "BENDA_PLASTIK",
+              "start_char": 119,
+              "end_char": 127
+            },
+            {
+              "text": "ember",
+              "label": "BENDA_PLASTIK",
+              "start_char": 129,
+              "end_char": 134
+            },
+            {
+              "text": "tutup botol",
+              "label": "BENDA_PLASTIK",
+              "start_char": 139,
+              "end_char": 150
+            },
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 152,
+              "end_char": 155
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 162,
+              "end_char": 166
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "Kota Bandung",
+              "label": "KOTA",
+              "start_char": 40,
+              "end_char": 52,
+              "start_tok": 6,
+              "end_tok": 8,
+              "sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": 0.911
+            },
+            {
+              "text": "PP",
+              "label": "JENIS_PLASTIK",
+              "start_char": 78,
+              "end_char": 80,
+              "start_tok": 11,
+              "end_tok": 12,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "peralatan makan",
+              "label": "BENDA_PLASTIK",
+              "start_char": 102,
+              "end_char": 117,
+              "start_tok": 15,
+              "end_tok": 17,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "furnitur",
+              "label": "BENDA_PLASTIK",
+              "start_char": 119,
+              "end_char": 127,
+              "start_tok": 18,
+              "end_tok": 19,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "ember",
+              "label": "BENDA_PLASTIK",
+              "start_char": 129,
+              "end_char": 134,
+              "start_tok": 20,
+              "end_tok": 21,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "tutup botol",
+              "label": "BENDA_PLASTIK",
+              "start_char": 139,
+              "end_char": 150,
+              "start_tok": 22,
+              "end_tok": 24,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 152,
+              "end_char": 155,
+              "start_tok": 25,
+              "end_tok": 26,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 162,
+              "end_char": 166,
+              "start_tok": 27,
+              "end_tok": 28,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART003",
+      "judul": "Kecamatan Buahbatu: Pertumbuhan Penduduk vs Pengolahan Sampah",
+      "sumber": "Open Data Kota Bandung",
+      "tanggal_publikasi": "",
+      "url": "https://opendata.bandung.go.id/artikel/kecamatan-buahbatu-pertumbuhan-penduduk-vs-pengolahan-sampah-",
+      "topik": "Lokasi bank sampah",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Cuplikan indeks pencarian; halaman tidak menampilkan teks penuh saat diperiksa. Cocokkan dengan BANDUNG23-0143; jenis resin belum disebut.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Kecamatan Buahbatu mengelola Bank Sampah Pinter",
+          "sentences": [
+            "Kecamatan Buahbatu mengelola Bank Sampah Pinter"
+          ],
+          "token_count": 6,
+          "bert_baseline_ents": [
+            {
+              "text": "Kecamatan Buahbatu",
+              "word": "kecamatan buahbatu",
+              "label": "GPE",
+              "score": 0.8608,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "text": "Bank",
+              "word": "bank",
+              "label": "PRD",
+              "score": 0.5693,
+              "start": 29,
+              "end": 33
+            },
+            {
+              "text": "Sampah",
+              "word": "sampah",
+              "label": "ORG",
+              "score": 0.4117,
+              "start": 34,
+              "end": 40
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "Kecamatan Buahbatu",
+              "label": "KECAMATAN",
+              "start_char": 0,
+              "end_char": 18
+            },
+            {
+              "text": "Bank Sampah Pinter",
+              "label": "BANK_SAMPAH",
+              "start_char": 29,
+              "end_char": 47
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "Kecamatan Buahbatu",
+              "label": "KECAMATAN",
+              "start_char": 0,
+              "end_char": 18,
+              "start_tok": 0,
+              "end_tok": 2,
+              "sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": 0.8608
+            },
+            {
+              "text": "Bank Sampah Pinter",
+              "label": "BANK_SAMPAH",
+              "start_char": 29,
+              "end_char": 47,
+              "start_tok": 3,
+              "end_tok": 6,
+              "sources": [
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Bank Sampah Pinter dikelola di Kecamatan Buahbatu, Kota Bandung. Jenis sampah dalam kegiatan penimbangan mencakup plastik, ember campur, logam, kertas dan botol kaca.",
+          "sentences": [
+            "Bank Sampah Pinter dikelola di Kecamatan Buahbatu, Kota Bandung.",
+            "Jenis sampah dalam kegiatan penimbangan mencakup plastik, ember campur, logam, kertas dan botol kaca."
+          ],
+          "token_count": 29,
+          "bert_baseline_ents": [
+            {
+              "text": "Bank Sampah Pinter",
+              "word": "bank sampah pinter",
+              "label": "ORG",
+              "score": 0.9602,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "text": "Kecamatan Buahbatu",
+              "word": "kecamatan buahbatu",
+              "label": "GPE",
+              "score": 0.9822,
+              "start": 31,
+              "end": 49
+            },
+            {
+              "text": "Kota Bandung",
+              "word": "kota bandung",
+              "label": "GPE",
+              "score": 0.984,
+              "start": 51,
+              "end": 63
+            },
+            {
+              "text": "emb",
+              "word": "emb",
+              "label": "PRD",
+              "score": 0.653,
+              "start": 123,
+              "end": 126
+            },
+            {
+              "text": "campur",
+              "word": "campur",
+              "label": "PRD",
+              "score": 0.7456,
+              "start": 129,
+              "end": 135
+            },
+            {
+              "text": "kertas",
+              "word": "kertas",
+              "label": "PRD",
+              "score": 0.7087,
+              "start": 144,
+              "end": 150
+            },
+            {
+              "text": "botol kaca",
+              "word": "botol kaca",
+              "label": "PRD",
+              "score": 0.8018,
+              "start": 155,
+              "end": 165
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "Bank Sampah Pinter",
+              "label": "BANK_SAMPAH",
+              "start_char": 0,
+              "end_char": 18
+            },
+            {
+              "text": "Kecamatan Buahbatu",
+              "label": "KECAMATAN",
+              "start_char": 31,
+              "end_char": 49
+            },
+            {
+              "text": "Kota Bandung",
+              "label": "KOTA",
+              "start_char": 51,
+              "end_char": 63
+            },
+            {
+              "text": "ember campur",
+              "label": "BENDA_PLASTIK",
+              "start_char": 123,
+              "end_char": 135
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "Bank Sampah Pinter",
+              "label": "BANK_SAMPAH",
+              "start_char": 0,
+              "end_char": 18,
+              "start_tok": 0,
+              "end_tok": 3,
+              "sources": [
+                "BERT(ORG)",
+                "PATTERN_RULE"
+              ],
+              "bert_score": 0.9602
+            },
+            {
+              "text": "Kecamatan Buahbatu",
+              "label": "KECAMATAN",
+              "start_char": 31,
+              "end_char": 49,
+              "start_tok": 5,
+              "end_tok": 7,
+              "sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": 0.9822
+            },
+            {
+              "text": "Kota Bandung",
+              "label": "KOTA",
+              "start_char": 51,
+              "end_char": 63,
+              "start_tok": 8,
+              "end_tok": 10,
+              "sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": 0.984
+            },
+            {
+              "text": "ember campur",
+              "label": "BENDA_PLASTIK",
+              "start_char": 123,
+              "end_char": 135,
+              "start_tok": 19,
+              "end_tok": 21,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART004",
+      "judul": "Cerita Direktur BSR Marina Puspita, Tukar 108 Keping Emas dengan Sampah",
+      "sumber": "iNews Jabar",
+      "tanggal_publikasi": "2021-02-19",
+      "url": "https://jabar.inews.id/amp/berita/cerita-direktur-bsr-marina-puspita-tukar-108-keping-emas-dengan-sampah/2",
+      "topik": "Penerimaan plastik bank sampah",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Teks artikel; kandidat pencocokan BANDUNG23-0059. Informasi historis, perlu verifikasi identitas dan kondisi terkini.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Bank Sampah Resik menerima dus, PET (Botol plastik) bersih dan kotor, gelas minuman, macam-macam plastik, kresek, botol kaca hingga arsip.",
+          "sentences": [
+            "Bank Sampah Resik menerima dus, PET (Botol plastik) bersih dan kotor, gelas minuman, macam-macam plastik, kresek, botol kaca hingga arsip."
+          ],
+          "token_count": 28,
+          "bert_baseline_ents": [
+            {
+              "text": "Bank Sampah Resik",
+              "word": "bank sampah resik",
+              "label": "ORG",
+              "score": 0.9613,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "text": "dus",
+              "word": "dus",
+              "label": "PRD",
+              "score": 0.8688,
+              "start": 27,
+              "end": 30
+            },
+            {
+              "text": "PET",
+              "word": "pet",
+              "label": "PRD",
+              "score": 0.9373,
+              "start": 32,
+              "end": 35
+            },
+            {
+              "text": "Botol plastik",
+              "word": "botol plastik",
+              "label": "PRD",
+              "score": 0.8574,
+              "start": 37,
+              "end": 50
+            },
+            {
+              "text": "gelas minuman",
+              "word": "gelas minuman",
+              "label": "PRD",
+              "score": 0.6482,
+              "start": 70,
+              "end": 83
+            },
+            {
+              "text": "plastik",
+              "word": "plastik",
+              "label": "PRD",
+              "score": 0.5478,
+              "start": 97,
+              "end": 104
+            },
+            {
+              "text": "kres",
+              "word": "kres",
+              "label": "PRD",
+              "score": 0.5959,
+              "start": 106,
+              "end": 110
+            },
+            {
+              "text": "botol kaca",
+              "word": "botol kaca",
+              "label": "PRD",
+              "score": 0.8663,
+              "start": 114,
+              "end": 124
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "Bank Sampah Resik",
+              "label": "BANK_SAMPAH",
+              "start_char": 0,
+              "end_char": 17
+            },
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 32,
+              "end_char": 35
+            },
+            {
+              "text": "Botol plastik",
+              "label": "BENDA_PLASTIK",
+              "start_char": 37,
+              "end_char": 50
+            },
+            {
+              "text": "gelas minuman",
+              "label": "BENDA_PLASTIK",
+              "start_char": 70,
+              "end_char": 83
+            },
+            {
+              "text": "kresek",
+              "label": "BENDA_PLASTIK",
+              "start_char": 106,
+              "end_char": 112
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "Bank Sampah Resik",
+              "label": "BANK_SAMPAH",
+              "start_char": 0,
+              "end_char": 17,
+              "start_tok": 0,
+              "end_tok": 3,
+              "sources": [
+                "BERT(ORG)",
+                "PATTERN_RULE"
+              ],
+              "bert_score": 0.9613
+            },
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 32,
+              "end_char": 35,
+              "start_tok": 6,
+              "end_tok": 7,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "Botol plastik",
+              "label": "BENDA_PLASTIK",
+              "start_char": 37,
+              "end_char": 50,
+              "start_tok": 8,
+              "end_tok": 10,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "gelas minuman",
+              "label": "BENDA_PLASTIK",
+              "start_char": 70,
+              "end_char": 83,
+              "start_tok": 15,
+              "end_tok": 17,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "kresek",
+              "label": "BENDA_PLASTIK",
+              "start_char": 106,
+              "end_char": 112,
+              "start_tok": 21,
+              "end_tok": 22,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Pada pemberitaan tahun 2021, Bank Sampah Resik di Kota Bandung dilaporkan menerima botol PET dalam kondisi bersih maupun kotor. Bank sampah tersebut juga menerima beberapa jenis sampah nonplastik.",
+          "sentences": [
+            "Pada pemberitaan tahun 2021, Bank Sampah Resik di Kota Bandung dilaporkan menerima botol PET dalam kondisi bersih maupun kotor.",
+            "Bank sampah tersebut juga menerima beberapa jenis sampah nonplastik."
+          ],
+          "token_count": 31,
+          "bert_baseline_ents": [
+            {
+              "text": "2021",
+              "word": "2021",
+              "label": "DAT",
+              "score": 0.9858,
+              "start": 23,
+              "end": 27
+            },
+            {
+              "text": "Bank Sampah Resik",
+              "word": "bank sampah resik",
+              "label": "ORG",
+              "score": 0.973,
+              "start": 29,
+              "end": 46
+            },
+            {
+              "text": "Kota Bandung",
+              "word": "kota bandung",
+              "label": "GPE",
+              "score": 0.9627,
+              "start": 50,
+              "end": 62
+            },
+            {
+              "text": "botol PET",
+              "word": "botol pet",
+              "label": "PRD",
+              "score": 0.9535,
+              "start": 83,
+              "end": 92
+            },
+            {
+              "text": "Bank sampah",
+              "word": "bank sampah",
+              "label": "ORG",
+              "score": 0.6456,
+              "start": 128,
+              "end": 139
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "Bank Sampah Resik",
+              "label": "BANK_SAMPAH",
+              "start_char": 29,
+              "end_char": 46
+            },
+            {
+              "text": "Kota Bandung",
+              "label": "KOTA",
+              "start_char": 50,
+              "end_char": 62
+            },
+            {
+              "text": "botol PET",
+              "label": "BENDA_PLASTIK",
+              "start_char": 83,
+              "end_char": 92
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "Bank Sampah Resik",
+              "label": "BANK_SAMPAH",
+              "start_char": 29,
+              "end_char": 46,
+              "start_tok": 5,
+              "end_tok": 8,
+              "sources": [
+                "BERT(ORG)",
+                "PATTERN_RULE"
+              ],
+              "bert_score": 0.973
+            },
+            {
+              "text": "Kota Bandung",
+              "label": "KOTA",
+              "start_char": 50,
+              "end_char": 62,
+              "start_tok": 9,
+              "end_tok": 11,
+              "sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": 0.9627
+            },
+            {
+              "text": "botol PET",
+              "label": "BENDA_PLASTIK",
+              "start_char": 83,
+              "end_char": 92,
+              "start_tok": 13,
+              "end_tok": 15,
+              "sources": [
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 89,
+              "end_char": 92,
+              "start_tok": 14,
+              "end_tok": 15,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART005",
+      "judul": "Daur Ulang Plastik Botol PET (Polyethylene Terephtalate) dengan Siklus Bottle-to-Bottle",
+      "sumber": "ITS Repository",
+      "tanggal_publikasi": "2019",
+      "url": "https://repository.its.ac.id/61460/",
+      "topik": "Daur ulang mekanis PET",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak tugas akhir; rancangan pabrik, bukan bukti fasilitas sudah beroperasi.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Proses yang digunakan dalam pendauran ulang yang akan dilakukan ini adalah proses daur ulang dengan mekanis.",
+          "sentences": [
+            "Proses yang digunakan dalam pendauran ulang yang akan dilakukan ini adalah proses daur ulang dengan mekanis."
+          ],
+          "token_count": 17,
+          "bert_baseline_ents": [],
+          "entities_primary": [
+            {
+              "text": "daur ulang dengan mekanis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 82,
+              "end_char": 107
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "daur ulang dengan mekanis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 82,
+              "end_char": 107,
+              "start_tok": 12,
+              "end_tok": 16,
+              "sources": [
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Rancangan pengolahan botol PET menggunakan daur ulang mekanis dengan pengecilan ukuran, pencucian dan pengondisian serpihan. Pada rancangan tersebut, ekstrusi menghasilkan granulat PET.",
+          "sentences": [
+            "Rancangan pengolahan botol PET menggunakan daur ulang mekanis dengan pengecilan ukuran, pencucian dan pengondisian serpihan.",
+            "Pada rancangan tersebut, ekstrusi menghasilkan granulat PET."
+          ],
+          "token_count": 26,
+          "bert_baseline_ents": [
+            {
+              "text": "botol PET",
+              "word": "botol pet",
+              "label": "PRD",
+              "score": 0.9303,
+              "start": 21,
+              "end": 30
+            },
+            {
+              "text": "granulat PET",
+              "word": "granulat pet",
+              "label": "PRD",
+              "score": 0.8894,
+              "start": 172,
+              "end": 184
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "botol PET",
+              "label": "BENDA_PLASTIK",
+              "start_char": 21,
+              "end_char": 30
+            },
+            {
+              "text": "daur ulang mekanis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 43,
+              "end_char": 61
+            },
+            {
+              "text": "pengecilan ukuran",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 69,
+              "end_char": 86
+            },
+            {
+              "text": "pencucian",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 88,
+              "end_char": 97
+            },
+            {
+              "text": "pengondisian serpihan",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 102,
+              "end_char": 123
+            },
+            {
+              "text": "ekstrusi",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 150,
+              "end_char": 158
+            },
+            {
+              "text": "granulat PET",
+              "label": "BENDA_PLASTIK",
+              "start_char": 172,
+              "end_char": 184
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "botol PET",
+              "label": "BENDA_PLASTIK",
+              "start_char": 21,
+              "end_char": 30,
+              "start_tok": 2,
+              "end_tok": 4,
+              "sources": [
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 27,
+              "end_char": 30,
+              "start_tok": 3,
+              "end_tok": 4,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "daur ulang mekanis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 43,
+              "end_char": 61,
+              "start_tok": 5,
+              "end_tok": 8,
+              "sources": [
+                "LEXICON_DOMAIN",
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "pengecilan ukuran",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 69,
+              "end_char": 86,
+              "start_tok": 9,
+              "end_tok": 11,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "pencucian",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 88,
+              "end_char": 97,
+              "start_tok": 12,
+              "end_tok": 13,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "pengondisian serpihan",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 102,
+              "end_char": 123,
+              "start_tok": 14,
+              "end_tok": 16,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "ekstrusi",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 150,
+              "end_char": 158,
+              "start_tok": 21,
+              "end_tok": 22,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "granulat PET",
+              "label": "BENDA_PLASTIK",
+              "start_char": 172,
+              "end_char": 184,
+              "start_tok": 23,
+              "end_tok": 25,
+              "sources": [
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 181,
+              "end_char": 184,
+              "start_tok": 24,
+              "end_tok": 25,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART006",
+      "judul": "Pembuatan Klem Pemegang Pipa Peralon dari Limbah Plastik Menggunakan Proses Compression Molding",
+      "sumber": "Jurnal Rekayasa Mesin — Polines",
+      "tanggal_publikasi": "2020-12-28",
+      "url": "https://jurnal.polines.ac.id/index.php/rekayasa/article/view/1946",
+      "topik": "PET dan PP; metode pencetakan",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; hubungan bahan, metode dan produk dalam konteks eksperimen.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "menaikkan nilai tambah sampah plastik menjadi produk klem pemegang pipa paralon dengan proses compression molding",
+          "sentences": [
+            "menaikkan nilai tambah sampah plastik menjadi produk klem pemegang pipa paralon dengan proses compression molding"
+          ],
+          "token_count": 15,
+          "bert_baseline_ents": [
+            {
+              "text": "sampah plastik",
+              "word": "sampah plastik",
+              "label": "PRD",
+              "score": 0.7698,
+              "start": 23,
+              "end": 37
+            },
+            {
+              "text": "pipa paralon",
+              "word": "pipa paralon",
+              "label": "PRD",
+              "score": 0.922,
+              "start": 67,
+              "end": 79
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "klem pemegang pipa paralon",
+              "label": "BENDA_PLASTIK",
+              "start_char": 53,
+              "end_char": 79
+            },
+            {
+              "text": "compression molding",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 94,
+              "end_char": 113
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "klem pemegang pipa paralon",
+              "label": "BENDA_PLASTIK",
+              "start_char": 53,
+              "end_char": 79,
+              "start_tok": 7,
+              "end_tok": 11,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "compression molding",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 94,
+              "end_char": 113,
+              "start_tok": 13,
+              "end_tok": 15,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Limbah PET dari kemasan air mineral dan limbah PP dari peralatan rumah tangga diteliti sebagai bahan untuk membuat klem pipa paralon. Metode pembentukan produk dalam penelitian tersebut adalah compression molding.",
+          "sentences": [
+            "Limbah PET dari kemasan air mineral dan limbah PP dari peralatan rumah tangga diteliti sebagai bahan untuk membuat klem pipa paralon.",
+            "Metode pembentukan produk dalam penelitian tersebut adalah compression molding."
+          ],
+          "token_count": 32,
+          "bert_baseline_ents": [
+            {
+              "text": "PET",
+              "word": "pet",
+              "label": "PRD",
+              "score": 0.4885,
+              "start": 7,
+              "end": 10
+            },
+            {
+              "text": "mineral",
+              "word": "mineral",
+              "label": "PRD",
+              "score": 0.6868,
+              "start": 28,
+              "end": 35
+            },
+            {
+              "text": "klem pipa paralon",
+              "word": "klem pipa paralon",
+              "label": "PRD",
+              "score": 0.8548,
+              "start": 115,
+              "end": 132
+            },
+            {
+              "text": "comp",
+              "word": "comp",
+              "label": "PRD",
+              "score": 0.4961,
+              "start": 193,
+              "end": 197
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 7,
+              "end_char": 10
+            },
+            {
+              "text": "kemasan air mineral",
+              "label": "BENDA_PLASTIK",
+              "start_char": 16,
+              "end_char": 35
+            },
+            {
+              "text": "PP",
+              "label": "JENIS_PLASTIK",
+              "start_char": 47,
+              "end_char": 49
+            },
+            {
+              "text": "peralatan rumah tangga",
+              "label": "BENDA_PLASTIK",
+              "start_char": 55,
+              "end_char": 77
+            },
+            {
+              "text": "klem pipa paralon",
+              "label": "BENDA_PLASTIK",
+              "start_char": 115,
+              "end_char": 132
+            },
+            {
+              "text": "compression molding",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 193,
+              "end_char": 212
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 7,
+              "end_char": 10,
+              "start_tok": 1,
+              "end_tok": 2,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "kemasan air mineral",
+              "label": "BENDA_PLASTIK",
+              "start_char": 16,
+              "end_char": 35,
+              "start_tok": 3,
+              "end_tok": 6,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PP",
+              "label": "JENIS_PLASTIK",
+              "start_char": 47,
+              "end_char": 49,
+              "start_tok": 8,
+              "end_tok": 9,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "peralatan rumah tangga",
+              "label": "BENDA_PLASTIK",
+              "start_char": 55,
+              "end_char": 77,
+              "start_tok": 10,
+              "end_tok": 13,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "klem pipa paralon",
+              "label": "BENDA_PLASTIK",
+              "start_char": 115,
+              "end_char": 132,
+              "start_tok": 18,
+              "end_tok": 21,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "compression molding",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 193,
+              "end_char": 212,
+              "start_tok": 29,
+              "end_tok": 31,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART007",
+      "judul": "Pemanfaatan Limbah Plastik PVC Sebagai Bahan Tambah Pada Campuran AC-WC",
+      "sumber": "Paulus Civil Engineering Journal",
+      "tanggal_publikasi": "2024-01-15",
+      "url": "https://ojs.ukipaulus.ac.id/index.php/pcej/article/view/103",
+      "topik": "PVC dan campuran aspal",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; penggunaan pada penelitian, bukan rekomendasi pengolahan rumah tangga.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Limbah pipa yang terbuat dari plastik PVC menjadi bahan yang digunakan.",
+          "sentences": [
+            "Limbah pipa yang terbuat dari plastik PVC menjadi bahan yang digunakan."
+          ],
+          "token_count": 12,
+          "bert_baseline_ents": [
+            {
+              "text": "plastik PVC",
+              "word": "plastik pvc",
+              "label": "PRD",
+              "score": 0.5812,
+              "start": 30,
+              "end": 41
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "pipa",
+              "label": "BENDA_PLASTIK",
+              "start_char": 7,
+              "end_char": 11
+            },
+            {
+              "text": "PVC",
+              "label": "JENIS_PLASTIK",
+              "start_char": 38,
+              "end_char": 41
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "pipa",
+              "label": "BENDA_PLASTIK",
+              "start_char": 7,
+              "end_char": 11,
+              "start_tok": 1,
+              "end_tok": 2,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PVC",
+              "label": "JENIS_PLASTIK",
+              "start_char": 38,
+              "end_char": 41,
+              "start_tok": 6,
+              "end_tok": 7,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Penelitian memanfaatkan sisa pipa berbahan PVC sebagai bahan tambahan campuran aspal AC-WC. Plastik tersebut dimasukkan melalui metode kering dan karakteristik campurannya diuji.",
+          "sentences": [
+            "Penelitian memanfaatkan sisa pipa berbahan PVC sebagai bahan tambahan campuran aspal AC-WC.",
+            "Plastik tersebut dimasukkan melalui metode kering dan karakteristik campurannya diuji."
+          ],
+          "token_count": 26,
+          "bert_baseline_ents": [
+            {
+              "text": "PVC",
+              "word": "pvc",
+              "label": "PRD",
+              "score": 0.6529,
+              "start": 43,
+              "end": 46
+            },
+            {
+              "text": "aspal AC-WC",
+              "word": "aspal ac - wc",
+              "label": "PRD",
+              "score": 0.8994,
+              "start": 79,
+              "end": 90
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "pipa",
+              "label": "BENDA_PLASTIK",
+              "start_char": 29,
+              "end_char": 33
+            },
+            {
+              "text": "PVC",
+              "label": "JENIS_PLASTIK",
+              "start_char": 43,
+              "end_char": 46
+            },
+            {
+              "text": "campuran aspal AC-WC",
+              "label": "BENDA_PLASTIK",
+              "start_char": 70,
+              "end_char": 90
+            },
+            {
+              "text": "metode kering",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 128,
+              "end_char": 141
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "pipa",
+              "label": "BENDA_PLASTIK",
+              "start_char": 29,
+              "end_char": 33,
+              "start_tok": 3,
+              "end_tok": 4,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PVC",
+              "label": "JENIS_PLASTIK",
+              "start_char": 43,
+              "end_char": 46,
+              "start_tok": 5,
+              "end_tok": 6,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "campuran aspal AC-WC",
+              "label": "BENDA_PLASTIK",
+              "start_char": 70,
+              "end_char": 90,
+              "start_tok": 9,
+              "end_tok": 14,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "metode kering",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 128,
+              "end_char": 141,
+              "start_tok": 19,
+              "end_tok": 21,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART008",
+      "judul": "Paving Block Tanpa Semen dengan Menggunakan Limbah Plastik HDPE (High Density Polyethyene)",
+      "sumber": "Jurnal Gradasi Teknik Sipil — Poliban",
+      "tanggal_publikasi": "2025-06-30",
+      "url": "https://ejurnal.poliban.ac.id/index.php/Teknik_Sipil/article/view/2605",
+      "topik": "Produk HDPE",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; ejaan nama polimer pada kutipan mengikuti sumber. Nama standar: high-density polyethylene.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Sampah plastik yang bisa digunakan untuk menggantikan semen merupakan jenis sampah HDPE (High Density Polythylene)",
+          "sentences": [
+            "Sampah plastik yang bisa digunakan untuk menggantikan semen merupakan jenis sampah HDPE (High Density Polythylene)"
+          ],
+          "token_count": 17,
+          "bert_baseline_ents": [
+            {
+              "text": "Sampah plastik",
+              "word": "sampah plastik",
+              "label": "PRD",
+              "score": 0.648,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "text": "semen",
+              "word": "semen",
+              "label": "PRD",
+              "score": 0.7506,
+              "start": 54,
+              "end": 59
+            },
+            {
+              "text": "sampah HDPE",
+              "word": "sampah hdpe",
+              "label": "PRD",
+              "score": 0.6964,
+              "start": 76,
+              "end": 87
+            },
+            {
+              "text": "High Density Polythylene",
+              "word": "high density polythylene",
+              "label": "PRD",
+              "score": 0.9263,
+              "start": 89,
+              "end": 113
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 83,
+              "end_char": 87
+            },
+            {
+              "text": "High Density Polythylene",
+              "label": "JENIS_PLASTIK",
+              "start_char": 89,
+              "end_char": 113
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 83,
+              "end_char": 87,
+              "start_tok": 11,
+              "end_tok": 12,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "High Density Polythylene",
+              "label": "JENIS_PLASTIK",
+              "start_char": 89,
+              "end_char": 113,
+              "start_tok": 13,
+              "end_tok": 16,
+              "sources": [
+                "BERT(PRD)+MORFO"
+              ],
+              "bert_score": 0.9263
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Penelitian mengevaluasi penggunaan limbah HDPE sebagai pengganti semen untuk pembuatan paving block. Kuat tekan serta daya serap air produk diuji dengan variasi komposisi bahan.",
+          "sentences": [
+            "Penelitian mengevaluasi penggunaan limbah HDPE sebagai pengganti semen untuk pembuatan paving block.",
+            "Kuat tekan serta daya serap air produk diuji dengan variasi komposisi bahan."
+          ],
+          "token_count": 26,
+          "bert_baseline_ents": [
+            {
+              "text": "HDPE",
+              "word": "hdpe",
+              "label": "PRD",
+              "score": 0.8268,
+              "start": 42,
+              "end": 46
+            },
+            {
+              "text": "semen",
+              "word": "semen",
+              "label": "PRD",
+              "score": 0.7066,
+              "start": 65,
+              "end": 70
+            },
+            {
+              "text": "pav",
+              "word": "pav",
+              "label": "PRD",
+              "score": 0.6263,
+              "start": 87,
+              "end": 90
+            },
+            {
+              "text": "block",
+              "word": "block",
+              "label": "PRD",
+              "score": 0.4958,
+              "start": 94,
+              "end": 99
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 42,
+              "end_char": 46
+            },
+            {
+              "text": "paving block",
+              "label": "BENDA_PLASTIK",
+              "start_char": 87,
+              "end_char": 99
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 42,
+              "end_char": 46,
+              "start_tok": 4,
+              "end_tok": 5,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "paving block",
+              "label": "BENDA_PLASTIK",
+              "start_char": 87,
+              "end_char": 99,
+              "start_tok": 10,
+              "end_tok": 12,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART009",
+      "judul": "Pemanfaatan Limbah Plastik LDPE Sebagai Pengganti Agregat untuk Pembuatan Paving Blok Beton",
+      "sumber": "Jurnal Ilmiah Teknik Kimia — Universitas Pamulang",
+      "tanggal_publikasi": "2019-04-08",
+      "url": "https://openjournal.unpam.ac.id/index.php/JITK/article/view/2594/",
+      "topik": "Produk LDPE",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; hasil penelitian tidak digeneralisasi ke semua komposisi.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Pada penelitian ini limbah plastik jenis LDPE digunakan untuk pembuatan paving blok beton digunakan sebagai pengganti agregat beton.",
+          "sentences": [
+            "Pada penelitian ini limbah plastik jenis LDPE digunakan untuk pembuatan paving blok beton digunakan sebagai pengganti agregat beton."
+          ],
+          "token_count": 19,
+          "bert_baseline_ents": [
+            {
+              "text": "LDPE",
+              "word": "ldpe",
+              "label": "PRD",
+              "score": 0.8497,
+              "start": 41,
+              "end": 45
+            },
+            {
+              "text": "pav",
+              "word": "pav",
+              "label": "PRD",
+              "score": 0.4954,
+              "start": 72,
+              "end": 75
+            },
+            {
+              "text": "blok beton",
+              "word": "blok beton",
+              "label": "PRD",
+              "score": 0.7325,
+              "start": 79,
+              "end": 89
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 41,
+              "end_char": 45
+            },
+            {
+              "text": "paving blok beton",
+              "label": "BENDA_PLASTIK",
+              "start_char": 72,
+              "end_char": 89
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 41,
+              "end_char": 45,
+              "start_tok": 6,
+              "end_tok": 7,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "paving blok beton",
+              "label": "BENDA_PLASTIK",
+              "start_char": 72,
+              "end_char": 89,
+              "start_tok": 10,
+              "end_tok": 13,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Dalam penelitian tersebut, low-density polyethylene atau LDPE digunakan sebagai substitusi sebagian agregat untuk membuat paving blok beton. Sampel produk kemudian diuji densitas dan kuat tekannya.",
+          "sentences": [
+            "Dalam penelitian tersebut, low-density polyethylene atau LDPE digunakan sebagai substitusi sebagian agregat untuk membuat paving blok beton.",
+            "Sampel produk kemudian diuji densitas dan kuat tekannya."
+          ],
+          "token_count": 28,
+          "bert_baseline_ents": [
+            {
+              "text": "low-density polyethylene",
+              "word": "low - density polyethylene",
+              "label": "PRD",
+              "score": 0.9776,
+              "start": 27,
+              "end": 51
+            },
+            {
+              "text": "LDPE",
+              "word": "ldpe",
+              "label": "PRD",
+              "score": 0.9688,
+              "start": 57,
+              "end": 61
+            },
+            {
+              "text": "paving blok beton",
+              "word": "paving blok beton",
+              "label": "PRD",
+              "score": 0.8696,
+              "start": 122,
+              "end": 139
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "low-density polyethylene",
+              "label": "JENIS_PLASTIK",
+              "start_char": 27,
+              "end_char": 51
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 57,
+              "end_char": 61
+            },
+            {
+              "text": "paving blok beton",
+              "label": "BENDA_PLASTIK",
+              "start_char": 122,
+              "end_char": 139
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "low-density polyethylene",
+              "label": "JENIS_PLASTIK",
+              "start_char": 27,
+              "end_char": 51,
+              "start_tok": 4,
+              "end_tok": 6,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.9776
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 57,
+              "end_char": 61,
+              "start_tok": 7,
+              "end_tok": 8,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "paving blok beton",
+              "label": "BENDA_PLASTIK",
+              "start_char": 122,
+              "end_char": 139,
+              "start_tok": 15,
+              "end_tok": 18,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART010",
+      "judul": "Optimasi Penerapan Teknologi Ekstrusi pada Prototipe Mesin Daur Ulang Limbah Styrofoam",
+      "sumber": "ROTASI — penelitian Politeknik Negeri Bandung",
+      "tanggal_publikasi": "2017",
+      "url": "https://ejournal.undip.ac.id/index.php/rotasi/article/view/15306",
+      "topik": "Ekstrusi limbah styrofoam",
+      "target_pengujian": "NER; RE",
+      "catatan_validasi": "Abstrak; jangan menyamakan seluruh PS dengan styrofoam.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Mesin ini dapat mengolah limbah styrofoam menjadi bahan baku produk berbahan plastik.",
+          "sentences": [
+            "Mesin ini dapat mengolah limbah styrofoam menjadi bahan baku produk berbahan plastik."
+          ],
+          "token_count": 13,
+          "bert_baseline_ents": [
+            {
+              "text": "styrofoam",
+              "word": "styrofoam",
+              "label": "PRD",
+              "score": 0.8523,
+              "start": 32,
+              "end": 41
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "styrofoam",
+              "label": "JENIS_PLASTIK",
+              "start_char": 32,
+              "end_char": 41
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "styrofoam",
+              "label": "JENIS_PLASTIK",
+              "start_char": 32,
+              "end_char": 41,
+              "start_tok": 5,
+              "end_tok": 6,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.8523
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Peneliti mengembangkan prototipe pengolah limbah styrofoam dengan teknologi ekstrusi. Pengujian proses diarahkan untuk memperoleh keluaran plastik padat yang dapat digunakan sebagai bahan baku.",
+          "sentences": [
+            "Peneliti mengembangkan prototipe pengolah limbah styrofoam dengan teknologi ekstrusi.",
+            "Pengujian proses diarahkan untuk memperoleh keluaran plastik padat yang dapat digunakan sebagai bahan baku."
+          ],
+          "token_count": 25,
+          "bert_baseline_ents": [
+            {
+              "text": "styrofoam",
+              "word": "styrofoam",
+              "label": "PRD",
+              "score": 0.8607,
+              "start": 49,
+              "end": 58
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "styrofoam",
+              "label": "JENIS_PLASTIK",
+              "start_char": 49,
+              "end_char": 58
+            },
+            {
+              "text": "ekstrusi",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 76,
+              "end_char": 84
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "styrofoam",
+              "label": "JENIS_PLASTIK",
+              "start_char": 49,
+              "end_char": 58,
+              "start_tok": 5,
+              "end_tok": 6,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.8607
+            },
+            {
+              "text": "ekstrusi",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 76,
+              "end_char": 84,
+              "start_tok": 8,
+              "end_tok": 9,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART011",
+      "judul": "Analisa Cacat Pada Proses Pembuatan Poliester Staple Fiber Dari Daur Ulang Botol PET",
+      "sumber": "Repository Politeknik ATK Yogyakarta",
+      "tanggal_publikasi": "2020",
+      "url": "https://repository.politeknikatk.ac.id/577/",
+      "topik": "Produk serat PET",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Judul dan abstrak tugas akhir; teks penuh dibatasi.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Material yang digunakan dalam pembuatan produk harus lolos uji laboratorium dan memenuhi standar produksi.",
+          "sentences": [
+            "Material yang digunakan dalam pembuatan produk harus lolos uji laboratorium dan memenuhi standar produksi."
+          ],
+          "token_count": 15,
+          "bert_baseline_ents": [],
+          "entities_primary": [],
+          "entities_all": []
+        },
+        "teks_parafrasa": {
+          "text": "Kajian pembuatan poliester staple fiber dari botol PET daur ulang menelaah cacat produk serat. Kualitas serpihan daur ulang dan kondisi pendinginan menjadi faktor yang diperiksa dalam pengendalian mutu produk.",
+          "sentences": [
+            "Kajian pembuatan poliester staple fiber dari botol PET daur ulang menelaah cacat produk serat.",
+            "Kualitas serpihan daur ulang dan kondisi pendinginan menjadi faktor yang diperiksa dalam pengendalian mutu produk."
+          ],
+          "token_count": 31,
+          "bert_baseline_ents": [
+            {
+              "text": "poliester staple fiber",
+              "word": "poliester staple fiber",
+              "label": "PRD",
+              "score": 0.9489,
+              "start": 17,
+              "end": 39
+            },
+            {
+              "text": "botol PET",
+              "word": "botol pet",
+              "label": "PRD",
+              "score": 0.9565,
+              "start": 45,
+              "end": 54
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "poliester staple fiber",
+              "label": "BENDA_PLASTIK",
+              "start_char": 17,
+              "end_char": 39
+            },
+            {
+              "text": "botol PET",
+              "label": "BENDA_PLASTIK",
+              "start_char": 45,
+              "end_char": 54
+            },
+            {
+              "text": "serat",
+              "label": "BENDA_PLASTIK",
+              "start_char": 88,
+              "end_char": 93
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "poliester staple fiber",
+              "label": "BENDA_PLASTIK",
+              "start_char": 17,
+              "end_char": 39,
+              "start_tok": 2,
+              "end_tok": 5,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "botol PET",
+              "label": "BENDA_PLASTIK",
+              "start_char": 45,
+              "end_char": 54,
+              "start_tok": 6,
+              "end_tok": 8,
+              "sources": [
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 51,
+              "end_char": 54,
+              "start_tok": 7,
+              "end_tok": 8,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "serat",
+              "label": "BENDA_PLASTIK",
+              "start_char": 88,
+              "end_char": 93,
+              "start_tok": 13,
+              "end_tok": 14,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART012",
+      "judul": "Bijak dalam Menggunakan Kemasan Pangan",
+      "sumber": "BPOM",
+      "tanggal_publikasi": "2007-05-10",
+      "url": "https://www.pom.go.id/berita/bijak-dalam-menggunakan-kemasan-pangan",
+      "topik": "Istilah material plastik",
+      "target_pengujian": "NER; ER",
+      "catatan_validasi": "Teks artikel; polietilen tidak otomatis sama dengan HDPE atau LDPE tanpa konteks.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Jenis polimer yang banyak digunakan adalah polietilen, polipropilen, polivinilklorida dan polisterina.",
+          "sentences": [
+            "Jenis polimer yang banyak digunakan adalah polietilen, polipropilen, polivinilklorida dan polisterina."
+          ],
+          "token_count": 14,
+          "bert_baseline_ents": [
+            {
+              "text": "polietilen",
+              "word": "polietilen",
+              "label": "PRD",
+              "score": 0.7966,
+              "start": 43,
+              "end": 53
+            },
+            {
+              "text": "polipropilen",
+              "word": "polipropilen",
+              "label": "PRD",
+              "score": 0.7951,
+              "start": 55,
+              "end": 67
+            },
+            {
+              "text": "polivinilklorida",
+              "word": "polivinilklorida",
+              "label": "PRD",
+              "score": 0.8824,
+              "start": 69,
+              "end": 85
+            },
+            {
+              "text": "polisterina",
+              "word": "polisterina",
+              "label": "PRD",
+              "score": 0.7364,
+              "start": 90,
+              "end": 101
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "polietilen",
+              "label": "JENIS_PLASTIK",
+              "start_char": 43,
+              "end_char": 53
+            },
+            {
+              "text": "polipropilen",
+              "label": "JENIS_PLASTIK",
+              "start_char": 55,
+              "end_char": 67
+            },
+            {
+              "text": "polivinilklorida",
+              "label": "JENIS_PLASTIK",
+              "start_char": 69,
+              "end_char": 85
+            },
+            {
+              "text": "polisterina",
+              "label": "JENIS_PLASTIK",
+              "start_char": 90,
+              "end_char": 101
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "polietilen",
+              "label": "JENIS_PLASTIK",
+              "start_char": 43,
+              "end_char": 53,
+              "start_tok": 6,
+              "end_tok": 7,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.7966
+            },
+            {
+              "text": "polipropilen",
+              "label": "JENIS_PLASTIK",
+              "start_char": 55,
+              "end_char": 67,
+              "start_tok": 8,
+              "end_tok": 9,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.7951
+            },
+            {
+              "text": "polivinilklorida",
+              "label": "JENIS_PLASTIK",
+              "start_char": 69,
+              "end_char": 85,
+              "start_tok": 10,
+              "end_tok": 11,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.8824
+            },
+            {
+              "text": "polisterina",
+              "label": "JENIS_PLASTIK",
+              "start_char": 90,
+              "end_char": 101,
+              "start_tok": 12,
+              "end_tok": 13,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.7364
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "BPOM membahas penggunaan material kemasan pangan, antara lain plastik. Istilah polietilen, polipropilen, polivinilklorida dan polisterina muncul sebagai nama polimer dalam pembahasan tersebut.",
+          "sentences": [
+            "BPOM membahas penggunaan material kemasan pangan, antara lain plastik.",
+            "Istilah polietilen, polipropilen, polivinilklorida dan polisterina muncul sebagai nama polimer dalam pembahasan tersebut."
+          ],
+          "token_count": 27,
+          "bert_baseline_ents": [
+            {
+              "text": "BP",
+              "word": "bp",
+              "label": "NOR",
+              "score": 0.4797,
+              "start": 0,
+              "end": 2
+            },
+            {
+              "text": "OM",
+              "word": "##om",
+              "label": "ORG",
+              "score": 0.7429,
+              "start": 2,
+              "end": 4
+            },
+            {
+              "text": "plastik",
+              "word": "plastik",
+              "label": "PRD",
+              "score": 0.8696,
+              "start": 62,
+              "end": 69
+            },
+            {
+              "text": "polietilen",
+              "word": "polietilen",
+              "label": "PRD",
+              "score": 0.8469,
+              "start": 79,
+              "end": 89
+            },
+            {
+              "text": "polipropilen",
+              "word": "polipropilen",
+              "label": "PRD",
+              "score": 0.8351,
+              "start": 91,
+              "end": 103
+            },
+            {
+              "text": "polivinilklorida",
+              "word": "polivinilklorida",
+              "label": "PRD",
+              "score": 0.8995,
+              "start": 105,
+              "end": 121
+            },
+            {
+              "text": "polisterina",
+              "word": "polisterina",
+              "label": "PRD",
+              "score": 0.6815,
+              "start": 126,
+              "end": 137
+            }
+          ],
+          "entities_primary": [
+            {
+              "text": "BPOM",
+              "label": "ORGANISASI",
+              "start_char": 0,
+              "end_char": 4
+            },
+            {
+              "text": "kemasan pangan",
+              "label": "BENDA_PLASTIK",
+              "start_char": 34,
+              "end_char": 48
+            },
+            {
+              "text": "polietilen",
+              "label": "JENIS_PLASTIK",
+              "start_char": 79,
+              "end_char": 89
+            },
+            {
+              "text": "polipropilen",
+              "label": "JENIS_PLASTIK",
+              "start_char": 91,
+              "end_char": 103
+            },
+            {
+              "text": "polivinilklorida",
+              "label": "JENIS_PLASTIK",
+              "start_char": 105,
+              "end_char": 121
+            },
+            {
+              "text": "polisterina",
+              "label": "JENIS_PLASTIK",
+              "start_char": 126,
+              "end_char": 137
+            }
+          ],
+          "entities_all": [
+            {
+              "text": "BPOM",
+              "label": "ORGANISASI",
+              "start_char": 0,
+              "end_char": 4,
+              "start_tok": 0,
+              "end_tok": 1,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "kemasan pangan",
+              "label": "BENDA_PLASTIK",
+              "start_char": 34,
+              "end_char": 48,
+              "start_tok": 4,
+              "end_tok": 6,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "polietilen",
+              "label": "JENIS_PLASTIK",
+              "start_char": 79,
+              "end_char": 89,
+              "start_tok": 12,
+              "end_tok": 13,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.8469
+            },
+            {
+              "text": "polipropilen",
+              "label": "JENIS_PLASTIK",
+              "start_char": 91,
+              "end_char": 103,
+              "start_tok": 14,
+              "end_tok": 15,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.8351
+            },
+            {
+              "text": "polivinilklorida",
+              "label": "JENIS_PLASTIK",
+              "start_char": 105,
+              "end_char": 121,
+              "start_tok": 16,
+              "end_tok": 17,
+              "sources": [
+                "BERT(PRD)+MORFO",
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": 0.8995
+            },
+            {
+              "text": "polisterina",
+              "label": "JENIS_PLASTIK",
+              "start_char": 126,
+              "end_char": 137,
+              "start_tok": 18,
+              "end_tok": 19,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

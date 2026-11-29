@@ -1,0 +1,83 @@
+{
+  "_keterangan": "Set pengujian holdout (unseen articles) yang TIDAK digunakan saat menyusun domain_lexicon.json maupun aturan ner_pipeline.py. Berisi 6 teks baru (termasuk kasus baru di luar kamus dan uji negatif) untuk mengukur generalisasi NER secara objektif.",
+  "artikel_unseen": [
+    {
+      "id": "UNSEEN01",
+      "deskripsi": "Bank sampah baru + kecamatan & produk A-Box + proses standar",
+      "text": "Bank Sampah Bintang Mandiri di Kecamatan Coblong, Kota Bandung menerima botol HDPE dan mengolahnya melalui pirolisis serta pencacahan menjadi palet dan karpet.",
+      "gold": [
+        ["Bank Sampah Bintang Mandiri", "BANK_SAMPAH"],
+        ["Kecamatan Coblong", "KECAMATAN"],
+        ["Kota Bandung", "KOTA"],
+        ["botol HDPE", "BENDA_PLASTIK"],
+        ["HDPE", "JENIS_PLASTIK"],
+        ["pirolisis", "PROSES_DAUR_ULANG"],
+        ["pencacahan", "PROSES_DAUR_ULANG"],
+        ["palet", "BENDA_PLASTIK"],
+        ["karpet", "BENDA_PLASTIK"]
+      ]
+    },
+    {
+      "id": "UNSEEN02",
+      "deskripsi": "Organisasi & variasi ejaan polimer di luar kamus + proses baru di luar kamus",
+      "text": "Peneliti Institut Teknologi Bandung menguji daur ulang high density polythylene dan polypropylen menggunakan injection molding serta pencetakan tiup.",
+      "gold": [
+        ["Institut Teknologi Bandung", "ORGANISASI"],
+        ["high density polythylene", "JENIS_PLASTIK"],
+        ["polypropylen", "JENIS_PLASTIK"],
+        ["injection molding", "PROSES_DAUR_ULANG"],
+        ["pencetakan tiup", "PROSES_DAUR_ULANG"]
+      ]
+    },
+    {
+      "id": "UNSEEN03",
+      "deskripsi": "Bank sampah direktori + kode resin + produk A-Box + benda baru di luar kamus",
+      "text": "Bank Sampah Maleber Juara di Kecamatan Andir mengumpulkan plastik kode resin 2 berjenis HDPE dari jerigen dan galon air untuk dijadikan botol deterjen serta pipa drainase.",
+      "gold": [
+        ["Bank Sampah Maleber Juara", "BANK_SAMPAH"],
+        ["Kecamatan Andir", "KECAMATAN"],
+        ["kode resin 2", "KODE_RESIN"],
+        ["HDPE", "JENIS_PLASTIK"],
+        ["jerigen", "BENDA_PLASTIK"],
+        ["galon air", "BENDA_PLASTIK"],
+        ["botol deterjen", "BENDA_PLASTIK"],
+        ["pipa drainase", "BENDA_PLASTIK"]
+      ]
+    },
+    {
+      "id": "UNSEEN04",
+      "deskripsi": "DLH + kecamatan lain + proses kimia + benda baru di luar kamus",
+      "text": "DLH Kota Bandung bersama warga Kecamatan Antapani memisahkan limbah LDPE berkode 4 seperti kantong belanja dan sedotan plastik untuk daur ulang kimia menjadi ubin lantai.",
+      "gold": [
+        ["DLH", "ORGANISASI"],
+        ["Kota Bandung", "KOTA"],
+        ["Kecamatan Antapani", "KECAMATAN"],
+        ["LDPE", "JENIS_PLASTIK"],
+        ["berkode 4", "KODE_RESIN"],
+        ["kantong belanja", "BENDA_PLASTIK"],
+        ["sedotan plastik", "BENDA_PLASTIK"],
+        ["daur ulang kimia", "PROSES_DAUR_ULANG"],
+        ["ubin lantai", "BENDA_PLASTIK"]
+      ]
+    },
+    {
+      "id": "UNSEEN05",
+      "deskripsi": "Lembaga baru di luar kamus + polimer kode 7 & PVC + ekstrusi",
+      "text": "Kementerian Lingkungan Hidup mendorong pemilahan polycarbonate, nilon, dan PVC sebelum diolah melalui ekstrusi menjadi bangku.",
+      "gold": [
+        ["Kementerian Lingkungan Hidup", "ORGANISASI"],
+        ["polycarbonate", "JENIS_PLASTIK"],
+        ["nilon", "JENIS_PLASTIK"],
+        ["PVC", "JENIS_PLASTIK"],
+        ["ekstrusi", "PROSES_DAUR_ULANG"],
+        ["bangku", "BENDA_PLASTIK"]
+      ]
+    },
+    {
+      "id": "UNSEEN06",
+      "deskripsi": "Uji negatif (kata ambigu 'V', 'other', 'bank sampah' generik, non-plastik)",
+      "text": "Pada lampiran V, sejumlah bank sampah dan other unit pengolahan hanya memisahkan botol kaca, kardus, serta kaleng aluminium karena bukan termasuk polimer.",
+      "gold": []
+    }
+  ]
+}

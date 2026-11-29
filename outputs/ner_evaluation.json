@@ -1,0 +1,2558 @@
+{
+  "catatan_metodologis": "Evaluasi in-domain mengukur akurasi ekstraksi pada 12 artikel rujukan (artikel.csv) yang turut menginformasikan desain skema dan kamus domain, sehingga F1=1.0000 bukan ukuran generalisasi. Generalisasi diukur terpisah pada set unseen_holdout yang tidak digunakan dalam penyusunan kamus/aturan.",
+  "in_domain": {
+    "total_gold_entities": 102,
+    "distribusi_label_hybrid": {
+      "KODE_RESIN": 3,
+      "JENIS_PLASTIK": 54,
+      "KOTA": 3,
+      "BENDA_PLASTIK": 25,
+      "KECAMATAN": 2,
+      "BANK_SAMPAH": 4,
+      "PROSES_DAUR_ULANG": 10,
+      "ORGANISASI": 1
+    },
+    "distribusi_sumber_hybrid": {
+      "PATTERN_RULE": 10,
+      "GAZETTEER_ABOX": 27,
+      "BERT(PRD)+MORFO+LEXICON_DOMAIN": 14,
+      "LEXICON_DOMAIN": 40,
+      "BERT(PRD)+MORFO+GAZETTEER_ABOX": 1,
+      "BERT(GPE)+GAZETTEER_ABOX": 5,
+      "BERT(ORG)+PATTERN_RULE": 3,
+      "LEXICON_DOMAIN+PATTERN_RULE": 1,
+      "BERT(PRD)+MORFO": 1
+    },
+    "indobert_baseline_span_only": {
+      "overall": {
+        "tp": 63,
+        "fp": 37,
+        "fn": 39,
+        "precision": 0.63,
+        "recall": 0.6176,
+        "f1": 0.6238
+      }
+    },
+    "indobert_baseline_mapped_label": {
+      "overall": {
+        "tp": 52,
+        "fp": 48,
+        "fn": 50,
+        "precision": 0.52,
+        "recall": 0.5098,
+        "f1": 0.5149
+      },
+      "per_label": {
+        "BANK_SAMPAH": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1": 0.6667
+        },
+        "KECAMATAN": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "KOTA": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "JENIS_PLASTIK": {
+          "tp": 44,
+          "fp": 40,
+          "fn": 10,
+          "precision": 0.5238,
+          "recall": 0.8148,
+          "f1": 0.6377
+        },
+        "KODE_RESIN": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "PROSES_DAUR_ULANG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "BENDA_PLASTIK": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 25,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "ORGANISASI": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "CRD": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "DAT": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "NOR": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "false_positives": [
+        {
+          "segmen": "ART001|teks_kutipan",
+          "text": "Kode 7",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART001|teks_kutipan",
+          "text": "empat",
+          "label": "CRD"
+        },
+        {
+          "segmen": "ART001|teks_kutipan",
+          "text": "plastik",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART001|teks_parafrasa",
+          "text": "Kode resin 5",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART001|teks_parafrasa",
+          "text": "6",
+          "label": "CRD"
+        },
+        {
+          "segmen": "ART002|teks_kutipan",
+          "text": "resin kode PET",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART002|teks_parafrasa",
+          "text": "bank sampah",
+          "label": "BANK_SAMPAH"
+        },
+        {
+          "segmen": "ART002|teks_parafrasa",
+          "text": "sampah",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART002|teks_parafrasa",
+          "text": "makan",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART002|teks_parafrasa",
+          "text": "botol",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART003|teks_kutipan",
+          "text": "Bank",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART003|teks_kutipan",
+          "text": "Sampah",
+          "label": "ORGANISASI"
+        },
+        {
+          "segmen": "ART003|teks_parafrasa",
+          "text": "emb",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART003|teks_parafrasa",
+          "text": "campur",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART003|teks_parafrasa",
+          "text": "kertas",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART003|teks_parafrasa",
+          "text": "botol kaca",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART004|teks_kutipan",
+          "text": "dus",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART004|teks_kutipan",
+          "text": "Botol plastik",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART004|teks_kutipan",
+          "text": "gelas minuman",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART004|teks_kutipan",
+          "text": "plastik",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART004|teks_kutipan",
+          "text": "kres",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART004|teks_kutipan",
+          "text": "botol kaca",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART004|teks_parafrasa",
+          "text": "2021",
+          "label": "DAT"
+        },
+        {
+          "segmen": "ART004|teks_parafrasa",
+          "text": "botol PET",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART004|teks_parafrasa",
+          "text": "Bank sampah",
+          "label": "BANK_SAMPAH"
+        },
+        {
+          "segmen": "ART005|teks_parafrasa",
+          "text": "botol PET",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART005|teks_parafrasa",
+          "text": "granulat PET",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART006|teks_kutipan",
+          "text": "sampah plastik",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART006|teks_kutipan",
+          "text": "pipa paralon",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART006|teks_parafrasa",
+          "text": "mineral",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART006|teks_parafrasa",
+          "text": "klem pipa paralon",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART006|teks_parafrasa",
+          "text": "comp",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART007|teks_kutipan",
+          "text": "plastik PVC",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART007|teks_parafrasa",
+          "text": "aspal AC-WC",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART008|teks_kutipan",
+          "text": "Sampah plastik",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART008|teks_kutipan",
+          "text": "semen",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART008|teks_kutipan",
+          "text": "sampah HDPE",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART008|teks_parafrasa",
+          "text": "semen",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART008|teks_parafrasa",
+          "text": "pav",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART008|teks_parafrasa",
+          "text": "block",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART009|teks_kutipan",
+          "text": "pav",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART009|teks_kutipan",
+          "text": "blok beton",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART009|teks_parafrasa",
+          "text": "paving blok beton",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART011|teks_parafrasa",
+          "text": "poliester staple fiber",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART011|teks_parafrasa",
+          "text": "botol PET",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART012|teks_parafrasa",
+          "text": "BP",
+          "label": "NOR"
+        },
+        {
+          "segmen": "ART012|teks_parafrasa",
+          "text": "OM",
+          "label": "ORGANISASI"
+        },
+        {
+          "segmen": "ART012|teks_parafrasa",
+          "text": "plastik",
+          "label": "JENIS_PLASTIK"
+        }
+      ],
+      "false_negatives": [
+        {
+          "segmen": "ART001|teks_kutipan",
+          "text": "Kode 7",
+          "label": "KODE_RESIN"
+        },
+        {
+          "segmen": "ART001|teks_parafrasa",
+          "text": "Kode resin 5",
+          "label": "KODE_RESIN"
+        },
+        {
+          "segmen": "ART001|teks_parafrasa",
+          "text": "kode 6",
+          "label": "KODE_RESIN"
+        },
+        {
+          "segmen": "ART001|teks_parafrasa",
+          "text": "Other",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART002|teks_kutipan",
+          "text": "PET",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART002|teks_parafrasa",
+          "text": "PP",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART002|teks_parafrasa",
+          "text": "peralatan makan",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART002|teks_parafrasa",
+          "text": "furnitur",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART002|teks_parafrasa",
+          "text": "ember",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART002|teks_parafrasa",
+          "text": "tutup botol",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART003|teks_kutipan",
+          "text": "Bank Sampah Pinter",
+          "label": "BANK_SAMPAH"
+        },
+        {
+          "segmen": "ART003|teks_parafrasa",
+          "text": "ember campur",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART004|teks_kutipan",
+          "text": "Botol plastik",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART004|teks_kutipan",
+          "text": "gelas minuman",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART004|teks_kutipan",
+          "text": "kresek",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART004|teks_parafrasa",
+          "text": "botol PET",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART004|teks_parafrasa",
+          "text": "PET",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART005|teks_kutipan",
+          "text": "daur ulang dengan mekanis",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "ART005|teks_parafrasa",
+          "text": "botol PET",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART005|teks_parafrasa",
+          "text": "PET",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART005|teks_parafrasa",
+          "text": "PET",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART005|teks_parafrasa",
+          "text": "daur ulang mekanis",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "ART005|teks_parafrasa",
+          "text": "pengecilan ukuran",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "ART005|teks_parafrasa",
+          "text": "pencucian",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "ART005|teks_parafrasa",
+          "text": "pengondisian serpihan",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "ART005|teks_parafrasa",
+          "text": "ekstrusi",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "ART005|teks_parafrasa",
+          "text": "granulat PET",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART006|teks_kutipan",
+          "text": "klem pemegang pipa paralon",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART006|teks_kutipan",
+          "text": "compression molding",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "ART006|teks_parafrasa",
+          "text": "kemasan air mineral",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART006|teks_parafrasa",
+          "text": "PP",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART006|teks_parafrasa",
+          "text": "peralatan rumah tangga",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART006|teks_parafrasa",
+          "text": "klem pipa paralon",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART006|teks_parafrasa",
+          "text": "compression molding",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "ART007|teks_kutipan",
+          "text": "pipa",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART007|teks_kutipan",
+          "text": "PVC",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART007|teks_parafrasa",
+          "text": "pipa",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART007|teks_parafrasa",
+          "text": "campuran aspal AC-WC",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART007|teks_parafrasa",
+          "text": "metode kering",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "ART008|teks_kutipan",
+          "text": "HDPE",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART008|teks_parafrasa",
+          "text": "paving block",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART009|teks_kutipan",
+          "text": "paving blok beton",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART009|teks_parafrasa",
+          "text": "paving blok beton",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART010|teks_parafrasa",
+          "text": "ekstrusi",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "ART011|teks_parafrasa",
+          "text": "poliester staple fiber",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART011|teks_parafrasa",
+          "text": "botol PET",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART011|teks_parafrasa",
+          "text": "PET",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "ART011|teks_parafrasa",
+          "text": "serat",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "ART012|teks_parafrasa",
+          "text": "BPOM",
+          "label": "ORGANISASI"
+        },
+        {
+          "segmen": "ART012|teks_parafrasa",
+          "text": "kemasan pangan",
+          "label": "BENDA_PLASTIK"
+        }
+      ]
+    },
+    "rule_based_without_bert": {
+      "overall": {
+        "tp": 101,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9902,
+        "f1": 0.9951
+      },
+      "per_label": {
+        "BANK_SAMPAH": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "KECAMATAN": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "KOTA": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "JENIS_PLASTIK": {
+          "tp": 53,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.9815,
+          "f1": 0.9907
+        },
+        "KODE_RESIN": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "PROSES_DAUR_ULANG": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "BENDA_PLASTIK": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ORGANISASI": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "false_positives": [],
+      "false_negatives": [
+        {
+          "segmen": "ART008|teks_kutipan",
+          "text": "High Density Polythylene",
+          "label": "JENIS_PLASTIK"
+        }
+      ]
+    },
+    "hybrid_ner_exact": {
+      "overall": {
+        "tp": 102,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "per_label": {
+        "BANK_SAMPAH": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "KECAMATAN": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "KOTA": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "JENIS_PLASTIK": {
+          "tp": 54,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "KODE_RESIN": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "PROSES_DAUR_ULANG": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "BENDA_PLASTIK": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ORGANISASI": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "false_positives": [],
+      "false_negatives": []
+    }
+  },
+  "unseen_holdout": {
+    "total_teks": 6,
+    "total_gold_entities": 37,
+    "indobert_baseline_span_only": {
+      "overall": {
+        "tp": 22,
+        "fp": 13,
+        "fn": 15,
+        "precision": 0.6286,
+        "recall": 0.5946,
+        "f1": 0.6111
+      }
+    },
+    "indobert_baseline_mapped_label": {
+      "overall": {
+        "tp": 15,
+        "fp": 20,
+        "fn": 22,
+        "precision": 0.4286,
+        "recall": 0.4054,
+        "f1": 0.4167
+      },
+      "per_label": {
+        "BANK_SAMPAH": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "KECAMATAN": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "KOTA": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "JENIS_PLASTIK": {
+          "tp": 7,
+          "fp": 15,
+          "fn": 1,
+          "precision": 0.3182,
+          "recall": 0.875,
+          "f1": 0.4667
+        },
+        "KODE_RESIN": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "PROSES_DAUR_ULANG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "BENDA_PLASTIK": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "ORGANISASI": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.3333,
+          "recall": 0.3333,
+          "f1": 0.3333
+        },
+        "NOR": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "CRD": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "false_positives": [
+        {
+          "segmen": "UNSEEN01",
+          "text": "botol HDPE",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN01",
+          "text": "pale",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN02",
+          "text": "Peneliti",
+          "label": "ORGANISASI"
+        },
+        {
+          "segmen": "UNSEEN02",
+          "text": "injection molding",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN02",
+          "text": "tiup",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "plastik kode resin 2 berjenis",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "jerigen",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "galon air",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "botol deterjen",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "pipa drainase",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "DL",
+          "label": "NOR"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "4",
+          "label": "CRD"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "ubin",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN05",
+          "text": "Kementerian Lingkungan Hidup",
+          "label": "NOR"
+        },
+        {
+          "segmen": "UNSEEN06",
+          "text": "V",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN06",
+          "text": "sampah",
+          "label": "ORGANISASI"
+        },
+        {
+          "segmen": "UNSEEN06",
+          "text": "botol kaca",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN06",
+          "text": "kardus",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN06",
+          "text": "kaleng aluminium",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN06",
+          "text": "polimer",
+          "label": "JENIS_PLASTIK"
+        }
+      ],
+      "false_negatives": [
+        {
+          "segmen": "UNSEEN01",
+          "text": "botol HDPE",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN01",
+          "text": "HDPE",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN01",
+          "text": "pirolisis",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "UNSEEN01",
+          "text": "pencacahan",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "UNSEEN01",
+          "text": "palet",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN01",
+          "text": "karpet",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN02",
+          "text": "injection molding",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "UNSEEN02",
+          "text": "pencetakan tiup",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "kode resin 2",
+          "label": "KODE_RESIN"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "jerigen",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "galon air",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "botol deterjen",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "pipa drainase",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "DLH",
+          "label": "ORGANISASI"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "berkode 4",
+          "label": "KODE_RESIN"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "kantong belanja",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "sedotan plastik",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "daur ulang kimia",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "ubin lantai",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN05",
+          "text": "Kementerian Lingkungan Hidup",
+          "label": "ORGANISASI"
+        },
+        {
+          "segmen": "UNSEEN05",
+          "text": "ekstrusi",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "UNSEEN05",
+          "text": "bangku",
+          "label": "BENDA_PLASTIK"
+        }
+      ]
+    },
+    "rule_based_without_bert": {
+      "overall": {
+        "tp": 27,
+        "fp": 0,
+        "fn": 10,
+        "precision": 1.0,
+        "recall": 0.7297,
+        "f1": 0.8437
+      },
+      "per_label": {
+        "BANK_SAMPAH": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "KECAMATAN": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "KOTA": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "JENIS_PLASTIK": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571
+        },
+        "KODE_RESIN": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "PROSES_DAUR_ULANG": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8333,
+          "f1": 0.9091
+        },
+        "BENDA_PLASTIK": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.6364,
+          "f1": 0.7778
+        },
+        "ORGANISASI": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1": 0.5
+        }
+      },
+      "false_positives": [],
+      "false_negatives": [
+        {
+          "segmen": "UNSEEN02",
+          "text": "Institut Teknologi Bandung",
+          "label": "ORGANISASI"
+        },
+        {
+          "segmen": "UNSEEN02",
+          "text": "high density polythylene",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN02",
+          "text": "polypropylen",
+          "label": "JENIS_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN02",
+          "text": "pencetakan tiup",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "jerigen",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "galon air",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "berkode 4",
+          "label": "KODE_RESIN"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "kantong belanja",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "sedotan plastik",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN05",
+          "text": "Kementerian Lingkungan Hidup",
+          "label": "ORGANISASI"
+        }
+      ]
+    },
+    "hybrid_ner_exact": {
+      "overall": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 7,
+        "precision": 1.0,
+        "recall": 0.8108,
+        "f1": 0.8955
+      },
+      "per_label": {
+        "BANK_SAMPAH": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "KECAMATAN": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "KOTA": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "JENIS_PLASTIK": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "KODE_RESIN": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667
+        },
+        "PROSES_DAUR_ULANG": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.8333,
+          "f1": 0.9091
+        },
+        "BENDA_PLASTIK": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.6364,
+          "f1": 0.7778
+        },
+        "ORGANISASI": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8
+        }
+      },
+      "false_positives": [],
+      "false_negatives": [
+        {
+          "segmen": "UNSEEN02",
+          "text": "pencetakan tiup",
+          "label": "PROSES_DAUR_ULANG"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "jerigen",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN03",
+          "text": "galon air",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "berkode 4",
+          "label": "KODE_RESIN"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "kantong belanja",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN04",
+          "text": "sedotan plastik",
+          "label": "BENDA_PLASTIK"
+        },
+        {
+          "segmen": "UNSEEN05",
+          "text": "Kementerian Lingkungan Hidup",
+          "label": "ORGANISASI"
+        }
+      ]
+    },
+    "detail": [
+      {
+        "id": "UNSEEN01",
+        "deskripsi": "Bank sampah baru + kecamatan & produk A-Box + proses standar",
+        "text": "Bank Sampah Bintang Mandiri di Kecamatan Coblong, Kota Bandung menerima botol HDPE dan mengolahnya melalui pirolisis serta pencacahan menjadi palet dan karpet.",
+        "gold": [
+          [
+            "Bank Sampah Bintang Mandiri",
+            "BANK_SAMPAH"
+          ],
+          [
+            "Kecamatan Coblong",
+            "KECAMATAN"
+          ],
+          [
+            "Kota Bandung",
+            "KOTA"
+          ],
+          [
+            "botol HDPE",
+            "BENDA_PLASTIK"
+          ],
+          [
+            "HDPE",
+            "JENIS_PLASTIK"
+          ],
+          [
+            "pirolisis",
+            "PROSES_DAUR_ULANG"
+          ],
+          [
+            "pencacahan",
+            "PROSES_DAUR_ULANG"
+          ],
+          [
+            "palet",
+            "BENDA_PLASTIK"
+          ],
+          [
+            "karpet",
+            "BENDA_PLASTIK"
+          ]
+        ],
+        "bert_baseline": [
+          {
+            "text": "Bank Sampah Bintang Mandiri",
+            "word": "bank sampah bintang mandiri",
+            "label": "ORG",
+            "score": 0.9934,
+            "start": 0,
+            "end": 27
+          },
+          {
+            "text": "Kecamatan Coblong",
+            "word": "kecamatan coblong",
+            "label": "GPE",
+            "score": 0.9848,
+            "start": 31,
+            "end": 48
+          },
+          {
+            "text": "Kota Bandung",
+            "word": "kota bandung",
+            "label": "GPE",
+            "score": 0.9868,
+            "start": 50,
+            "end": 62
+          },
+          {
+            "text": "botol HDPE",
+            "word": "botol hdpe",
+            "label": "PRD",
+            "score": 0.9237,
+            "start": 72,
+            "end": 82
+          },
+          {
+            "text": "pale",
+            "word": "pale",
+            "label": "PRD",
+            "score": 0.6928,
+            "start": 142,
+            "end": 146
+          }
+        ],
+        "rule_only": [
+          {
+            "text": "Bank Sampah Bintang Mandiri",
+            "label": "BANK_SAMPAH",
+            "start_char": 0,
+            "end_char": 27,
+            "start_tok": 0,
+            "end_tok": 4,
+            "sources": [
+              "PATTERN_RULE"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "Kecamatan Coblong",
+            "label": "KECAMATAN",
+            "start_char": 31,
+            "end_char": 48,
+            "start_tok": 5,
+            "end_tok": 7,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "Kota Bandung",
+            "label": "KOTA",
+            "start_char": 50,
+            "end_char": 62,
+            "start_tok": 8,
+            "end_tok": 10,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "botol HDPE",
+            "label": "BENDA_PLASTIK",
+            "start_char": 72,
+            "end_char": 82,
+            "start_tok": 11,
+            "end_tok": 13,
+            "sources": [
+              "PATTERN_RULE"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "HDPE",
+            "label": "JENIS_PLASTIK",
+            "start_char": 78,
+            "end_char": 82,
+            "start_tok": 12,
+            "end_tok": 13,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "pirolisis",
+            "label": "PROSES_DAUR_ULANG",
+            "start_char": 107,
+            "end_char": 116,
+            "start_tok": 16,
+            "end_tok": 17,
+            "sources": [
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "pencacahan",
+            "label": "PROSES_DAUR_ULANG",
+            "start_char": 123,
+            "end_char": 133,
+            "start_tok": 18,
+            "end_tok": 19,
+            "sources": [
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "palet",
+            "label": "BENDA_PLASTIK",
+            "start_char": 142,
+            "end_char": 147,
+            "start_tok": 20,
+            "end_tok": 21,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "karpet",
+            "label": "BENDA_PLASTIK",
+            "start_char": 152,
+            "end_char": 158,
+            "start_tok": 22,
+            "end_tok": 23,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          }
+        ],
+        "hybrid": [
+          {
+            "text": "Bank Sampah Bintang Mandiri",
+            "label": "BANK_SAMPAH",
+            "start_char": 0,
+            "end_char": 27,
+            "start_tok": 0,
+            "end_tok": 4,
+            "sources": [
+              "BERT(ORG)",
+              "PATTERN_RULE"
+            ],
+            "bert_score": 0.9934
+          },
+          {
+            "text": "Kecamatan Coblong",
+            "label": "KECAMATAN",
+            "start_char": 31,
+            "end_char": 48,
+            "start_tok": 5,
+            "end_tok": 7,
+            "sources": [
+              "BERT(GPE)",
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": 0.9848
+          },
+          {
+            "text": "Kota Bandung",
+            "label": "KOTA",
+            "start_char": 50,
+            "end_char": 62,
+            "start_tok": 8,
+            "end_tok": 10,
+            "sources": [
+              "BERT(GPE)",
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": 0.9868
+          },
+          {
+            "text": "botol HDPE",
+            "label": "BENDA_PLASTIK",
+            "start_char": 72,
+            "end_char": 82,
+            "start_tok": 11,
+            "end_tok": 13,
+            "sources": [
+              "PATTERN_RULE"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "HDPE",
+            "label": "JENIS_PLASTIK",
+            "start_char": 78,
+            "end_char": 82,
+            "start_tok": 12,
+            "end_tok": 13,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "pirolisis",
+            "label": "PROSES_DAUR_ULANG",
+            "start_char": 107,
+            "end_char": 116,
+            "start_tok": 16,
+            "end_tok": 17,
+            "sources": [
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "pencacahan",
+            "label": "PROSES_DAUR_ULANG",
+            "start_char": 123,
+            "end_char": 133,
+            "start_tok": 18,
+            "end_tok": 19,
+            "sources": [
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "palet",
+            "label": "BENDA_PLASTIK",
+            "start_char": 142,
+            "end_char": 147,
+            "start_tok": 20,
+            "end_tok": 21,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "karpet",
+            "label": "BENDA_PLASTIK",
+            "start_char": 152,
+            "end_char": 158,
+            "start_tok": 22,
+            "end_tok": 23,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          }
+        ]
+      },
+      {
+        "id": "UNSEEN02",
+        "deskripsi": "Organisasi & variasi ejaan polimer di luar kamus + proses baru di luar kamus",
+        "text": "Peneliti Institut Teknologi Bandung menguji daur ulang high density polythylene dan polypropylen menggunakan injection molding serta pencetakan tiup.",
+        "gold": [
+          [
+            "Institut Teknologi Bandung",
+            "ORGANISASI"
+          ],
+          [
+            "high density polythylene",
+            "JENIS_PLASTIK"
+          ],
+          [
+            "polypropylen",
+            "JENIS_PLASTIK"
+          ],
+          [
+            "injection molding",
+            "PROSES_DAUR_ULANG"
+          ],
+          [
+            "pencetakan tiup",
+            "PROSES_DAUR_ULANG"
+          ]
+        ],
+        "bert_baseline": [
+          {
+            "text": "Peneliti",
+            "word": "peneliti",
+            "label": "ORG",
+            "score": 0.4718,
+            "start": 0,
+            "end": 8
+          },
+          {
+            "text": "Institut Teknologi Bandung",
+            "word": "institut teknologi bandung",
+            "label": "ORG",
+            "score": 0.9506,
+            "start": 9,
+            "end": 35
+          },
+          {
+            "text": "high density polythylene",
+            "word": "high density polythylene",
+            "label": "PRD",
+            "score": 0.9571,
+            "start": 55,
+            "end": 79
+          },
+          {
+            "text": "polypropylen",
+            "word": "polypropylen",
+            "label": "PRD",
+            "score": 0.9028,
+            "start": 84,
+            "end": 96
+          },
+          {
+            "text": "injection molding",
+            "word": "injection molding",
+            "label": "PRD",
+            "score": 0.8302,
+            "start": 109,
+            "end": 126
+          },
+          {
+            "text": "tiup",
+            "word": "tiup",
+            "label": "PRD",
+            "score": 0.517,
+            "start": 144,
+            "end": 148
+          }
+        ],
+        "rule_only": [
+          {
+            "text": "injection molding",
+            "label": "PROSES_DAUR_ULANG",
+            "start_char": 109,
+            "end_char": 126,
+            "start_tok": 13,
+            "end_tok": 15,
+            "sources": [
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": null
+          }
+        ],
+        "hybrid": [
+          {
+            "text": "Institut Teknologi Bandung",
+            "label": "ORGANISASI",
+            "start_char": 9,
+            "end_char": 35,
+            "start_tok": 1,
+            "end_tok": 4,
+            "sources": [
+              "BERT(ORG)"
+            ],
+            "bert_score": 0.9506
+          },
+          {
+            "text": "high density polythylene",
+            "label": "JENIS_PLASTIK",
+            "start_char": 55,
+            "end_char": 79,
+            "start_tok": 7,
+            "end_tok": 10,
+            "sources": [
+              "BERT(PRD)+MORFO"
+            ],
+            "bert_score": 0.9571
+          },
+          {
+            "text": "polypropylen",
+            "label": "JENIS_PLASTIK",
+            "start_char": 84,
+            "end_char": 96,
+            "start_tok": 11,
+            "end_tok": 12,
+            "sources": [
+              "BERT(PRD)+MORFO"
+            ],
+            "bert_score": 0.9028
+          },
+          {
+            "text": "injection molding",
+            "label": "PROSES_DAUR_ULANG",
+            "start_char": 109,
+            "end_char": 126,
+            "start_tok": 13,
+            "end_tok": 15,
+            "sources": [
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": null
+          }
+        ]
+      },
+      {
+        "id": "UNSEEN03",
+        "deskripsi": "Bank sampah direktori + kode resin + produk A-Box + benda baru di luar kamus",
+        "text": "Bank Sampah Maleber Juara di Kecamatan Andir mengumpulkan plastik kode resin 2 berjenis HDPE dari jerigen dan galon air untuk dijadikan botol deterjen serta pipa drainase.",
+        "gold": [
+          [
+            "Bank Sampah Maleber Juara",
+            "BANK_SAMPAH"
+          ],
+          [
+            "Kecamatan Andir",
+            "KECAMATAN"
+          ],
+          [
+            "kode resin 2",
+            "KODE_RESIN"
+          ],
+          [
+            "HDPE",
+            "JENIS_PLASTIK"
+          ],
+          [
+            "jerigen",
+            "BENDA_PLASTIK"
+          ],
+          [
+            "galon air",
+            "BENDA_PLASTIK"
+          ],
+          [
+            "botol deterjen",
+            "BENDA_PLASTIK"
+          ],
+          [
+            "pipa drainase",
+            "BENDA_PLASTIK"
+          ]
+        ],
+        "bert_baseline": [
+          {
+            "text": "Bank Sampah Maleber Juara",
+            "word": "bank sampah maleber juara",
+            "label": "ORG",
+            "score": 0.9813,
+            "start": 0,
+            "end": 25
+          },
+          {
+            "text": "Kecamatan Andir",
+            "word": "kecamatan andir",
+            "label": "GPE",
+            "score": 0.9372,
+            "start": 29,
+            "end": 44
+          },
+          {
+            "text": "plastik kode resin 2 berjenis",
+            "word": "plastik kode resin 2 berjenis",
+            "label": "PRD",
+            "score": 0.7451,
+            "start": 58,
+            "end": 87
+          },
+          {
+            "text": "HDPE",
+            "word": "hdpe",
+            "label": "PRD",
+            "score": 0.8071,
+            "start": 88,
+            "end": 92
+          },
+          {
+            "text": "jerigen",
+            "word": "jerigen",
+            "label": "PRD",
+            "score": 0.8538,
+            "start": 98,
+            "end": 105
+          },
+          {
+            "text": "galon air",
+            "word": "galon air",
+            "label": "PRD",
+            "score": 0.8363,
+            "start": 110,
+            "end": 119
+          },
+          {
+            "text": "botol deterjen",
+            "word": "botol deterjen",
+            "label": "PRD",
+            "score": 0.9596,
+            "start": 136,
+            "end": 150
+          },
+          {
+            "text": "pipa drainase",
+            "word": "pipa drainase",
+            "label": "PRD",
+            "score": 0.9516,
+            "start": 157,
+            "end": 170
+          }
+        ],
+        "rule_only": [
+          {
+            "text": "Bank Sampah Maleber Juara",
+            "label": "BANK_SAMPAH",
+            "start_char": 0,
+            "end_char": 25,
+            "start_tok": 0,
+            "end_tok": 4,
+            "sources": [
+              "GAZETTEER_ABOX",
+              "PATTERN_RULE"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "Kecamatan Andir",
+            "label": "KECAMATAN",
+            "start_char": 29,
+            "end_char": 44,
+            "start_tok": 5,
+            "end_tok": 7,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "kode resin 2",
+            "label": "KODE_RESIN",
+            "start_char": 66,
+            "end_char": 78,
+            "start_tok": 9,
+            "end_tok": 12,
+            "sources": [
+              "PATTERN_RULE"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "HDPE",
+            "label": "JENIS_PLASTIK",
+            "start_char": 88,
+            "end_char": 92,
+            "start_tok": 13,
+            "end_tok": 14,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "botol deterjen",
+            "label": "BENDA_PLASTIK",
+            "start_char": 136,
+            "end_char": 150,
+            "start_tok": 21,
+            "end_tok": 23,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "pipa drainase",
+            "label": "BENDA_PLASTIK",
+            "start_char": 157,
+            "end_char": 170,
+            "start_tok": 24,
+            "end_tok": 26,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          }
+        ],
+        "hybrid": [
+          {
+            "text": "Bank Sampah Maleber Juara",
+            "label": "BANK_SAMPAH",
+            "start_char": 0,
+            "end_char": 25,
+            "start_tok": 0,
+            "end_tok": 4,
+            "sources": [
+              "BERT(ORG)",
+              "GAZETTEER_ABOX",
+              "PATTERN_RULE"
+            ],
+            "bert_score": 0.9813
+          },
+          {
+            "text": "Kecamatan Andir",
+            "label": "KECAMATAN",
+            "start_char": 29,
+            "end_char": 44,
+            "start_tok": 5,
+            "end_tok": 7,
+            "sources": [
+              "BERT(GPE)",
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": 0.9372
+          },
+          {
+            "text": "kode resin 2",
+            "label": "KODE_RESIN",
+            "start_char": 66,
+            "end_char": 78,
+            "start_tok": 9,
+            "end_tok": 12,
+            "sources": [
+              "PATTERN_RULE"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "HDPE",
+            "label": "JENIS_PLASTIK",
+            "start_char": 88,
+            "end_char": 92,
+            "start_tok": 13,
+            "end_tok": 14,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "botol deterjen",
+            "label": "BENDA_PLASTIK",
+            "start_char": 136,
+            "end_char": 150,
+            "start_tok": 21,
+            "end_tok": 23,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "pipa drainase",
+            "label": "BENDA_PLASTIK",
+            "start_char": 157,
+            "end_char": 170,
+            "start_tok": 24,
+            "end_tok": 26,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          }
+        ]
+      },
+      {
+        "id": "UNSEEN04",
+        "deskripsi": "DLH + kecamatan lain + proses kimia + benda baru di luar kamus",
+        "text": "DLH Kota Bandung bersama warga Kecamatan Antapani memisahkan limbah LDPE berkode 4 seperti kantong belanja dan sedotan plastik untuk daur ulang kimia menjadi ubin lantai.",
+        "gold": [
+          [
+            "DLH",
+            "ORGANISASI"
+          ],
+          [
+            "Kota Bandung",
+            "KOTA"
+          ],
+          [
+            "Kecamatan Antapani",
+            "KECAMATAN"
+          ],
+          [
+            "LDPE",
+            "JENIS_PLASTIK"
+          ],
+          [
+            "berkode 4",
+            "KODE_RESIN"
+          ],
+          [
+            "kantong belanja",
+            "BENDA_PLASTIK"
+          ],
+          [
+            "sedotan plastik",
+            "BENDA_PLASTIK"
+          ],
+          [
+            "daur ulang kimia",
+            "PROSES_DAUR_ULANG"
+          ],
+          [
+            "ubin lantai",
+            "BENDA_PLASTIK"
+          ]
+        ],
+        "bert_baseline": [
+          {
+            "text": "DL",
+            "word": "dl",
+            "label": "NOR",
+            "score": 0.8374,
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "Kota Bandung",
+            "word": "kota bandung",
+            "label": "GPE",
+            "score": 0.4312,
+            "start": 4,
+            "end": 16
+          },
+          {
+            "text": "Kecamatan Antapani",
+            "word": "kecamatan antapani",
+            "label": "GPE",
+            "score": 0.917,
+            "start": 31,
+            "end": 49
+          },
+          {
+            "text": "LDPE",
+            "word": "ldpe",
+            "label": "PRD",
+            "score": 0.6688,
+            "start": 68,
+            "end": 72
+          },
+          {
+            "text": "4",
+            "word": "4",
+            "label": "CRD",
+            "score": 0.5868,
+            "start": 81,
+            "end": 82
+          },
+          {
+            "text": "ubin",
+            "word": "ubin",
+            "label": "PRD",
+            "score": 0.5345,
+            "start": 158,
+            "end": 162
+          }
+        ],
+        "rule_only": [
+          {
+            "text": "DLH",
+            "label": "ORGANISASI",
+            "start_char": 0,
+            "end_char": 3,
+            "start_tok": 0,
+            "end_tok": 1,
+            "sources": [
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "Kota Bandung",
+            "label": "KOTA",
+            "start_char": 4,
+            "end_char": 16,
+            "start_tok": 1,
+            "end_tok": 3,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "Kecamatan Antapani",
+            "label": "KECAMATAN",
+            "start_char": 31,
+            "end_char": 49,
+            "start_tok": 5,
+            "end_tok": 7,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "LDPE",
+            "label": "JENIS_PLASTIK",
+            "start_char": 68,
+            "end_char": 72,
+            "start_tok": 9,
+            "end_tok": 10,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "daur ulang kimia",
+            "label": "PROSES_DAUR_ULANG",
+            "start_char": 133,
+            "end_char": 149,
+            "start_tok": 19,
+            "end_tok": 22,
+            "sources": [
+              "LEXICON_DOMAIN",
+              "PATTERN_RULE"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "ubin lantai",
+            "label": "BENDA_PLASTIK",
+            "start_char": 158,
+            "end_char": 169,
+            "start_tok": 23,
+            "end_tok": 25,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          }
+        ],
+        "hybrid": [
+          {
+            "text": "DLH",
+            "label": "ORGANISASI",
+            "start_char": 0,
+            "end_char": 3,
+            "start_tok": 0,
+            "end_tok": 1,
+            "sources": [
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "Kota Bandung",
+            "label": "KOTA",
+            "start_char": 4,
+            "end_char": 16,
+            "start_tok": 1,
+            "end_tok": 3,
+            "sources": [
+              "BERT(GPE)",
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": 0.4312
+          },
+          {
+            "text": "Kecamatan Antapani",
+            "label": "KECAMATAN",
+            "start_char": 31,
+            "end_char": 49,
+            "start_tok": 5,
+            "end_tok": 7,
+            "sources": [
+              "BERT(GPE)",
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": 0.917
+          },
+          {
+            "text": "LDPE",
+            "label": "JENIS_PLASTIK",
+            "start_char": 68,
+            "end_char": 72,
+            "start_tok": 9,
+            "end_tok": 10,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "daur ulang kimia",
+            "label": "PROSES_DAUR_ULANG",
+            "start_char": 133,
+            "end_char": 149,
+            "start_tok": 19,
+            "end_tok": 22,
+            "sources": [
+              "LEXICON_DOMAIN",
+              "PATTERN_RULE"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "ubin lantai",
+            "label": "BENDA_PLASTIK",
+            "start_char": 158,
+            "end_char": 169,
+            "start_tok": 23,
+            "end_tok": 25,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          }
+        ]
+      },
+      {
+        "id": "UNSEEN05",
+        "deskripsi": "Lembaga baru di luar kamus + polimer kode 7 & PVC + ekstrusi",
+        "text": "Kementerian Lingkungan Hidup mendorong pemilahan polycarbonate, nilon, dan PVC sebelum diolah melalui ekstrusi menjadi bangku.",
+        "gold": [
+          [
+            "Kementerian Lingkungan Hidup",
+            "ORGANISASI"
+          ],
+          [
+            "polycarbonate",
+            "JENIS_PLASTIK"
+          ],
+          [
+            "nilon",
+            "JENIS_PLASTIK"
+          ],
+          [
+            "PVC",
+            "JENIS_PLASTIK"
+          ],
+          [
+            "ekstrusi",
+            "PROSES_DAUR_ULANG"
+          ],
+          [
+            "bangku",
+            "BENDA_PLASTIK"
+          ]
+        ],
+        "bert_baseline": [
+          {
+            "text": "Kementerian Lingkungan Hidup",
+            "word": "kementerian lingkungan hidup",
+            "label": "NOR",
+            "score": 0.9271,
+            "start": 0,
+            "end": 28
+          },
+          {
+            "text": "polycarbonate",
+            "word": "polycarbonate",
+            "label": "PRD",
+            "score": 0.9238,
+            "start": 49,
+            "end": 62
+          },
+          {
+            "text": "nilon",
+            "word": "nilon",
+            "label": "PRD",
+            "score": 0.7606,
+            "start": 64,
+            "end": 69
+          },
+          {
+            "text": "PVC",
+            "word": "pvc",
+            "label": "PRD",
+            "score": 0.9098,
+            "start": 75,
+            "end": 78
+          }
+        ],
+        "rule_only": [
+          {
+            "text": "polycarbonate",
+            "label": "JENIS_PLASTIK",
+            "start_char": 49,
+            "end_char": 62,
+            "start_tok": 5,
+            "end_tok": 6,
+            "sources": [
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "nilon",
+            "label": "JENIS_PLASTIK",
+            "start_char": 64,
+            "end_char": 69,
+            "start_tok": 7,
+            "end_tok": 8,
+            "sources": [
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "PVC",
+            "label": "JENIS_PLASTIK",
+            "start_char": 75,
+            "end_char": 78,
+            "start_tok": 10,
+            "end_tok": 11,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "ekstrusi",
+            "label": "PROSES_DAUR_ULANG",
+            "start_char": 102,
+            "end_char": 110,
+            "start_tok": 14,
+            "end_tok": 15,
+            "sources": [
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "bangku",
+            "label": "BENDA_PLASTIK",
+            "start_char": 119,
+            "end_char": 125,
+            "start_tok": 16,
+            "end_tok": 17,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          }
+        ],
+        "hybrid": [
+          {
+            "text": "polycarbonate",
+            "label": "JENIS_PLASTIK",
+            "start_char": 49,
+            "end_char": 62,
+            "start_tok": 5,
+            "end_tok": 6,
+            "sources": [
+              "BERT(PRD)+MORFO",
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": 0.9238
+          },
+          {
+            "text": "nilon",
+            "label": "JENIS_PLASTIK",
+            "start_char": 64,
+            "end_char": 69,
+            "start_tok": 7,
+            "end_tok": 8,
+            "sources": [
+              "BERT(PRD)+MORFO",
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": 0.7606
+          },
+          {
+            "text": "PVC",
+            "label": "JENIS_PLASTIK",
+            "start_char": 75,
+            "end_char": 78,
+            "start_tok": 10,
+            "end_tok": 11,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "ekstrusi",
+            "label": "PROSES_DAUR_ULANG",
+            "start_char": 102,
+            "end_char": 110,
+            "start_tok": 14,
+            "end_tok": 15,
+            "sources": [
+              "LEXICON_DOMAIN"
+            ],
+            "bert_score": null
+          },
+          {
+            "text": "bangku",
+            "label": "BENDA_PLASTIK",
+            "start_char": 119,
+            "end_char": 125,
+            "start_tok": 16,
+            "end_tok": 17,
+            "sources": [
+              "GAZETTEER_ABOX"
+            ],
+            "bert_score": null
+          }
+        ]
+      },
+      {
+        "id": "UNSEEN06",
+        "deskripsi": "Uji negatif (kata ambigu 'V', 'other', 'bank sampah' generik, non-plastik)",
+        "text": "Pada lampiran V, sejumlah bank sampah dan other unit pengolahan hanya memisahkan botol kaca, kardus, serta kaleng aluminium karena bukan termasuk polimer.",
+        "gold": [],
+        "bert_baseline": [
+          {
+            "text": "V",
+            "word": "v",
+            "label": "PRD",
+            "score": 0.2495,
+            "start": 14,
+            "end": 15
+          },
+          {
+            "text": "sampah",
+            "word": "sampah",
+            "label": "ORG",
+            "score": 0.6442,
+            "start": 31,
+            "end": 37
+          },
+          {
+            "text": "botol kaca",
+            "word": "botol kaca",
+            "label": "PRD",
+            "score": 0.933,
+            "start": 81,
+            "end": 91
+          },
+          {
+            "text": "kardus",
+            "word": "kardus",
+            "label": "PRD",
+            "score": 0.8596,
+            "start": 93,
+            "end": 99
+          },
+          {
+            "text": "kaleng aluminium",
+            "word": "kaleng aluminium",
+            "label": "PRD",
+            "score": 0.925,
+            "start": 107,
+            "end": 123
+          },
+          {
+            "text": "polimer",
+            "word": "polimer",
+            "label": "PRD",
+            "score": 0.8196,
+            "start": 146,
+            "end": 153
+          }
+        ],
+        "rule_only": [],
+        "hybrid": []
+      }
+    ]
+  }
+}
