@@ -1,0 +1,249 @@
+{
+  "triples": {
+    "tbox": 124,
+    "abox_structured": 2365,
+    "abox_text": 98,
+    "abox_final": 2461,
+    "net_added_triples": 96,
+    "union_tbox_abox_final": 2585
+  },
+  "individuals_before": {
+    "BankSampah": 435,
+    "Kecamatan": 29,
+    "Kota": 1,
+    "JenisPlastik_spesifik_total": 7,
+    "JenisPlastik_per_subkelas": {
+      "PET": 1,
+      "HDPE": 1,
+      "PVC": 1,
+      "LDPE": 1,
+      "PP": 1,
+      "PS": 1,
+      "Other": 1
+    },
+    "JenisPlastik_eksplisit_umum": 0,
+    "ContohSampahPlastik": 0,
+    "ProsesDaurUlang": 0,
+    "ProdukDaurUlang": 18,
+    "total_individu_unik": 490
+  },
+  "individuals_after": {
+    "BankSampah": 435,
+    "Kecamatan": 29,
+    "Kota": 1,
+    "JenisPlastik_spesifik_total": 7,
+    "JenisPlastik_per_subkelas": {
+      "PET": 1,
+      "HDPE": 1,
+      "PVC": 1,
+      "LDPE": 1,
+      "PP": 1,
+      "PS": 1,
+      "Other": 1
+    },
+    "JenisPlastik_eksplisit_umum": 0,
+    "ContohSampahPlastik": 7,
+    "ProsesDaurUlang": 7,
+    "ProdukDaurUlang": 24,
+    "total_individu_unik": 510
+  },
+  "new_individuals_by_class": {
+    "ex:ProsesDaurUlang": 7,
+    "ex:ProdukDaurUlang": 6,
+    "ex:ContohSampahPlastik": 7
+  },
+  "new_individuals_list": {
+    "ex:Produk_CampuranAspalACWC": "ex:ProdukDaurUlang",
+    "ex:Produk_GranulatPET": "ex:ProdukDaurUlang",
+    "ex:Produk_KlemPemegangPipaParalon": "ex:ProdukDaurUlang",
+    "ex:Produk_PavingBlock": "ex:ProdukDaurUlang",
+    "ex:Produk_PavingBlokBeton": "ex:ProdukDaurUlang",
+    "ex:Produk_PoliesterStapleFiber": "ex:ProdukDaurUlang",
+    "ex:Proses_CompressionMolding": "ex:ProsesDaurUlang",
+    "ex:Proses_DaurUlangMekanis": "ex:ProsesDaurUlang",
+    "ex:Proses_Ekstrusi": "ex:ProsesDaurUlang",
+    "ex:Proses_MetodeKering": "ex:ProsesDaurUlang",
+    "ex:Proses_Pencucian": "ex:ProsesDaurUlang",
+    "ex:Proses_PengecilanUkuran": "ex:ProsesDaurUlang",
+    "ex:Proses_PengondisianSerpihan": "ex:ProsesDaurUlang",
+    "ex:Sampah_BotolPET": "ex:ContohSampahPlastik",
+    "ex:Sampah_BotolPlastik": "ex:ContohSampahPlastik",
+    "ex:Sampah_KemasanAirMineral": "ex:ContohSampahPlastik",
+    "ex:Sampah_PeralatanMakan": "ex:ContohSampahPlastik",
+    "ex:Sampah_PeralatanRumahTangga": "ex:ContohSampahPlastik",
+    "ex:Sampah_Pipa": "ex:ContohSampahPlastik",
+    "ex:Sampah_TutupBotol": "ex:ContohSampahPlastik"
+  },
+  "new_relations_count": 25,
+  "new_relations_by_predicate": {
+    "ex:dapatDiolahDengan": 8,
+    "ex:memilikiContohProduk": 7,
+    "ex:menghasilkanProduk": 3,
+    "ex:terbuatDari": 7
+  },
+  "new_relations": [
+    [
+      "ex:JenisPlastik_PET",
+      "ex:dapatDiolahDengan",
+      "ex:Proses_CompressionMolding"
+    ],
+    [
+      "ex:JenisPlastik_PET",
+      "ex:dapatDiolahDengan",
+      "ex:Proses_DaurUlangMekanis"
+    ],
+    [
+      "ex:JenisPlastik_PET",
+      "ex:dapatDiolahDengan",
+      "ex:Proses_Ekstrusi"
+    ],
+    [
+      "ex:JenisPlastik_PET",
+      "ex:dapatDiolahDengan",
+      "ex:Proses_Pencucian"
+    ],
+    [
+      "ex:JenisPlastik_PET",
+      "ex:dapatDiolahDengan",
+      "ex:Proses_PengecilanUkuran"
+    ],
+    [
+      "ex:JenisPlastik_PET",
+      "ex:dapatDiolahDengan",
+      "ex:Proses_PengondisianSerpihan"
+    ],
+    [
+      "ex:JenisPlastik_PP",
+      "ex:dapatDiolahDengan",
+      "ex:Proses_CompressionMolding"
+    ],
+    [
+      "ex:JenisPlastik_PVC",
+      "ex:dapatDiolahDengan",
+      "ex:Proses_MetodeKering"
+    ],
+    [
+      "ex:JenisPlastik_HDPE",
+      "ex:memilikiContohProduk",
+      "ex:Produk_PavingBlock"
+    ],
+    [
+      "ex:JenisPlastik_LDPE",
+      "ex:memilikiContohProduk",
+      "ex:Produk_PavingBlokBeton"
+    ],
+    [
+      "ex:JenisPlastik_PET",
+      "ex:memilikiContohProduk",
+      "ex:Produk_GranulatPET"
+    ],
+    [
+      "ex:JenisPlastik_PET",
+      "ex:memilikiContohProduk",
+      "ex:Produk_KlemPemegangPipaParalon"
+    ],
+    [
+      "ex:JenisPlastik_PET",
+      "ex:memilikiContohProduk",
+      "ex:Produk_PoliesterStapleFiber"
+    ],
+    [
+      "ex:JenisPlastik_PP",
+      "ex:memilikiContohProduk",
+      "ex:Produk_KlemPemegangPipaParalon"
+    ],
+    [
+      "ex:JenisPlastik_PVC",
+      "ex:memilikiContohProduk",
+      "ex:Produk_CampuranAspalACWC"
+    ],
+    [
+      "ex:Proses_CompressionMolding",
+      "ex:menghasilkanProduk",
+      "ex:Produk_KlemPemegangPipaParalon"
+    ],
+    [
+      "ex:Proses_Ekstrusi",
+      "ex:menghasilkanProduk",
+      "ex:Produk_GranulatPET"
+    ],
+    [
+      "ex:Proses_MetodeKering",
+      "ex:menghasilkanProduk",
+      "ex:Produk_CampuranAspalACWC"
+    ],
+    [
+      "ex:Sampah_BotolPET",
+      "ex:terbuatDari",
+      "ex:JenisPlastik_PET"
+    ],
+    [
+      "ex:Sampah_BotolPlastik",
+      "ex:terbuatDari",
+      "ex:JenisPlastik_PET"
+    ],
+    [
+      "ex:Sampah_KemasanAirMineral",
+      "ex:terbuatDari",
+      "ex:JenisPlastik_PET"
+    ],
+    [
+      "ex:Sampah_PeralatanMakan",
+      "ex:terbuatDari",
+      "ex:JenisPlastik_PP"
+    ],
+    [
+      "ex:Sampah_PeralatanRumahTangga",
+      "ex:terbuatDari",
+      "ex:JenisPlastik_PP"
+    ],
+    [
+      "ex:Sampah_Pipa",
+      "ex:terbuatDari",
+      "ex:JenisPlastik_PVC"
+    ],
+    [
+      "ex:Sampah_TutupBotol",
+      "ex:terbuatDari",
+      "ex:JenisPlastik_PP"
+    ]
+  ],
+  "cross_confirmed_relations": [
+    [
+      "ex:Kecamatan_BuahBatu",
+      "ex:bagianDariKota",
+      "ex:Kota_Bandung"
+    ],
+    [
+      "ex:BankSampah_BANDUNG23-0143",
+      "ex:beradaDiKecamatan",
+      "ex:Kecamatan_BuahBatu"
+    ]
+  ],
+  "enriched_search_terms": {
+    "ex:BankSampah_BANDUNG23-0143": [
+      "Bank Sampah Pinter"
+    ],
+    "ex:JenisPlastik_HDPE": [
+      "PE-HD"
+    ],
+    "ex:JenisPlastik_LDPE": [
+      "PE-LD",
+      "low-density polyethylene"
+    ],
+    "ex:JenisPlastik_PP": [
+      "polipropilen"
+    ],
+    "ex:JenisPlastik_PS": [
+      "polisterina"
+    ],
+    "ex:JenisPlastik_PVC": [
+      "V",
+      "polivinilklorida"
+    ],
+    "ex:Kecamatan_BuahBatu": [
+      "Kecamatan Buahbatu"
+    ]
+  },
+  "blocked_relations_excluded_count": 5
+}

@@ -1,0 +1,129 @@
+@prefix ex: <https://example.org/daurulang#> .
+@prefix schema: <https://schema.org/> .
+
+ex:BankSampah_BANDUNG23-0143 ex:beradaDiKecamatan ex:Kecamatan_BuahBatu ;
+    ex:search_terms "Bank Sampah Pinter" .
+
+ex:JenisPlastik_HDPE ex:memilikiContohProduk ex:Produk_PavingBlock ;
+    ex:search_terms "PE-HD" .
+
+ex:JenisPlastik_LDPE ex:memilikiContohProduk ex:Produk_PavingBlokBeton ;
+    ex:search_terms "PE-LD",
+        "low-density polyethylene" .
+
+ex:JenisPlastik_PS ex:search_terms "polisterina" .
+
+ex:Sampah_BotolPET a ex:ContohSampahPlastik ;
+    ex:search_terms "botol PET" ;
+    ex:terbuatDari ex:JenisPlastik_PET ;
+    schema:name "botol PET"@id .
+
+ex:Sampah_BotolPlastik a ex:ContohSampahPlastik ;
+    ex:search_terms "Botol plastik" ;
+    ex:terbuatDari ex:JenisPlastik_PET ;
+    schema:name "Botol plastik"@id .
+
+ex:Sampah_KemasanAirMineral a ex:ContohSampahPlastik ;
+    ex:search_terms "kemasan air mineral" ;
+    ex:terbuatDari ex:JenisPlastik_PET ;
+    schema:name "kemasan air mineral"@id .
+
+ex:Sampah_PeralatanMakan a ex:ContohSampahPlastik ;
+    ex:search_terms "peralatan makan" ;
+    ex:terbuatDari ex:JenisPlastik_PP ;
+    schema:name "peralatan makan"@id .
+
+ex:Sampah_PeralatanRumahTangga a ex:ContohSampahPlastik ;
+    ex:search_terms "peralatan rumah tangga" ;
+    ex:terbuatDari ex:JenisPlastik_PP ;
+    schema:name "peralatan rumah tangga"@id .
+
+ex:Sampah_Pipa a ex:ContohSampahPlastik ;
+    ex:search_terms "pipa" ;
+    ex:terbuatDari ex:JenisPlastik_PVC ;
+    schema:name "pipa"@id .
+
+ex:Sampah_TutupBotol a ex:ContohSampahPlastik ;
+    ex:search_terms "tutup botol" ;
+    ex:terbuatDari ex:JenisPlastik_PP ;
+    schema:name "tutup botol"@id .
+
+ex:JenisPlastik_PVC ex:dapatDiolahDengan ex:Proses_MetodeKering ;
+    ex:memilikiContohProduk ex:Produk_CampuranAspalACWC ;
+    ex:search_terms "V",
+        "polivinilklorida" .
+
+ex:Kecamatan_BuahBatu ex:bagianDariKota ex:Kota_Bandung ;
+    ex:search_terms "Kecamatan Buahbatu" .
+
+ex:Produk_PavingBlock a ex:ProdukDaurUlang ;
+    ex:search_terms "paving block" ;
+    schema:name "paving block"@id .
+
+ex:Produk_PavingBlokBeton a ex:ProdukDaurUlang ;
+    ex:search_terms "paving blok beton" ;
+    schema:name "paving blok beton"@id .
+
+ex:Produk_PoliesterStapleFiber a ex:ProdukDaurUlang ;
+    ex:search_terms "poliester staple fiber" ;
+    schema:name "poliester staple fiber"@id .
+
+ex:Proses_DaurUlangMekanis a ex:ProsesDaurUlang ;
+    ex:search_terms "daur ulang dengan mekanis",
+        "daur ulang mekanis" ;
+    schema:name "daur ulang mekanis"@id .
+
+ex:Proses_Ekstrusi a ex:ProsesDaurUlang ;
+    ex:menghasilkanProduk ex:Produk_GranulatPET ;
+    ex:search_terms "ekstrusi" ;
+    schema:name "ekstrusi"@id .
+
+ex:Proses_MetodeKering a ex:ProsesDaurUlang ;
+    ex:menghasilkanProduk ex:Produk_CampuranAspalACWC ;
+    ex:search_terms "metode kering" ;
+    schema:name "metode kering"@id .
+
+ex:Proses_Pencucian a ex:ProsesDaurUlang ;
+    ex:search_terms "pencucian" ;
+    schema:name "pencucian"@id .
+
+ex:Proses_PengecilanUkuran a ex:ProsesDaurUlang ;
+    ex:search_terms "pengecilan ukuran" ;
+    schema:name "pengecilan ukuran"@id .
+
+ex:Proses_PengondisianSerpihan a ex:ProsesDaurUlang ;
+    ex:search_terms "pengondisian serpihan" ;
+    schema:name "pengondisian serpihan"@id .
+
+ex:Produk_CampuranAspalACWC a ex:ProdukDaurUlang ;
+    ex:search_terms "campuran aspal AC-WC" ;
+    schema:name "campuran aspal AC-WC"@id .
+
+ex:Produk_GranulatPET a ex:ProdukDaurUlang ;
+    ex:search_terms "granulat PET" ;
+    schema:name "granulat PET"@id .
+
+ex:Proses_CompressionMolding a ex:ProsesDaurUlang ;
+    ex:menghasilkanProduk ex:Produk_KlemPemegangPipaParalon ;
+    ex:search_terms "compression molding" ;
+    schema:name "compression molding"@id .
+
+ex:JenisPlastik_PET ex:dapatDiolahDengan ex:Proses_CompressionMolding,
+        ex:Proses_DaurUlangMekanis,
+        ex:Proses_Ekstrusi,
+        ex:Proses_Pencucian,
+        ex:Proses_PengecilanUkuran,
+        ex:Proses_PengondisianSerpihan ;
+    ex:memilikiContohProduk ex:Produk_GranulatPET,
+        ex:Produk_KlemPemegangPipaParalon,
+        ex:Produk_PoliesterStapleFiber .
+
+ex:JenisPlastik_PP ex:dapatDiolahDengan ex:Proses_CompressionMolding ;
+    ex:memilikiContohProduk ex:Produk_KlemPemegangPipaParalon ;
+    ex:search_terms "polipropilen" .
+
+ex:Produk_KlemPemegangPipaParalon a ex:ProdukDaurUlang ;
+    ex:search_terms "klem pemegang pipa paralon",
+        "klem pipa paralon" ;
+    schema:name "klem pemegang pipa paralon"@id .
+
