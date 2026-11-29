@@ -1,0 +1,1937 @@
+{
+  "metadata": {
+    "sbert_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "tbox_reference": "ontology_tbox.ttl",
+    "total_artikel": 12,
+    "total_validated_unique_relations": 27,
+    "distribusi_predikat_unik": {
+      "ex:bagianDariKota": 1,
+      "ex:beradaDiKecamatan": 1,
+      "ex:dapatDiolahDengan": 8,
+      "ex:memilikiContohProduk": 7,
+      "ex:menghasilkanProduk": 3,
+      "ex:terbuatDari": 7
+    },
+    "total_blocked_relations": 5
+  },
+  "validated_unique_relations": [
+    {
+      "subject": "ex:Kecamatan_BuahBatu",
+      "subject_class": "ex:Kecamatan",
+      "subject_label": "Kecamatan Buahbatu",
+      "predicate": "ex:bagianDariKota",
+      "object": "ex:Kota_Bandung",
+      "object_class": "ex:Kota",
+      "object_label": "Kota Bandung",
+      "max_sbert_score": 0.7291,
+      "sources": [
+        "ART003|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:BankSampah_BANDUNG23-0143",
+      "subject_class": "ex:BankSampah",
+      "subject_label": "Bank Sampah Pinter",
+      "predicate": "ex:beradaDiKecamatan",
+      "object": "ex:Kecamatan_BuahBatu",
+      "object_class": "ex:Kecamatan",
+      "object_label": "Kecamatan Buahbatu",
+      "max_sbert_score": 0.8346,
+      "sources": [
+        "ART003|teks_kutipan",
+        "ART003|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PET",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PET",
+      "predicate": "ex:dapatDiolahDengan",
+      "object": "ex:Proses_CompressionMolding",
+      "object_class": "ex:ProsesDaurUlang",
+      "object_label": "compression molding",
+      "max_sbert_score": 0.7004,
+      "sources": [
+        "ART006|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PET",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PET",
+      "predicate": "ex:dapatDiolahDengan",
+      "object": "ex:Proses_DaurUlangMekanis",
+      "object_class": "ex:ProsesDaurUlang",
+      "object_label": "daur ulang mekanis",
+      "max_sbert_score": 0.8316,
+      "sources": [
+        "ART005|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PET",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PET",
+      "predicate": "ex:dapatDiolahDengan",
+      "object": "ex:Proses_Ekstrusi",
+      "object_class": "ex:ProsesDaurUlang",
+      "object_label": "ekstrusi",
+      "max_sbert_score": 0.7572,
+      "sources": [
+        "ART005|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PET",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PET",
+      "predicate": "ex:dapatDiolahDengan",
+      "object": "ex:Proses_Pencucian",
+      "object_class": "ex:ProsesDaurUlang",
+      "object_label": "pencucian",
+      "max_sbert_score": 0.7545,
+      "sources": [
+        "ART005|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PET",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PET",
+      "predicate": "ex:dapatDiolahDengan",
+      "object": "ex:Proses_PengecilanUkuran",
+      "object_class": "ex:ProsesDaurUlang",
+      "object_label": "pengecilan ukuran",
+      "max_sbert_score": 0.7141,
+      "sources": [
+        "ART005|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PET",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PET",
+      "predicate": "ex:dapatDiolahDengan",
+      "object": "ex:Proses_PengondisianSerpihan",
+      "object_class": "ex:ProsesDaurUlang",
+      "object_label": "pengondisian serpihan",
+      "max_sbert_score": 0.6922,
+      "sources": [
+        "ART005|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PP",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PP",
+      "predicate": "ex:dapatDiolahDengan",
+      "object": "ex:Proses_CompressionMolding",
+      "object_class": "ex:ProsesDaurUlang",
+      "object_label": "compression molding",
+      "max_sbert_score": 0.7616,
+      "sources": [
+        "ART006|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PVC",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PVC",
+      "predicate": "ex:dapatDiolahDengan",
+      "object": "ex:Proses_MetodeKering",
+      "object_class": "ex:ProsesDaurUlang",
+      "object_label": "metode kering",
+      "max_sbert_score": 0.6014,
+      "sources": [
+        "ART007|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_HDPE",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "HDPE",
+      "predicate": "ex:memilikiContohProduk",
+      "object": "ex:Produk_PavingBlock",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "paving block",
+      "max_sbert_score": 0.8647,
+      "sources": [
+        "ART008|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_LDPE",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "LDPE",
+      "predicate": "ex:memilikiContohProduk",
+      "object": "ex:Produk_PavingBlokBeton",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "paving blok beton",
+      "max_sbert_score": 0.8869,
+      "sources": [
+        "ART009|teks_kutipan",
+        "ART009|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PET",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PET",
+      "predicate": "ex:memilikiContohProduk",
+      "object": "ex:Produk_GranulatPET",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "granulat PET",
+      "max_sbert_score": 0.853,
+      "sources": [
+        "ART005|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PET",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PET",
+      "predicate": "ex:memilikiContohProduk",
+      "object": "ex:Produk_KlemPemegangPipaParalon",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "klem pipa paralon",
+      "max_sbert_score": 0.8098,
+      "sources": [
+        "ART006|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PET",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PET",
+      "predicate": "ex:memilikiContohProduk",
+      "object": "ex:Produk_PoliesterStapleFiber",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "poliester staple fiber",
+      "max_sbert_score": 0.9243,
+      "sources": [
+        "ART011|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PP",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PP",
+      "predicate": "ex:memilikiContohProduk",
+      "object": "ex:Produk_KlemPemegangPipaParalon",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "klem pipa paralon",
+      "max_sbert_score": 0.6399,
+      "sources": [
+        "ART006|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PVC",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PVC",
+      "predicate": "ex:memilikiContohProduk",
+      "object": "ex:Produk_CampuranAspalACWC",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "campuran aspal AC-WC",
+      "max_sbert_score": 0.8205,
+      "sources": [
+        "ART007|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:Proses_CompressionMolding",
+      "subject_class": "ex:ProsesDaurUlang",
+      "subject_label": "compression molding",
+      "predicate": "ex:menghasilkanProduk",
+      "object": "ex:Produk_KlemPemegangPipaParalon",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "klem pemegang pipa paralon",
+      "max_sbert_score": 0.7955,
+      "sources": [
+        "ART006|teks_kutipan",
+        "ART006|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:Proses_Ekstrusi",
+      "subject_class": "ex:ProsesDaurUlang",
+      "subject_label": "ekstrusi",
+      "predicate": "ex:menghasilkanProduk",
+      "object": "ex:Produk_GranulatPET",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "granulat PET",
+      "max_sbert_score": 0.9453,
+      "sources": [
+        "ART005|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:Proses_MetodeKering",
+      "subject_class": "ex:ProsesDaurUlang",
+      "subject_label": "metode kering",
+      "predicate": "ex:menghasilkanProduk",
+      "object": "ex:Produk_CampuranAspalACWC",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "campuran aspal AC-WC",
+      "max_sbert_score": 0.6318,
+      "sources": [
+        "ART007|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:Sampah_BotolPET",
+      "subject_class": "ex:ContohSampahPlastik",
+      "subject_label": "botol PET",
+      "predicate": "ex:terbuatDari",
+      "object": "ex:JenisPlastik_PET",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "PET",
+      "max_sbert_score": 0.758,
+      "sources": [
+        "ART004|teks_parafrasa",
+        "ART005|teks_parafrasa",
+        "ART011|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:Sampah_BotolPlastik",
+      "subject_class": "ex:ContohSampahPlastik",
+      "subject_label": "Botol plastik",
+      "predicate": "ex:terbuatDari",
+      "object": "ex:JenisPlastik_PET",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "PET",
+      "max_sbert_score": 0.657,
+      "sources": [
+        "ART004|teks_kutipan"
+      ]
+    },
+    {
+      "subject": "ex:Sampah_KemasanAirMineral",
+      "subject_class": "ex:ContohSampahPlastik",
+      "subject_label": "kemasan air mineral",
+      "predicate": "ex:terbuatDari",
+      "object": "ex:JenisPlastik_PET",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "PET",
+      "max_sbert_score": 0.8071,
+      "sources": [
+        "ART006|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:Sampah_PeralatanMakan",
+      "subject_class": "ex:ContohSampahPlastik",
+      "subject_label": "peralatan makan",
+      "predicate": "ex:terbuatDari",
+      "object": "ex:JenisPlastik_PP",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "PP",
+      "max_sbert_score": 0.4531,
+      "sources": [
+        "ART002|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:Sampah_PeralatanRumahTangga",
+      "subject_class": "ex:ContohSampahPlastik",
+      "subject_label": "peralatan rumah tangga",
+      "predicate": "ex:terbuatDari",
+      "object": "ex:JenisPlastik_PP",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "PP",
+      "max_sbert_score": 0.4792,
+      "sources": [
+        "ART006|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:Sampah_Pipa",
+      "subject_class": "ex:ContohSampahPlastik",
+      "subject_label": "pipa",
+      "predicate": "ex:terbuatDari",
+      "object": "ex:JenisPlastik_PVC",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "PVC",
+      "max_sbert_score": 0.8758,
+      "sources": [
+        "ART007|teks_kutipan",
+        "ART007|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:Sampah_TutupBotol",
+      "subject_class": "ex:ContohSampahPlastik",
+      "subject_label": "tutup botol",
+      "predicate": "ex:terbuatDari",
+      "object": "ex:JenisPlastik_PP",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "PP",
+      "max_sbert_score": 0.4792,
+      "sources": [
+        "ART002|teks_parafrasa"
+      ]
+    }
+  ],
+  "blocked_relations_audit": [
+    {
+      "segmen": "ART002|teks_parafrasa",
+      "subject_text": "furnitur",
+      "predicate": "ex:terbuatDari",
+      "object_text": "PP",
+      "sbert_score": 0.3282,
+      "serialization": "furnitur terbuat dari PP.",
+      "reason": "Skor SBERT Serialization (0.3282) di bawah ambang (0.45)"
+    },
+    {
+      "segmen": "ART002|teks_parafrasa",
+      "subject_text": "ember",
+      "predicate": "ex:terbuatDari",
+      "object_text": "PP",
+      "sbert_score": 0.3753,
+      "serialization": "ember terbuat dari PP.",
+      "reason": "Skor SBERT Serialization (0.3753) di bawah ambang (0.45)"
+    },
+    {
+      "segmen": "ART004|teks_kutipan",
+      "subject_text": "Bank Sampah Resik",
+      "subject_uri_candidate": "ex:BankSampah_BANDUNG23-0059",
+      "subject_er_status": "CANDIDATE_REVIEW",
+      "predicate": "ex:menerimaJenisPlastik",
+      "object_text": "PET",
+      "object_uri_candidate": "ex:JenisPlastik_PET",
+      "object_er_status": "RESOLVED_ABOX_EXACT",
+      "sbert_score": 0.7532,
+      "serialization": "Bank Sampah Resik menerima jenis plastik PET.",
+      "evidence": "Pemicu penerimaan bank sampah + JenisPlastik",
+      "reason": "DIBLOKIR oleh ER Verification Gate: Entitas 'Bank Sampah Resik' berstatus ER 'CANDIDATE_REVIEW' (belum terverifikasi/ambigu)"
+    },
+    {
+      "segmen": "ART004|teks_parafrasa",
+      "subject_text": "Bank Sampah Resik",
+      "subject_uri_candidate": "ex:BankSampah_BANDUNG23-0059",
+      "subject_er_status": "CANDIDATE_REVIEW",
+      "predicate": "ex:menerimaJenisPlastik",
+      "object_text": "PET",
+      "object_uri_candidate": "ex:JenisPlastik_PET",
+      "object_er_status": "RESOLVED_ABOX_EXACT",
+      "sbert_score": 0.765,
+      "serialization": "Bank Sampah Resik menerima jenis plastik PET.",
+      "evidence": "Pemicu penerimaan bank sampah + JenisPlastik",
+      "reason": "DIBLOKIR oleh ER Verification Gate: Entitas 'Bank Sampah Resik' berstatus ER 'CANDIDATE_REVIEW' (belum terverifikasi/ambigu)"
+    },
+    {
+      "segmen": "ART010|teks_parafrasa",
+      "subject_text": "styrofoam",
+      "subject_uri_candidate": null,
+      "subject_er_status": "UNRESOLVED_SUBTYPE",
+      "predicate": "ex:dapatDiolahDengan",
+      "object_text": "ekstrusi",
+      "object_uri_candidate": "ex:Proses_Ekstrusi",
+      "object_er_status": "NEW_ENTITY_DEDUPLICATED",
+      "sbert_score": 0.6677,
+      "serialization": "styrofoam dapat diolah dengan ekstrusi.",
+      "evidence": "Pemicu proses pengolahan dalam kalimat",
+      "reason": "DIBLOKIR oleh ER Verification Gate: Entitas 'styrofoam' berstatus ER 'UNRESOLVED_SUBTYPE' (belum terverifikasi/ambigu)"
+    }
+  ],
+  "artikel": [
+    {
+      "id_artikel": "ART001",
+      "judul": "Ahli: Daur ulang solusi persoalan sampah plastik di kota besar",
+      "sumber": "ANTARA",
+      "tanggal_publikasi": "2020",
+      "url": "https://www.antaranews.com/berita/1687234/ahli-daur-ulang-solusi-persoalan-sampah-plastik-di-kota-besar?page=1",
+      "topik": "Klasifikasi resin dan sinonim",
+      "target_pengujian": "NER; ER",
+      "catatan_validasi": "Teks halaman artikel; klasifikasi Other bukan daftar lengkap seluruh bahan kode 7.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Kode 7 untuk OTHER. Ada empat jenis plastik yang termasuk dalam kategori ini, yaitu styrene acrylonitrile (SAN), acrylonitrile butadiene styrene (ABS), polycarbonate (PC) dan nylon).",
+          "baseline_pure_sbert_relations": [],
+          "validated_relations": [],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "PET juga dikenal sebagai PETE atau polyethylene terephthalate. HDPE memiliki sebutan PE-HD, PVC dapat ditulis V, sedangkan LDPE disebut pula PE-LD. Kode resin 5 merupakan PP dan kode 6 merupakan PS. Kategori Other mencakup antara lain PC, SAN, ABS, dan nilon.",
+          "baseline_pure_sbert_relations": [],
+          "validated_relations": [],
+          "blocked_relations": []
+        }
+      }
+    },
+    {
+      "id_artikel": "ART002",
+      "judul": "Kajian Produk Sampah Plastik Diterima oleh Bank Sampah Berdasarkan Resin Kode The Society of the Plastic Industry (SPI)",
+      "sumber": "Prosiding FTSP Series — Itenas",
+      "tanggal_publikasi": "2025-03-12",
+      "url": "https://eproceeding.itenas.ac.id/index.php/ftsp/article/view/3918",
+      "topik": "Plastik di bank sampah Bandung",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; temuan agregat, tidak membuktikan penerimaan resin pada setiap bank sampah.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Produk lainnya yang banyak ditemukan memiliki resin kode PET dan LDPE.",
+          "baseline_pure_sbert_relations": [],
+          "validated_relations": [],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Kajian literatur tentang bank sampah di Kota Bandung menemukan bahwa kategori PP menonjol pada sampah peralatan makan, furnitur, ember dan tutup botol. PET serta LDPE juga banyak ditemukan.",
+          "baseline_pure_sbert_relations": [],
+          "validated_relations": [
+            {
+              "subject": "ex:Sampah_PeralatanMakan",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "peralatan makan",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_PP",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PP",
+              "sbert_score": 0.4531,
+              "serialization": "peralatan makan terbuat dari PP.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "peralatan makan memiliki contoh produk daur ulang PP.",
+                  "score": 0.5936
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "peralatan makan terbuat dari PP.",
+                  "score": 0.4531
+                }
+              ],
+              "evidence": "Klausa input terdekat antara JENIS_PLASTIK dan ContohSampahPlastik",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:Sampah_TutupBotol",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "tutup botol",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_PP",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PP",
+              "sbert_score": 0.4792,
+              "serialization": "tutup botol terbuat dari PP.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "tutup botol memiliki contoh produk daur ulang PP.",
+                  "score": 0.6149
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "tutup botol terbuat dari PP.",
+                  "score": 0.4792
+                }
+              ],
+              "evidence": "Klausa input terdekat antara JENIS_PLASTIK dan ContohSampahPlastik",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": [
+            {
+              "subject_text": "furnitur",
+              "predicate": "ex:terbuatDari",
+              "object_text": "PP",
+              "sbert_score": 0.3282,
+              "serialization": "furnitur terbuat dari PP.",
+              "reason": "Skor SBERT Serialization (0.3282) di bawah ambang (0.45)"
+            },
+            {
+              "subject_text": "ember",
+              "predicate": "ex:terbuatDari",
+              "object_text": "PP",
+              "sbert_score": 0.3753,
+              "serialization": "ember terbuat dari PP.",
+              "reason": "Skor SBERT Serialization (0.3753) di bawah ambang (0.45)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART003",
+      "judul": "Kecamatan Buahbatu: Pertumbuhan Penduduk vs Pengolahan Sampah",
+      "sumber": "Open Data Kota Bandung",
+      "tanggal_publikasi": "",
+      "url": "https://opendata.bandung.go.id/artikel/kecamatan-buahbatu-pertumbuhan-penduduk-vs-pengolahan-sampah-",
+      "topik": "Lokasi bank sampah",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Cuplikan indeks pencarian; halaman tidak menampilkan teks penuh saat diperiksa. Cocokkan dengan BANDUNG23-0143; jenis resin belum disebut.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Kecamatan Buahbatu mengelola Bank Sampah Pinter",
+          "baseline_pure_sbert_relations": [
+            {
+              "subject": "ex:BankSampah_BANDUNG23-0143",
+              "predicate": "ex:beradaDiKecamatan",
+              "object": "ex:Kecamatan_BuahBatu",
+              "subject_text": "Bank Sampah Pinter",
+              "object_text": "Kecamatan Buahbatu",
+              "sbert_score": 0.8346
+            }
+          ],
+          "validated_relations": [
+            {
+              "subject": "ex:BankSampah_BANDUNG23-0143",
+              "subject_class": "ex:BankSampah",
+              "subject_text": "Bank Sampah Pinter",
+              "predicate": "ex:beradaDiKecamatan",
+              "object": "ex:Kecamatan_BuahBatu",
+              "object_class": "ex:Kecamatan",
+              "object_text": "Kecamatan Buahbatu",
+              "sbert_score": 0.8346,
+              "serialization": "Bank Sampah Pinter berada di kecamatan Kecamatan Buahbatu.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:beradaDiKecamatan",
+                  "serialization": "Bank Sampah Pinter berada di kecamatan Kecamatan Buahbatu.",
+                  "score": 0.8346
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "Bank Sampah Pinter dapat diolah dengan Kecamatan Buahbatu.",
+                  "score": 0.7968
+                },
+                {
+                  "predicate": "ex:menerimaJenisPlastik",
+                  "serialization": "Bank Sampah Pinter menerima jenis plastik Kecamatan Buahbatu.",
+                  "score": 0.6956
+                }
+              ],
+              "evidence": "Co-occurrence BankSampah & Kecamatan dalam kalimat",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Bank Sampah Pinter dikelola di Kecamatan Buahbatu, Kota Bandung. Jenis sampah dalam kegiatan penimbangan mencakup plastik, ember campur, logam, kertas dan botol kaca.",
+          "baseline_pure_sbert_relations": [],
+          "validated_relations": [
+            {
+              "subject": "ex:BankSampah_BANDUNG23-0143",
+              "subject_class": "ex:BankSampah",
+              "subject_text": "Bank Sampah Pinter",
+              "predicate": "ex:beradaDiKecamatan",
+              "object": "ex:Kecamatan_BuahBatu",
+              "object_class": "ex:Kecamatan",
+              "object_text": "Kecamatan Buahbatu",
+              "sbert_score": 0.7513,
+              "serialization": "Bank Sampah Pinter berada di kecamatan Kecamatan Buahbatu.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:beradaDiKecamatan",
+                  "serialization": "Bank Sampah Pinter berada di kecamatan Kecamatan Buahbatu.",
+                  "score": 0.7513
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "Bank Sampah Pinter dapat diolah dengan Kecamatan Buahbatu.",
+                  "score": 0.5283
+                },
+                {
+                  "predicate": "ex:menerimaJenisPlastik",
+                  "serialization": "Bank Sampah Pinter menerima jenis plastik Kecamatan Buahbatu.",
+                  "score": 0.4209
+                }
+              ],
+              "evidence": "Co-occurrence BankSampah & Kecamatan dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:Kecamatan_BuahBatu",
+              "subject_class": "ex:Kecamatan",
+              "subject_text": "Kecamatan Buahbatu",
+              "predicate": "ex:bagianDariKota",
+              "object": "ex:Kota_Bandung",
+              "object_class": "ex:Kota",
+              "object_text": "Kota Bandung",
+              "sbert_score": 0.7291,
+              "serialization": "Kecamatan Buahbatu bagian dari kota Kota Bandung.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:beradaDiKecamatan",
+                  "serialization": "Kecamatan Buahbatu berada di kecamatan Kota Bandung.",
+                  "score": 0.7565
+                },
+                {
+                  "predicate": "ex:bagianDariKota",
+                  "serialization": "Kecamatan Buahbatu bagian dari kota Kota Bandung.",
+                  "score": 0.7291
+                }
+              ],
+              "evidence": "Co-occurrence Kecamatan & Kota dalam kalimat",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        }
+      }
+    },
+    {
+      "id_artikel": "ART004",
+      "judul": "Cerita Direktur BSR Marina Puspita, Tukar 108 Keping Emas dengan Sampah",
+      "sumber": "iNews Jabar",
+      "tanggal_publikasi": "2021-02-19",
+      "url": "https://jabar.inews.id/amp/berita/cerita-direktur-bsr-marina-puspita-tukar-108-keping-emas-dengan-sampah/2",
+      "topik": "Penerimaan plastik bank sampah",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Teks artikel; kandidat pencocokan BANDUNG23-0059. Informasi historis, perlu verifikasi identitas dan kondisi terkini.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Bank Sampah Resik menerima dus, PET (Botol plastik) bersih dan kotor, gelas minuman, macam-macam plastik, kresek, botol kaca hingga arsip.",
+          "baseline_pure_sbert_relations": [
+            {
+              "subject": "ex:BankSampah_BANDUNG23-0059",
+              "predicate": "ex:menerimaJenisPlastik",
+              "object": "ex:JenisPlastik_PET",
+              "subject_text": "Bank Sampah Resik",
+              "object_text": "PET",
+              "sbert_score": 0.7532
+            }
+          ],
+          "validated_relations": [
+            {
+              "subject": "ex:Sampah_BotolPlastik",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "Botol plastik",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_PET",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PET",
+              "sbert_score": 0.657,
+              "serialization": "Botol plastik terbuat dari PET.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "Botol plastik memiliki contoh produk daur ulang PET.",
+                  "score": 0.7483
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "Botol plastik terbuat dari PET.",
+                  "score": 0.657
+                }
+              ],
+              "evidence": "Pola apositif kurung '<RESIN> (<BENDA>)'",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": [
+            {
+              "subject_text": "Bank Sampah Resik",
+              "subject_uri_candidate": "ex:BankSampah_BANDUNG23-0059",
+              "subject_er_status": "CANDIDATE_REVIEW",
+              "predicate": "ex:menerimaJenisPlastik",
+              "object_text": "PET",
+              "object_uri_candidate": "ex:JenisPlastik_PET",
+              "object_er_status": "RESOLVED_ABOX_EXACT",
+              "sbert_score": 0.7532,
+              "serialization": "Bank Sampah Resik menerima jenis plastik PET.",
+              "evidence": "Pemicu penerimaan bank sampah + JenisPlastik",
+              "reason": "DIBLOKIR oleh ER Verification Gate: Entitas 'Bank Sampah Resik' berstatus ER 'CANDIDATE_REVIEW' (belum terverifikasi/ambigu)"
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Pada pemberitaan tahun 2021, Bank Sampah Resik di Kota Bandung dilaporkan menerima botol PET dalam kondisi bersih maupun kotor. Bank sampah tersebut juga menerima beberapa jenis sampah nonplastik.",
+          "baseline_pure_sbert_relations": [
+            {
+              "subject": "ex:BankSampah_BANDUNG23-0059",
+              "predicate": "ex:menerimaJenisPlastik",
+              "object": "ex:JenisPlastik_PET",
+              "subject_text": "Bank Sampah Resik",
+              "object_text": "PET",
+              "sbert_score": 0.785
+            }
+          ],
+          "validated_relations": [
+            {
+              "subject": "ex:Sampah_BotolPET",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "botol PET",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_PET",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PET",
+              "sbert_score": 0.758,
+              "serialization": "botol PET terbuat dari PET.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "botol PET terbuat dari PET.",
+                  "score": 0.758
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "botol PET memiliki contoh produk daur ulang PET.",
+                  "score": 0.755
+                }
+              ],
+              "evidence": "Entitas bersarang (BENDA_PLASTIK memuat JENIS_PLASTIK)",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": [
+            {
+              "subject_text": "Bank Sampah Resik",
+              "subject_uri_candidate": "ex:BankSampah_BANDUNG23-0059",
+              "subject_er_status": "CANDIDATE_REVIEW",
+              "predicate": "ex:menerimaJenisPlastik",
+              "object_text": "PET",
+              "object_uri_candidate": "ex:JenisPlastik_PET",
+              "object_er_status": "RESOLVED_ABOX_EXACT",
+              "sbert_score": 0.765,
+              "serialization": "Bank Sampah Resik menerima jenis plastik PET.",
+              "evidence": "Pemicu penerimaan bank sampah + JenisPlastik",
+              "reason": "DIBLOKIR oleh ER Verification Gate: Entitas 'Bank Sampah Resik' berstatus ER 'CANDIDATE_REVIEW' (belum terverifikasi/ambigu)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART005",
+      "judul": "Daur Ulang Plastik Botol PET (Polyethylene Terephtalate) dengan Siklus Bottle-to-Bottle",
+      "sumber": "ITS Repository",
+      "tanggal_publikasi": "2019",
+      "url": "https://repository.its.ac.id/61460/",
+      "topik": "Daur ulang mekanis PET",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak tugas akhir; rancangan pabrik, bukan bukti fasilitas sudah beroperasi.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Proses yang digunakan dalam pendauran ulang yang akan dilakukan ini adalah proses daur ulang dengan mekanis.",
+          "baseline_pure_sbert_relations": [],
+          "validated_relations": [],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Rancangan pengolahan botol PET menggunakan daur ulang mekanis dengan pengecilan ukuran, pencucian dan pengondisian serpihan. Pada rancangan tersebut, ekstrusi menghasilkan granulat PET.",
+          "baseline_pure_sbert_relations": [
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_BotolPET",
+              "subject_text": "PET",
+              "object_text": "botol PET",
+              "sbert_score": 0.8227
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_DaurUlangMekanis",
+              "subject_text": "PET",
+              "object_text": "daur ulang mekanis",
+              "sbert_score": 0.8419
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_PengecilanUkuran",
+              "subject_text": "PET",
+              "object_text": "pengecilan ukuran",
+              "sbert_score": 0.7604
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_Ekstrusi",
+              "subject_text": "PET",
+              "object_text": "ekstrusi",
+              "sbert_score": 0.7519
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_GranulatPET",
+              "subject_text": "PET",
+              "object_text": "granulat PET",
+              "sbert_score": 0.8275
+            },
+            {
+              "subject": "ex:Proses_DaurUlangMekanis",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_BotolPET",
+              "subject_text": "daur ulang mekanis",
+              "object_text": "botol PET",
+              "sbert_score": 0.8842
+            },
+            {
+              "subject": "ex:Proses_DaurUlangMekanis",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_GranulatPET",
+              "subject_text": "daur ulang mekanis",
+              "object_text": "granulat PET",
+              "sbert_score": 0.8458
+            },
+            {
+              "subject": "ex:Proses_PengecilanUkuran",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_BotolPET",
+              "subject_text": "pengecilan ukuran",
+              "object_text": "botol PET",
+              "sbert_score": 0.8018
+            },
+            {
+              "subject": "ex:Proses_Pencucian",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_BotolPET",
+              "subject_text": "pencucian",
+              "object_text": "botol PET",
+              "sbert_score": 0.807
+            },
+            {
+              "subject": "ex:Proses_Pencucian",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_GranulatPET",
+              "subject_text": "pencucian",
+              "object_text": "granulat PET",
+              "sbert_score": 0.7611
+            },
+            {
+              "subject": "ex:Proses_PengondisianSerpihan",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_BotolPET",
+              "subject_text": "pengondisian serpihan",
+              "object_text": "botol PET",
+              "sbert_score": 0.7993
+            },
+            {
+              "subject": "ex:Proses_Ekstrusi",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_BotolPET",
+              "subject_text": "ekstrusi",
+              "object_text": "botol PET",
+              "sbert_score": 0.8252
+            }
+          ],
+          "validated_relations": [
+            {
+              "subject": "ex:Sampah_BotolPET",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "botol PET",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_PET",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PET",
+              "sbert_score": 0.7308,
+              "serialization": "botol PET terbuat dari PET.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "botol PET memiliki contoh produk daur ulang PET.",
+                  "score": 0.8387
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "botol PET terbuat dari PET.",
+                  "score": 0.7308
+                }
+              ],
+              "evidence": "Entitas bersarang (BENDA_PLASTIK memuat JENIS_PLASTIK)",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PET",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_DaurUlangMekanis",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "daur ulang mekanis",
+              "sbert_score": 0.8316,
+              "serialization": "PET dapat diolah dengan daur ulang mekanis.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "PET dapat diolah dengan daur ulang mekanis.",
+                  "score": 0.8316
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PET terbuat dari daur ulang mekanis.",
+                  "score": 0.828
+                },
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "PET menghasilkan produk daur ulang mekanis.",
+                  "score": 0.8153
+                }
+              ],
+              "evidence": "Pemicu proses pengolahan dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PET",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_PengecilanUkuran",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "pengecilan ukuran",
+              "sbert_score": 0.7141,
+              "serialization": "PET dapat diolah dengan pengecilan ukuran.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "PET dapat diolah dengan pengecilan ukuran.",
+                  "score": 0.7141
+                },
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "PET menghasilkan produk pengecilan ukuran.",
+                  "score": 0.7013
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PET terbuat dari pengecilan ukuran.",
+                  "score": 0.6621
+                }
+              ],
+              "evidence": "Pemicu proses pengolahan dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PET",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_Pencucian",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "pencucian",
+              "sbert_score": 0.7545,
+              "serialization": "PET dapat diolah dengan pencucian.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "PET menghasilkan produk pencucian.",
+                  "score": 0.7648
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PET terbuat dari pencucian.",
+                  "score": 0.755
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "PET dapat diolah dengan pencucian.",
+                  "score": 0.7545
+                }
+              ],
+              "evidence": "Pemicu proses pengolahan dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PET",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_PengondisianSerpihan",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "pengondisian serpihan",
+              "sbert_score": 0.6922,
+              "serialization": "PET dapat diolah dengan pengondisian serpihan.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "PET menghasilkan produk pengondisian serpihan.",
+                  "score": 0.6932
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "PET dapat diolah dengan pengondisian serpihan.",
+                  "score": 0.6922
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PET terbuat dari pengondisian serpihan.",
+                  "score": 0.6701
+                }
+              ],
+              "evidence": "Pemicu proses pengolahan dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PET",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_Ekstrusi",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "ekstrusi",
+              "sbert_score": 0.7572,
+              "serialization": "PET dapat diolah dengan ekstrusi.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "PET menghasilkan produk ekstrusi.",
+                  "score": 0.7933
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PET terbuat dari ekstrusi.",
+                  "score": 0.7608
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "PET dapat diolah dengan ekstrusi.",
+                  "score": 0.7572
+                }
+              ],
+              "evidence": "Pemicu proses pengolahan dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:Proses_Ekstrusi",
+              "subject_class": "ex:ProsesDaurUlang",
+              "subject_text": "ekstrusi",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_GranulatPET",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "granulat PET",
+              "sbert_score": 0.9453,
+              "serialization": "ekstrusi menghasilkan produk granulat PET.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "ekstrusi menghasilkan produk granulat PET.",
+                  "score": 0.9453
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "ekstrusi dapat diolah dengan granulat PET.",
+                  "score": 0.9395
+                }
+              ],
+              "evidence": "Proses menghasilkan/membentuk produk dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PET",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_GranulatPET",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "granulat PET",
+              "sbert_score": 0.853,
+              "serialization": "PET memiliki contoh produk daur ulang granulat PET.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PET terbuat dari granulat PET.",
+                  "score": 0.8832
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "PET memiliki contoh produk daur ulang granulat PET.",
+                  "score": 0.853
+                }
+              ],
+              "evidence": "Pemicu pembuatan/hasil produk daur ulang dari JenisPlastik",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        }
+      }
+    },
+    {
+      "id_artikel": "ART006",
+      "judul": "Pembuatan Klem Pemegang Pipa Peralon dari Limbah Plastik Menggunakan Proses Compression Molding",
+      "sumber": "Jurnal Rekayasa Mesin — Polines",
+      "tanggal_publikasi": "2020-12-28",
+      "url": "https://jurnal.polines.ac.id/index.php/rekayasa/article/view/1946",
+      "topik": "PET dan PP; metode pencetakan",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; hubungan bahan, metode dan produk dalam konteks eksperimen.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "menaikkan nilai tambah sampah plastik menjadi produk klem pemegang pipa paralon dengan proses compression molding",
+          "baseline_pure_sbert_relations": [
+            {
+              "subject": "ex:Proses_CompressionMolding",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_KlemPemegangPipaParalon",
+              "subject_text": "compression molding",
+              "object_text": "klem pemegang pipa paralon",
+              "sbert_score": 0.7955
+            }
+          ],
+          "validated_relations": [
+            {
+              "subject": "ex:Proses_CompressionMolding",
+              "subject_class": "ex:ProsesDaurUlang",
+              "subject_text": "compression molding",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_KlemPemegangPipaParalon",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "klem pemegang pipa paralon",
+              "sbert_score": 0.7955,
+              "serialization": "compression molding menghasilkan produk klem pemegang pipa paralon.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "compression molding menghasilkan produk klem pemegang pipa paralon.",
+                  "score": 0.7955
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "compression molding dapat diolah dengan klem pemegang pipa paralon.",
+                  "score": 0.7724
+                }
+              ],
+              "evidence": "Proses menghasilkan/membentuk produk dalam kalimat",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Limbah PET dari kemasan air mineral dan limbah PP dari peralatan rumah tangga diteliti sebagai bahan untuk membuat klem pipa paralon. Metode pembentukan produk dalam penelitian tersebut adalah compression molding.",
+          "baseline_pure_sbert_relations": [
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_KemasanAirMineral",
+              "subject_text": "PET",
+              "object_text": "kemasan air mineral",
+              "sbert_score": 0.7529
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_KlemPemegangPipaParalon",
+              "subject_text": "PET",
+              "object_text": "klem pipa paralon",
+              "sbert_score": 0.7695
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_CompressionMolding",
+              "subject_text": "PET",
+              "object_text": "compression molding",
+              "sbert_score": 0.769
+            }
+          ],
+          "validated_relations": [
+            {
+              "subject": "ex:Sampah_KemasanAirMineral",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "kemasan air mineral",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_PET",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PET",
+              "sbert_score": 0.8071,
+              "serialization": "kemasan air mineral terbuat dari PET.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "kemasan air mineral memiliki contoh produk daur ulang PET.",
+                  "score": 0.8084
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "kemasan air mineral terbuat dari PET.",
+                  "score": 0.8071
+                }
+              ],
+              "evidence": "Klausa input terdekat antara JENIS_PLASTIK dan ContohSampahPlastik",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:Sampah_PeralatanRumahTangga",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "peralatan rumah tangga",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_PP",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PP",
+              "sbert_score": 0.4792,
+              "serialization": "peralatan rumah tangga terbuat dari PP.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "peralatan rumah tangga memiliki contoh produk daur ulang PP.",
+                  "score": 0.5393
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "peralatan rumah tangga terbuat dari PP.",
+                  "score": 0.4792
+                }
+              ],
+              "evidence": "Klausa input terdekat antara JENIS_PLASTIK dan ContohSampahPlastik",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PET",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_KlemPemegangPipaParalon",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "klem pipa paralon",
+              "sbert_score": 0.8098,
+              "serialization": "PET memiliki contoh produk daur ulang klem pipa paralon.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "PET memiliki contoh produk daur ulang klem pipa paralon.",
+                  "score": 0.8098
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PET terbuat dari klem pipa paralon.",
+                  "score": 0.7218
+                }
+              ],
+              "evidence": "Pemicu pembuatan/hasil produk daur ulang dari JenisPlastik",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PP",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PP",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_KlemPemegangPipaParalon",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "klem pipa paralon",
+              "sbert_score": 0.6399,
+              "serialization": "PP memiliki contoh produk daur ulang klem pipa paralon.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "PP memiliki contoh produk daur ulang klem pipa paralon.",
+                  "score": 0.6399
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PP terbuat dari klem pipa paralon.",
+                  "score": 0.5641
+                }
+              ],
+              "evidence": "Pemicu pembuatan/hasil produk daur ulang dari JenisPlastik",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PET",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_CompressionMolding",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "compression molding",
+              "sbert_score": 0.7004,
+              "serialization": "PET dapat diolah dengan compression molding.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "PET menghasilkan produk compression molding.",
+                  "score": 0.7442
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PET terbuat dari compression molding.",
+                  "score": 0.7055
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "PET dapat diolah dengan compression molding.",
+                  "score": 0.7004
+                }
+              ],
+              "evidence": "Resolusi anafora lintas-kalimat ke JenisPlastik kalimat sebelumnya",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PP",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PP",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_CompressionMolding",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "compression molding",
+              "sbert_score": 0.7616,
+              "serialization": "PP dapat diolah dengan compression molding.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "PP menghasilkan produk compression molding.",
+                  "score": 0.8409
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PP terbuat dari compression molding.",
+                  "score": 0.7984
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "PP dapat diolah dengan compression molding.",
+                  "score": 0.7616
+                }
+              ],
+              "evidence": "Resolusi anafora lintas-kalimat ke JenisPlastik kalimat sebelumnya",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:Proses_CompressionMolding",
+              "subject_class": "ex:ProsesDaurUlang",
+              "subject_text": "compression molding",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_KlemPemegangPipaParalon",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "klem pipa paralon",
+              "sbert_score": 0.7634,
+              "serialization": "compression molding menghasilkan produk klem pipa paralon.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "compression molding dapat diolah dengan klem pipa paralon.",
+                  "score": 0.764
+                },
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "compression molding menghasilkan produk klem pipa paralon.",
+                  "score": 0.7634
+                }
+              ],
+              "evidence": "Resolusi anafora lintas-kalimat ke ProdukDaurUlang kalimat sebelumnya",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        }
+      }
+    },
+    {
+      "id_artikel": "ART007",
+      "judul": "Pemanfaatan Limbah Plastik PVC Sebagai Bahan Tambah Pada Campuran AC-WC",
+      "sumber": "Paulus Civil Engineering Journal",
+      "tanggal_publikasi": "2024-01-15",
+      "url": "https://ojs.ukipaulus.ac.id/index.php/pcej/article/view/103",
+      "topik": "PVC dan campuran aspal",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; penggunaan pada penelitian, bukan rekomendasi pengolahan rumah tangga.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Limbah pipa yang terbuat dari plastik PVC menjadi bahan yang digunakan.",
+          "baseline_pure_sbert_relations": [
+            {
+              "subject": "ex:Sampah_Pipa",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_PVC",
+              "subject_text": "pipa",
+              "object_text": "PVC",
+              "sbert_score": 0.8758
+            },
+            {
+              "subject": "ex:JenisPlastik_PVC",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_Pipa",
+              "subject_text": "PVC",
+              "object_text": "pipa",
+              "sbert_score": 0.8327
+            }
+          ],
+          "validated_relations": [
+            {
+              "subject": "ex:Sampah_Pipa",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "pipa",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_PVC",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PVC",
+              "sbert_score": 0.8758,
+              "serialization": "pipa terbuat dari PVC.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "pipa terbuat dari PVC.",
+                  "score": 0.8758
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "pipa memiliki contoh produk daur ulang PVC.",
+                  "score": 0.7954
+                }
+              ],
+              "evidence": "Pola komposisi eksplisit ('yang terbuat dari plastik')",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Penelitian memanfaatkan sisa pipa berbahan PVC sebagai bahan tambahan campuran aspal AC-WC. Plastik tersebut dimasukkan melalui metode kering dan karakteristik campurannya diuji.",
+          "baseline_pure_sbert_relations": [
+            {
+              "subject": "ex:Proses_MetodeKering",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_CampuranAspalACWC",
+              "subject_text": "metode kering",
+              "object_text": "campuran aspal AC-WC",
+              "sbert_score": 0.7651
+            }
+          ],
+          "validated_relations": [
+            {
+              "subject": "ex:Sampah_Pipa",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "pipa",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_PVC",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PVC",
+              "sbert_score": 0.7959,
+              "serialization": "pipa terbuat dari PVC.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "pipa terbuat dari PVC.",
+                  "score": 0.7959
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "pipa memiliki contoh produk daur ulang PVC.",
+                  "score": 0.7802
+                }
+              ],
+              "evidence": "Pola komposisi eksplisit ('berbahan')",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PVC",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PVC",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_CampuranAspalACWC",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "campuran aspal AC-WC",
+              "sbert_score": 0.8205,
+              "serialization": "PVC memiliki contoh produk daur ulang campuran aspal AC-WC.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PVC terbuat dari campuran aspal AC-WC.",
+                  "score": 0.8446
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "PVC memiliki contoh produk daur ulang campuran aspal AC-WC.",
+                  "score": 0.8205
+                }
+              ],
+              "evidence": "Pemicu pembuatan/hasil produk daur ulang dari JenisPlastik",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PVC",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PVC",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_MetodeKering",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "metode kering",
+              "sbert_score": 0.6014,
+              "serialization": "PVC dapat diolah dengan metode kering.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "PVC menghasilkan produk metode kering.",
+                  "score": 0.637
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PVC terbuat dari metode kering.",
+                  "score": 0.6019
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "PVC dapat diolah dengan metode kering.",
+                  "score": 0.6014
+                }
+              ],
+              "evidence": "Resolusi anafora lintas-kalimat ke JenisPlastik kalimat sebelumnya",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:Proses_MetodeKering",
+              "subject_class": "ex:ProsesDaurUlang",
+              "subject_text": "metode kering",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_CampuranAspalACWC",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "campuran aspal AC-WC",
+              "sbert_score": 0.6318,
+              "serialization": "metode kering menghasilkan produk campuran aspal AC-WC.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "metode kering menghasilkan produk campuran aspal AC-WC.",
+                  "score": 0.6318
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "metode kering dapat diolah dengan campuran aspal AC-WC.",
+                  "score": 0.6241
+                }
+              ],
+              "evidence": "Resolusi anafora lintas-kalimat ke ProdukDaurUlang kalimat sebelumnya",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        }
+      }
+    },
+    {
+      "id_artikel": "ART008",
+      "judul": "Paving Block Tanpa Semen dengan Menggunakan Limbah Plastik HDPE (High Density Polyethyene)",
+      "sumber": "Jurnal Gradasi Teknik Sipil — Poliban",
+      "tanggal_publikasi": "2025-06-30",
+      "url": "https://ejurnal.poliban.ac.id/index.php/Teknik_Sipil/article/view/2605",
+      "topik": "Produk HDPE",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; ejaan nama polimer pada kutipan mengikuti sumber. Nama standar: high-density polyethylene.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Sampah plastik yang bisa digunakan untuk menggantikan semen merupakan jenis sampah HDPE (High Density Polythylene)",
+          "baseline_pure_sbert_relations": [],
+          "validated_relations": [],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Penelitian mengevaluasi penggunaan limbah HDPE sebagai pengganti semen untuk pembuatan paving block. Kuat tekan serta daya serap air produk diuji dengan variasi komposisi bahan.",
+          "baseline_pure_sbert_relations": [
+            {
+              "subject": "ex:JenisPlastik_HDPE",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_PavingBlock",
+              "subject_text": "HDPE",
+              "object_text": "paving block",
+              "sbert_score": 0.759
+            }
+          ],
+          "validated_relations": [
+            {
+              "subject": "ex:JenisPlastik_HDPE",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "HDPE",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_PavingBlock",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "paving block",
+              "sbert_score": 0.8647,
+              "serialization": "HDPE memiliki contoh produk daur ulang paving block.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "HDPE memiliki contoh produk daur ulang paving block.",
+                  "score": 0.8647
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "HDPE terbuat dari paving block.",
+                  "score": 0.7538
+                }
+              ],
+              "evidence": "Pemicu pembuatan/hasil produk daur ulang dari JenisPlastik",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        }
+      }
+    },
+    {
+      "id_artikel": "ART009",
+      "judul": "Pemanfaatan Limbah Plastik LDPE Sebagai Pengganti Agregat untuk Pembuatan Paving Blok Beton",
+      "sumber": "Jurnal Ilmiah Teknik Kimia — Universitas Pamulang",
+      "tanggal_publikasi": "2019-04-08",
+      "url": "https://openjournal.unpam.ac.id/index.php/JITK/article/view/2594/",
+      "topik": "Produk LDPE",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; hasil penelitian tidak digeneralisasi ke semua komposisi.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Pada penelitian ini limbah plastik jenis LDPE digunakan untuk pembuatan paving blok beton digunakan sebagai pengganti agregat beton.",
+          "baseline_pure_sbert_relations": [
+            {
+              "subject": "ex:JenisPlastik_LDPE",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_PavingBlokBeton",
+              "subject_text": "LDPE",
+              "object_text": "paving blok beton",
+              "sbert_score": 0.8869
+            },
+            {
+              "subject": "ex:Sampah_PavingBlokBeton",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_LDPE",
+              "subject_text": "paving blok beton",
+              "object_text": "LDPE",
+              "sbert_score": 0.8176
+            }
+          ],
+          "validated_relations": [
+            {
+              "subject": "ex:JenisPlastik_LDPE",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "LDPE",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_PavingBlokBeton",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "paving blok beton",
+              "sbert_score": 0.8869,
+              "serialization": "LDPE memiliki contoh produk daur ulang paving blok beton.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "LDPE memiliki contoh produk daur ulang paving blok beton.",
+                  "score": 0.8869
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "LDPE terbuat dari paving blok beton.",
+                  "score": 0.8234
+                }
+              ],
+              "evidence": "Pemicu pembuatan/hasil produk daur ulang dari JenisPlastik",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Dalam penelitian tersebut, low-density polyethylene atau LDPE digunakan sebagai substitusi sebagian agregat untuk membuat paving blok beton. Sampel produk kemudian diuji densitas dan kuat tekannya.",
+          "baseline_pure_sbert_relations": [
+            {
+              "subject": "ex:JenisPlastik_LDPE",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_PavingBlokBeton",
+              "subject_text": "low-density polyethylene",
+              "object_text": "paving blok beton",
+              "sbert_score": 0.8293
+            },
+            {
+              "subject": "ex:Sampah_PavingBlokBeton",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_LDPE",
+              "subject_text": "paving blok beton",
+              "object_text": "low-density polyethylene",
+              "sbert_score": 0.8202
+            }
+          ],
+          "validated_relations": [
+            {
+              "subject": "ex:JenisPlastik_LDPE",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "low-density polyethylene",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_PavingBlokBeton",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "paving blok beton",
+              "sbert_score": 0.8686,
+              "serialization": "low-density polyethylene memiliki contoh produk daur ulang paving blok beton.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "low-density polyethylene memiliki contoh produk daur ulang paving blok beton.",
+                  "score": 0.8686
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "low-density polyethylene terbuat dari paving blok beton.",
+                  "score": 0.864
+                }
+              ],
+              "evidence": "Pemicu pembuatan/hasil produk daur ulang dari JenisPlastik",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        }
+      }
+    },
+    {
+      "id_artikel": "ART010",
+      "judul": "Optimasi Penerapan Teknologi Ekstrusi pada Prototipe Mesin Daur Ulang Limbah Styrofoam",
+      "sumber": "ROTASI — penelitian Politeknik Negeri Bandung",
+      "tanggal_publikasi": "2017",
+      "url": "https://ejournal.undip.ac.id/index.php/rotasi/article/view/15306",
+      "topik": "Ekstrusi limbah styrofoam",
+      "target_pengujian": "NER; RE",
+      "catatan_validasi": "Abstrak; jangan menyamakan seluruh PS dengan styrofoam.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Mesin ini dapat mengolah limbah styrofoam menjadi bahan baku produk berbahan plastik.",
+          "baseline_pure_sbert_relations": [],
+          "validated_relations": [],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Peneliti mengembangkan prototipe pengolah limbah styrofoam dengan teknologi ekstrusi. Pengujian proses diarahkan untuk memperoleh keluaran plastik padat yang dapat digunakan sebagai bahan baku.",
+          "baseline_pure_sbert_relations": [],
+          "validated_relations": [],
+          "blocked_relations": [
+            {
+              "subject_text": "styrofoam",
+              "subject_uri_candidate": null,
+              "subject_er_status": "UNRESOLVED_SUBTYPE",
+              "predicate": "ex:dapatDiolahDengan",
+              "object_text": "ekstrusi",
+              "object_uri_candidate": "ex:Proses_Ekstrusi",
+              "object_er_status": "NEW_ENTITY_DEDUPLICATED",
+              "sbert_score": 0.6677,
+              "serialization": "styrofoam dapat diolah dengan ekstrusi.",
+              "evidence": "Pemicu proses pengolahan dalam kalimat",
+              "reason": "DIBLOKIR oleh ER Verification Gate: Entitas 'styrofoam' berstatus ER 'UNRESOLVED_SUBTYPE' (belum terverifikasi/ambigu)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART011",
+      "judul": "Analisa Cacat Pada Proses Pembuatan Poliester Staple Fiber Dari Daur Ulang Botol PET",
+      "sumber": "Repository Politeknik ATK Yogyakarta",
+      "tanggal_publikasi": "2020",
+      "url": "https://repository.politeknikatk.ac.id/577/",
+      "topik": "Produk serat PET",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Judul dan abstrak tugas akhir; teks penuh dibatasi.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Material yang digunakan dalam pembuatan produk harus lolos uji laboratorium dan memenuhi standar produksi.",
+          "baseline_pure_sbert_relations": [],
+          "validated_relations": [],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Kajian pembuatan poliester staple fiber dari botol PET daur ulang menelaah cacat produk serat. Kualitas serpihan daur ulang dan kondisi pendinginan menjadi faktor yang diperiksa dalam pengendalian mutu produk.",
+          "baseline_pure_sbert_relations": [
+            {
+              "subject": "ex:Sampah_PoliesterStapleFiber",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_PET",
+              "subject_text": "poliester staple fiber",
+              "object_text": "PET",
+              "sbert_score": 0.7648
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_PoliesterStapleFiber",
+              "subject_text": "PET",
+              "object_text": "poliester staple fiber",
+              "sbert_score": 0.8667
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_Serat",
+              "subject_text": "PET",
+              "object_text": "serat",
+              "sbert_score": 0.8199
+            }
+          ],
+          "validated_relations": [
+            {
+              "subject": "ex:Sampah_BotolPET",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "botol PET",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_PET",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PET",
+              "sbert_score": 0.6659,
+              "serialization": "botol PET terbuat dari PET.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "botol PET memiliki contoh produk daur ulang PET.",
+                  "score": 0.7505
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "botol PET terbuat dari PET.",
+                  "score": 0.6659
+                }
+              ],
+              "evidence": "Entitas bersarang (BENDA_PLASTIK memuat JENIS_PLASTIK)",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PET",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PET",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_PoliesterStapleFiber",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "poliester staple fiber",
+              "sbert_score": 0.9243,
+              "serialization": "PET memiliki contoh produk daur ulang poliester staple fiber.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "PET memiliki contoh produk daur ulang poliester staple fiber.",
+                  "score": 0.9243
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PET terbuat dari poliester staple fiber.",
+                  "score": 0.843
+                }
+              ],
+              "evidence": "Pemicu pembuatan/hasil produk daur ulang dari JenisPlastik",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        }
+      }
+    },
+    {
+      "id_artikel": "ART012",
+      "judul": "Bijak dalam Menggunakan Kemasan Pangan",
+      "sumber": "BPOM",
+      "tanggal_publikasi": "2007-05-10",
+      "url": "https://www.pom.go.id/berita/bijak-dalam-menggunakan-kemasan-pangan",
+      "topik": "Istilah material plastik",
+      "target_pengujian": "NER; ER",
+      "catatan_validasi": "Teks artikel; polietilen tidak otomatis sama dengan HDPE atau LDPE tanpa konteks.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Jenis polimer yang banyak digunakan adalah polietilen, polipropilen, polivinilklorida dan polisterina.",
+          "baseline_pure_sbert_relations": [],
+          "validated_relations": [],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "BPOM membahas penggunaan material kemasan pangan, antara lain plastik. Istilah polietilen, polipropilen, polivinilklorida dan polisterina muncul sebagai nama polimer dalam pembahasan tersebut.",
+          "baseline_pure_sbert_relations": [
+            {
+              "subject": "ex:JenisPlastik_PP",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_KemasanPangan",
+              "subject_text": "polipropilen",
+              "object_text": "kemasan pangan",
+              "sbert_score": 0.77
+            }
+          ],
+          "validated_relations": [],
+          "blocked_relations": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "_keterangan": "Gold standard evaluasi Relation Extraction (RE) untuk 12 artikel (24 segmen) pada datasets/artikel.csv. Hanya memuat relasi yang (1) eksplisit didukung konteks artikel, (2) valid domain/range di ontology_tbox.ttl, dan (3) seluruh entitasnya sudah terverifikasi pada ER (bukan CANDIDATE_REVIEW / UNRESOLVED_AMBIGUOUS / UNRESOLVED_SUBTYPE).",
+  "ART001|teks_kutipan": [],
+  "ART001|teks_parafrasa": [],
+  "ART002|teks_kutipan": [],
+  "ART002|teks_parafrasa": [
+    ["ex:Sampah_PeralatanMakan", "ex:terbuatDari", "ex:JenisPlastik_PP"],
+    ["ex:Sampah_Furnitur", "ex:terbuatDari", "ex:JenisPlastik_PP"],
+    ["ex:Sampah_Ember", "ex:terbuatDari", "ex:JenisPlastik_PP"],
+    ["ex:Sampah_TutupBotol", "ex:terbuatDari", "ex:JenisPlastik_PP"]
+  ],
+  "ART003|teks_kutipan": [
+    ["ex:BankSampah_BANDUNG23-0143", "ex:beradaDiKecamatan", "ex:Kecamatan_BuahBatu"]
+  ],
+  "ART003|teks_parafrasa": [
+    ["ex:BankSampah_BANDUNG23-0143", "ex:beradaDiKecamatan", "ex:Kecamatan_BuahBatu"],
+    ["ex:Kecamatan_BuahBatu", "ex:bagianDariKota", "ex:Kota_Bandung"]
+  ],
+  "ART004|teks_kutipan": [
+    ["ex:Sampah_BotolPlastik", "ex:terbuatDari", "ex:JenisPlastik_PET"]
+  ],
+  "ART004|teks_parafrasa": [
+    ["ex:Sampah_BotolPET", "ex:terbuatDari", "ex:JenisPlastik_PET"]
+  ],
+  "ART005|teks_kutipan": [],
+  "ART005|teks_parafrasa": [
+    ["ex:Sampah_BotolPET", "ex:terbuatDari", "ex:JenisPlastik_PET"],
+    ["ex:JenisPlastik_PET", "ex:dapatDiolahDengan", "ex:Proses_DaurUlangMekanis"],
+    ["ex:JenisPlastik_PET", "ex:dapatDiolahDengan", "ex:Proses_PengecilanUkuran"],
+    ["ex:JenisPlastik_PET", "ex:dapatDiolahDengan", "ex:Proses_Pencucian"],
+    ["ex:JenisPlastik_PET", "ex:dapatDiolahDengan", "ex:Proses_PengondisianSerpihan"],
+    ["ex:JenisPlastik_PET", "ex:dapatDiolahDengan", "ex:Proses_Ekstrusi"],
+    ["ex:Proses_Ekstrusi", "ex:menghasilkanProduk", "ex:Produk_GranulatPET"],
+    ["ex:JenisPlastik_PET", "ex:memilikiContohProduk", "ex:Produk_GranulatPET"]
+  ],
+  "ART006|teks_kutipan": [
+    ["ex:Proses_CompressionMolding", "ex:menghasilkanProduk", "ex:Produk_KlemPemegangPipaParalon"]
+  ],
+  "ART006|teks_parafrasa": [
+    ["ex:Sampah_KemasanAirMineral", "ex:terbuatDari", "ex:JenisPlastik_PET"],
+    ["ex:Sampah_PeralatanRumahTangga", "ex:terbuatDari", "ex:JenisPlastik_PP"],
+    ["ex:JenisPlastik_PET", "ex:memilikiContohProduk", "ex:Produk_KlemPemegangPipaParalon"],
+    ["ex:JenisPlastik_PP", "ex:memilikiContohProduk", "ex:Produk_KlemPemegangPipaParalon"],
+    ["ex:JenisPlastik_PET", "ex:dapatDiolahDengan", "ex:Proses_CompressionMolding"],
+    ["ex:JenisPlastik_PP", "ex:dapatDiolahDengan", "ex:Proses_CompressionMolding"],
+    ["ex:Proses_CompressionMolding", "ex:menghasilkanProduk", "ex:Produk_KlemPemegangPipaParalon"]
+  ],
+  "ART007|teks_kutipan": [
+    ["ex:Sampah_Pipa", "ex:terbuatDari", "ex:JenisPlastik_PVC"]
+  ],
+  "ART007|teks_parafrasa": [
+    ["ex:Sampah_Pipa", "ex:terbuatDari", "ex:JenisPlastik_PVC"],
+    ["ex:JenisPlastik_PVC", "ex:memilikiContohProduk", "ex:Produk_CampuranAspalACWC"],
+    ["ex:JenisPlastik_PVC", "ex:dapatDiolahDengan", "ex:Proses_MetodeKering"],
+    ["ex:Proses_MetodeKering", "ex:menghasilkanProduk", "ex:Produk_CampuranAspalACWC"]
+  ],
+  "ART008|teks_kutipan": [],
+  "ART008|teks_parafrasa": [
+    ["ex:JenisPlastik_HDPE", "ex:memilikiContohProduk", "ex:Produk_PavingBlock"]
+  ],
+  "ART009|teks_kutipan": [
+    ["ex:JenisPlastik_LDPE", "ex:memilikiContohProduk", "ex:Produk_PavingBlokBeton"]
+  ],
+  "ART009|teks_parafrasa": [
+    ["ex:JenisPlastik_LDPE", "ex:memilikiContohProduk", "ex:Produk_PavingBlokBeton"]
+  ],
+  "ART010|teks_kutipan": [],
+  "ART010|teks_parafrasa": [],
+  "ART011|teks_kutipan": [],
+  "ART011|teks_parafrasa": [
+    ["ex:Sampah_BotolPET", "ex:terbuatDari", "ex:JenisPlastik_PET"],
+    ["ex:JenisPlastik_PET", "ex:memilikiContohProduk", "ex:Produk_PoliesterStapleFiber"]
+  ],
+  "ART012|teks_kutipan": [],
+  "ART012|teks_parafrasa": []
+}
