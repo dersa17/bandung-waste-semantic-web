@@ -4,7 +4,7 @@
     "abox_reference": "data_abox_structured.ttl",
     "total_artikel": 12,
     "total_mentions": 102,
-    "distribusi_status_hybrid": {
+    "distribusi_status": {
       "RESOLVED_ABOX_EXACT": 34,
       "RESOLVED_CATEGORY_MEMBER": 11,
       "RESOLVED_CONTEXT_SYNONYM": 3,
@@ -44,29 +44,7 @@
               "ner_sources": [
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.7809,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.7809,
-                    "matched_term": "kode resin 7"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.7566,
-                    "matched_term": "kode resin 6"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.6567,
-                    "matched_term": "kode resin 5"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "KODE_RESIN_LOOKUP",
@@ -89,7 +67,7 @@
                     "matched_term": "kode resin 5"
                   }
                 ],
-                "note": "Dicocokkan eksak ke properti ex:kodeResin (menghindari kekeliruan digit SBERT)"
+                "note": "Dicocokkan eksak ke properti ex:kodeResin (mencegah kekeliruan digit SBERT)"
               }
             },
             {
@@ -100,29 +78,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_Other",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 1.0,
-                    "matched_term": "OTHER"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.6234,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.5104,
-                    "matched_term": "PP"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -156,34 +112,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.4969,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.4969,
-                    "matched_term": "PP"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.4904,
-                    "matched_term": "OTHER"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4674,
-                    "matched_term": "PS"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_CATEGORY_MEMBER",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.4969,
-                "raw_sbert_score": 0.4969,
                 "margin": 0.0065,
                 "matched_term": null,
                 "top_candidates": [
@@ -214,34 +147,11 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.5614,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.5614,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.4423,
-                    "matched_term": "OTHER"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.4085,
-                    "matched_term": "PP"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_CATEGORY_MEMBER",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.5614,
-                "raw_sbert_score": 0.5614,
                 "margin": 0.1191,
                 "matched_term": null,
                 "top_candidates": [
@@ -273,34 +183,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.2582,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.2582,
-                    "matched_term": "OTHER"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 0.2371,
-                    "matched_term": "PETE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.2346,
-                    "matched_term": "PP"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_CATEGORY_MEMBER",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.2582,
-                "raw_sbert_score": 0.2582,
                 "margin": 0.0211,
                 "matched_term": null,
                 "top_candidates": [
@@ -331,34 +218,11 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.4841,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4841,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3991,
-                    "matched_term": "OTHER"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.384,
-                    "matched_term": "HDPE"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_CATEGORY_MEMBER",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.4841,
-                "raw_sbert_score": 0.4841,
                 "margin": 0.085,
                 "matched_term": null,
                 "top_candidates": [
@@ -390,34 +254,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.7665,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 0.7665,
-                    "matched_term": "Polyethylene Terephthalate"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.7336,
-                    "matched_term": "High Density Polyethylene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.6954,
-                    "matched_term": "Low Density Polyethylene"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_CATEGORY_MEMBER",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.7665,
-                "raw_sbert_score": 0.7665,
                 "margin": 0.0329,
                 "matched_term": null,
                 "top_candidates": [
@@ -448,34 +289,11 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.5136,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.5136,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4754,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3689,
-                    "matched_term": "Other"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_CATEGORY_MEMBER",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.5136,
-                "raw_sbert_score": 0.5136,
                 "margin": 0.0382,
                 "matched_term": null,
                 "top_candidates": [
@@ -507,34 +325,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.5751,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.5751,
-                    "matched_term": "Polypropylene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.558,
-                    "matched_term": "kode resin 2"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 0.5529,
-                    "matched_term": "kode resin 1"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_CATEGORY_MEMBER",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.5751,
-                "raw_sbert_score": 0.5751,
                 "margin": 0.0171,
                 "matched_term": null,
                 "top_candidates": [
@@ -576,29 +371,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PET",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 1.0,
-                    "matched_term": "PET"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4313,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3507,
-                    "matched_term": "OTHER"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PET",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -631,29 +404,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PET",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 1.0,
-                    "matched_term": "PETE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.5963,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.4745,
-                    "matched_term": "PP"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PET",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -687,29 +438,7 @@
                 "BERT(PRD)+MORFO",
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PET",
-                "status": "RESOLVED_SBERT",
-                "score": 0.9776,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 0.9776,
-                    "matched_term": "Polyethylene Terephthalate"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.7627,
-                    "matched_term": "High Density Polyethylene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.7362,
-                    "matched_term": "Low Density Polyethylene"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PET",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -742,29 +471,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_HDPE",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 1.0,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.6414,
-                    "matched_term": "LDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.5104,
-                    "matched_term": "PS"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_HDPE",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -797,34 +504,11 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.6262,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.6262,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PVC",
-                    "score": 0.463,
-                    "matched_term": "PVC"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.4513,
-                    "matched_term": "LDPE"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_HDPE",
                 "status": "RESOLVED_CONTEXT_SYNONYM",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.6262,
-                "raw_sbert_score": 0.6262,
                 "margin": 0.1632,
                 "matched_term": null,
                 "top_candidates": [
@@ -855,29 +539,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PVC",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PVC",
-                    "score": 1.0,
-                    "matched_term": "PVC"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.506,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.468,
-                    "matched_term": "Low Density Polyethylene"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PVC",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -910,34 +572,11 @@
               "ner_sources": [
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.7649,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.7649,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.6776,
-                    "matched_term": "OTHER"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.6388,
-                    "matched_term": "PP"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PVC",
                 "status": "RESOLVED_CONTEXT_SYNONYM",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.7649,
-                "raw_sbert_score": 0.7649,
                 "margin": 0.0873,
                 "matched_term": null,
                 "top_candidates": [
@@ -968,29 +607,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_LDPE",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 1.0,
-                    "matched_term": "LDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.6414,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4466,
-                    "matched_term": "PS"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_LDPE",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -1023,34 +640,11 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.7131,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.7131,
-                    "matched_term": "LDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.5203,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.4804,
-                    "matched_term": "HDPE"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_LDPE",
                 "status": "RESOLVED_CONTEXT_SYNONYM",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.7131,
-                "raw_sbert_score": 0.7131,
                 "margin": 0.1928,
                 "matched_term": null,
                 "top_candidates": [
@@ -1081,29 +675,7 @@
               "ner_sources": [
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.7533,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.7533,
-                    "matched_term": "kode resin 6"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.7466,
-                    "matched_term": "kode resin 5"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.6299,
-                    "matched_term": "kode resin 4"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PP",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "KODE_RESIN_LOOKUP",
@@ -1126,7 +698,7 @@
                     "matched_term": "kode resin 4"
                   }
                 ],
-                "note": "Dicocokkan eksak ke properti ex:kodeResin (menghindari kekeliruan digit SBERT)"
+                "note": "Dicocokkan eksak ke properti ex:kodeResin (mencegah kekeliruan digit SBERT)"
               }
             },
             {
@@ -1137,29 +709,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PP",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 1.0,
-                    "matched_term": "PP"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.7388,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.5104,
-                    "matched_term": "OTHER"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PP",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -1192,29 +742,7 @@
               "ner_sources": [
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PS",
-                "status": "RESOLVED_SBERT",
-                "score": 0.8182,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.8182,
-                    "matched_term": "kode resin 6"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.6803,
-                    "matched_term": "kode resin 5"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.6292,
-                    "matched_term": "kode resin 7"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PS",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "KODE_RESIN_LOOKUP",
@@ -1237,7 +765,7 @@
                     "matched_term": "kode resin 7"
                   }
                 ],
-                "note": "Dicocokkan eksak ke properti ex:kodeResin (menghindari kekeliruan digit SBERT)"
+                "note": "Dicocokkan eksak ke properti ex:kodeResin (mencegah kekeliruan digit SBERT)"
               }
             },
             {
@@ -1248,29 +776,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PS",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 1.0,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.7388,
-                    "matched_term": "PP"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.6234,
-                    "matched_term": "OTHER"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PS",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -1303,29 +809,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_Other",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 1.0,
-                    "matched_term": "Other"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.6148,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.5024,
-                    "matched_term": "PP"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -1358,34 +842,11 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.5136,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.5136,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4754,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3689,
-                    "matched_term": "Other"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_CATEGORY_MEMBER",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.5136,
-                "raw_sbert_score": 0.5136,
                 "margin": 0.0382,
                 "matched_term": null,
                 "top_candidates": [
@@ -1416,34 +877,11 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.5614,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.5614,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.4423,
-                    "matched_term": "OTHER"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.4085,
-                    "matched_term": "PP"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_CATEGORY_MEMBER",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.5614,
-                "raw_sbert_score": 0.5614,
                 "margin": 0.1191,
                 "matched_term": null,
                 "top_candidates": [
@@ -1474,34 +912,11 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.4841,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4841,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3991,
-                    "matched_term": "OTHER"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.384,
-                    "matched_term": "HDPE"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_CATEGORY_MEMBER",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.4841,
-                "raw_sbert_score": 0.4841,
                 "margin": 0.085,
                 "matched_term": null,
                 "top_candidates": [
@@ -1532,34 +947,11 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.4897,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.4897,
-                    "matched_term": "OTHER"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4552,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.3769,
-                    "matched_term": "LDPE"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_Other",
                 "status": "RESOLVED_CATEGORY_MEMBER",
                 "method": "CONTEXT_DEFINITIONAL",
                 "sbert_score": 0.5751,
-                "raw_sbert_score": 0.4897,
                 "margin": 0.0171,
                 "matched_term": null,
                 "top_candidates": [
@@ -1610,29 +1002,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PET",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 1.0,
-                    "matched_term": "PET"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4313,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3507,
-                    "matched_term": "OTHER"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PET",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -1665,29 +1035,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_LDPE",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 1.0,
-                    "matched_term": "LDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.6414,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4466,
-                    "matched_term": "PS"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_LDPE",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -1730,19 +1078,7 @@
                 "BERT(GPE)",
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Kota_Bandung",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Kota_Bandung",
-                    "score": 1.0,
-                    "matched_term": "Kota Bandung"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Kota_Bandung",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_ABOX",
@@ -1765,29 +1101,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PP",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 1.0,
-                    "matched_term": "PP"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.7388,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.5104,
-                    "matched_term": "OTHER"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PP",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -1820,32 +1134,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_PeralatanMakan",
-                "status": "NEW_ENTITY",
-                "score": 0.7096,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.7096,
-                    "matched_term": "karpet"
-                  },
-                  {
-                    "uri": "ex:Produk_Sapu",
-                    "score": 0.6586,
-                    "matched_term": "Sapu"
-                  },
-                  {
-                    "uri": "ex:Produk_Baki",
-                    "score": 0.6284,
-                    "matched_term": "baki"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_PeralatanMakan",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.0,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -1873,32 +1165,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_Furnitur",
-                "status": "NEW_ENTITY",
-                "score": 0.5782,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.5782,
-                    "matched_term": "karpet"
-                  },
-                  {
-                    "uri": "ex:Produk_UbinLantai",
-                    "score": 0.5579,
-                    "matched_term": "ubin lantai"
-                  },
-                  {
-                    "uri": "ex:Produk_Baki",
-                    "score": 0.5313,
-                    "matched_term": "baki"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_Furnitur",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.4195,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -1926,32 +1196,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_Ember",
-                "status": "NEW_ENTITY",
-                "score": 0.799,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_Sapu",
-                    "score": 0.799,
-                    "matched_term": "Sapu"
-                  },
-                  {
-                    "uri": "ex:Produk_Baki",
-                    "score": 0.7701,
-                    "matched_term": "baki"
-                  },
-                  {
-                    "uri": "ex:Produk_Alas",
-                    "score": 0.7623,
-                    "matched_term": "alas"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_Ember",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.6173,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -1979,32 +1227,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_TutupBotol",
-                "status": "NEW_ENTITY",
-                "score": 0.7849,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_BotolDeterjen",
-                    "score": 0.7849,
-                    "matched_term": "Botol deterjen"
-                  },
-                  {
-                    "uri": "ex:Produk_BotolMinuman",
-                    "score": 0.7502,
-                    "matched_term": "Botol minuman"
-                  },
-                  {
-                    "uri": "ex:Produk_Sapu",
-                    "score": 0.4131,
-                    "matched_term": "Sapu"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_TutupBotol",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.2985,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -2032,29 +1258,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PET",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 1.0,
-                    "matched_term": "PET"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4313,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3507,
-                    "matched_term": "OTHER"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PET",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -2087,29 +1291,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_LDPE",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 1.0,
-                    "matched_term": "LDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.6414,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4466,
-                    "matched_term": "PS"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_LDPE",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -2163,29 +1345,7 @@
                 "BERT(GPE)",
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Kecamatan_BuahBatu",
-                "status": "RESOLVED_SBERT",
-                "score": 0.9714,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Kecamatan_BuahBatu",
-                    "score": 0.9714,
-                    "matched_term": "Kecamatan Buah Batu"
-                  },
-                  {
-                    "uri": "ex:Kecamatan_Batununggal",
-                    "score": 0.777,
-                    "matched_term": "Kecamatan Batununggal"
-                  },
-                  {
-                    "uri": "ex:Kecamatan_Regol",
-                    "score": 0.741,
-                    "matched_term": "Kecamatan Regol"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Kecamatan_BuahBatu",
                 "status": "RESOLVED_SBERT",
                 "method": "SBERT_COSINE",
@@ -2219,51 +1379,11 @@
               "ner_sources": [
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:BankSampah_BANDUNG23-0304",
-                "status": "RESOLVED_SBERT",
-                "score": 0.9249,
-                "top_candidates": [
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0304",
-                    "score": 0.9249,
-                    "matched_term": "Bank Sampah Iktiar",
-                    "norm_term": "iktiar",
-                    "kec_uri": "ex:Kecamatan_Mandalajati",
-                    "kec_name": "Mandalajati"
-                  },
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0216",
-                    "score": 0.9218,
-                    "matched_term": "Bank Sampah KUMAN",
-                    "norm_term": "kuman",
-                    "kec_uri": "ex:Kecamatan_Cinambo",
-                    "kec_name": "Cinambo"
-                  },
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0311",
-                    "score": 0.9183,
-                    "matched_term": "Bank Sampah SEHATI",
-                    "norm_term": "sehati",
-                    "kec_uri": "ex:Kecamatan_Panyileukan",
-                    "kec_name": "Panyileukan"
-                  },
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0313",
-                    "score": 0.9116,
-                    "matched_term": "Bank Sampah KASEP GEULIS",
-                    "norm_term": "kasep geulis",
-                    "kec_uri": "ex:Kecamatan_Panyileukan",
-                    "kec_name": "Panyileukan"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:BankSampah_BANDUNG23-0143",
                 "status": "RESOLVED_SBERT_BLOCKED",
                 "method": "LOCATION_BLOCK(ex:Kecamatan_BuahBatu)+PREFIX_NORM+SBERT",
                 "sbert_score": 1.0,
-                "raw_sbert_score": 0.9249,
                 "margin": 0.4755,
                 "matched_term": "\"PINTER\" KECAMATAN BUAHBATU",
                 "top_candidates": [
@@ -2300,7 +1420,7 @@
                     "kec_name": "Buah Batu"
                   }
                 ],
-                "note": "Cocok dalam blok lokasi ex:Kecamatan_BuahBatu (raw A-Box: '\"PINTER\" KECAMATAN BUAHBATU')"
+                "note": "Cocok dalam blok lokasi ex:Kecamatan_BuahBatu (A-Box: '\"PINTER\" KECAMATAN BUAHBATU')"
               }
             }
           ]
@@ -2321,51 +1441,11 @@
                 "BERT(ORG)",
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:BankSampah_BANDUNG23-0304",
-                "status": "RESOLVED_SBERT",
-                "score": 0.9249,
-                "top_candidates": [
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0304",
-                    "score": 0.9249,
-                    "matched_term": "Bank Sampah Iktiar",
-                    "norm_term": "iktiar",
-                    "kec_uri": "ex:Kecamatan_Mandalajati",
-                    "kec_name": "Mandalajati"
-                  },
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0216",
-                    "score": 0.9218,
-                    "matched_term": "Bank Sampah KUMAN",
-                    "norm_term": "kuman",
-                    "kec_uri": "ex:Kecamatan_Cinambo",
-                    "kec_name": "Cinambo"
-                  },
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0311",
-                    "score": 0.9183,
-                    "matched_term": "Bank Sampah SEHATI",
-                    "norm_term": "sehati",
-                    "kec_uri": "ex:Kecamatan_Panyileukan",
-                    "kec_name": "Panyileukan"
-                  },
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0313",
-                    "score": 0.9116,
-                    "matched_term": "Bank Sampah KASEP GEULIS",
-                    "norm_term": "kasep geulis",
-                    "kec_uri": "ex:Kecamatan_Panyileukan",
-                    "kec_name": "Panyileukan"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:BankSampah_BANDUNG23-0143",
                 "status": "RESOLVED_SBERT_BLOCKED",
                 "method": "LOCATION_BLOCK(ex:Kecamatan_BuahBatu)+PREFIX_NORM+SBERT",
                 "sbert_score": 1.0,
-                "raw_sbert_score": 0.9249,
                 "margin": 0.4755,
                 "matched_term": "\"PINTER\" KECAMATAN BUAHBATU",
                 "top_candidates": [
@@ -2402,7 +1482,7 @@
                     "kec_name": "Buah Batu"
                   }
                 ],
-                "note": "Cocok dalam blok lokasi ex:Kecamatan_BuahBatu (raw A-Box: '\"PINTER\" KECAMATAN BUAHBATU')"
+                "note": "Cocok dalam blok lokasi ex:Kecamatan_BuahBatu (A-Box: '\"PINTER\" KECAMATAN BUAHBATU')"
               }
             },
             {
@@ -2414,29 +1494,7 @@
                 "BERT(GPE)",
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Kecamatan_BuahBatu",
-                "status": "RESOLVED_SBERT",
-                "score": 0.9714,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Kecamatan_BuahBatu",
-                    "score": 0.9714,
-                    "matched_term": "Kecamatan Buah Batu"
-                  },
-                  {
-                    "uri": "ex:Kecamatan_Batununggal",
-                    "score": 0.777,
-                    "matched_term": "Kecamatan Batununggal"
-                  },
-                  {
-                    "uri": "ex:Kecamatan_Regol",
-                    "score": 0.741,
-                    "matched_term": "Kecamatan Regol"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Kecamatan_BuahBatu",
                 "status": "RESOLVED_SBERT",
                 "method": "SBERT_COSINE",
@@ -2471,19 +1529,7 @@
                 "BERT(GPE)",
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Kota_Bandung",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Kota_Bandung",
-                    "score": 1.0,
-                    "matched_term": "Kota Bandung"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Kota_Bandung",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_ABOX",
@@ -2506,32 +1552,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_EmberCampur",
-                "status": "NEW_ENTITY",
-                "score": 0.7578,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_Alas",
-                    "score": 0.7578,
-                    "matched_term": "alas"
-                  },
-                  {
-                    "uri": "ex:Produk_Sapu",
-                    "score": 0.7382,
-                    "matched_term": "Sapu"
-                  },
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.7204,
-                    "matched_term": "karpet"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_EmberCampur",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.8877,
                 "lexical_overlap": 0.5,
                 "matched_term": null,
@@ -2580,51 +1604,11 @@
                 "BERT(ORG)",
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:BankSampah_BANDUNG23-0059",
-                "status": "RESOLVED_SBERT",
-                "score": 0.918,
-                "top_candidates": [
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0059",
-                    "score": 0.918,
-                    "matched_term": "Bank Sampah Induk Resik",
-                    "norm_term": "resik",
-                    "kec_uri": "ex:Kecamatan_BabakanCiparay",
-                    "kec_name": "Babakan Ciparay"
-                  },
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0166",
-                    "score": 0.8968,
-                    "matched_term": "Bank Sampah Resik Berkah",
-                    "norm_term": "resik berkah",
-                    "kec_uri": "ex:Kecamatan_CibeunyingKidul",
-                    "kec_name": "Cibeunying Kidul"
-                  },
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0044",
-                    "score": 0.8869,
-                    "matched_term": "Bank Sampah Teratai",
-                    "norm_term": "teratai",
-                    "kec_uri": "ex:Kecamatan_Antapani",
-                    "kec_name": "Antapani"
-                  },
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0129",
-                    "score": 0.8818,
-                    "matched_term": "Bank Sampah Berseka",
-                    "norm_term": "berseka",
-                    "kec_uri": "ex:Kecamatan_BojongloaKidul",
-                    "kec_name": "Bojongloa Kidul"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:BankSampah_BANDUNG23-0059",
                 "status": "CANDIDATE_REVIEW",
                 "method": "PREFIX_NORM+SBERT+CITY_AMBIGUITY_CHECK",
                 "sbert_score": 1.0,
-                "raw_sbert_score": 0.918,
                 "margin": 0.161,
                 "matched_term": "Bank Sampah Induk Resik",
                 "top_candidates": [
@@ -2688,7 +1672,7 @@
                     "kecamatan": "Ujung Berung"
                   }
                 ],
-                "note": "Kandidat teratas ex:BankSampah_BANDUNG23-0059 ('Bank Sampah Induk Resik'), namun teks tidak menyebut kecamatan dan ditemukan 5 bank sampah memuat 'resik' di Kota Bandung; ditandai perlu verifikasi identitas."
+                "note": "Kandidat teratas ex:BankSampah_BANDUNG23-0059 ('Bank Sampah Induk Resik'), namun teks tidak menyebut kecamatan dan ada 5 bank sampah memuat 'resik' di Kota Bandung; ditandai perlu verifikasi."
               }
             },
             {
@@ -2699,29 +1683,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PET",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 1.0,
-                    "matched_term": "PET"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4313,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3507,
-                    "matched_term": "OTHER"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PET",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -2754,32 +1716,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Produk_BotolDeterjen",
-                "status": "RESOLVED_SBERT",
-                "score": 0.9022,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_BotolDeterjen",
-                    "score": 0.9022,
-                    "matched_term": "Botol deterjen"
-                  },
-                  {
-                    "uri": "ex:Produk_BotolMinuman",
-                    "score": 0.8787,
-                    "matched_term": "Botol minuman"
-                  },
-                  {
-                    "uri": "ex:Produk_KantongPelapisTempatSampah",
-                    "score": 0.5545,
-                    "matched_term": "Kantong pelapis tempat sampah"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_BotolPlastik",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.6868,
                 "lexical_overlap": 0.3333,
                 "matched_term": null,
@@ -2807,32 +1747,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_GelasMinuman",
-                "status": "NEW_ENTITY",
-                "score": 0.827,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_BotolMinuman",
-                    "score": 0.827,
-                    "matched_term": "Botol minuman"
-                  },
-                  {
-                    "uri": "ex:Produk_BotolDeterjen",
-                    "score": 0.7148,
-                    "matched_term": "Botol deterjen"
-                  },
-                  {
-                    "uri": "ex:Produk_Sapu",
-                    "score": 0.5361,
-                    "matched_term": "Sapu"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_GelasMinuman",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.7076,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -2860,32 +1778,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Produk_Karpet",
-                "status": "RESOLVED_SBERT",
-                "score": 0.8697,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.8697,
-                    "matched_term": "karpet"
-                  },
-                  {
-                    "uri": "ex:Produk_Alas",
-                    "score": 0.845,
-                    "matched_term": "alas"
-                  },
-                  {
-                    "uri": "ex:Produk_Sapu",
-                    "score": 0.8418,
-                    "matched_term": "Sapu"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_Kresek",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.8035,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -2923,51 +1819,11 @@
                 "BERT(ORG)",
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:BankSampah_BANDUNG23-0059",
-                "status": "RESOLVED_SBERT",
-                "score": 0.918,
-                "top_candidates": [
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0059",
-                    "score": 0.918,
-                    "matched_term": "Bank Sampah Induk Resik",
-                    "norm_term": "resik",
-                    "kec_uri": "ex:Kecamatan_BabakanCiparay",
-                    "kec_name": "Babakan Ciparay"
-                  },
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0166",
-                    "score": 0.8968,
-                    "matched_term": "Bank Sampah Resik Berkah",
-                    "norm_term": "resik berkah",
-                    "kec_uri": "ex:Kecamatan_CibeunyingKidul",
-                    "kec_name": "Cibeunying Kidul"
-                  },
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0044",
-                    "score": 0.8869,
-                    "matched_term": "Bank Sampah Teratai",
-                    "norm_term": "teratai",
-                    "kec_uri": "ex:Kecamatan_Antapani",
-                    "kec_name": "Antapani"
-                  },
-                  {
-                    "uri": "ex:BankSampah_BANDUNG23-0129",
-                    "score": 0.8818,
-                    "matched_term": "Bank Sampah Berseka",
-                    "norm_term": "berseka",
-                    "kec_uri": "ex:Kecamatan_BojongloaKidul",
-                    "kec_name": "Bojongloa Kidul"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:BankSampah_BANDUNG23-0059",
                 "status": "CANDIDATE_REVIEW",
                 "method": "PREFIX_NORM+SBERT+CITY_AMBIGUITY_CHECK",
                 "sbert_score": 1.0,
-                "raw_sbert_score": 0.918,
                 "margin": 0.161,
                 "matched_term": "Bank Sampah Induk Resik",
                 "top_candidates": [
@@ -3031,7 +1887,7 @@
                     "kecamatan": "Ujung Berung"
                   }
                 ],
-                "note": "Kandidat teratas ex:BankSampah_BANDUNG23-0059 ('Bank Sampah Induk Resik'), namun teks tidak menyebut kecamatan dan ditemukan 5 bank sampah memuat 'resik' di Kota Bandung; ditandai perlu verifikasi identitas."
+                "note": "Kandidat teratas ex:BankSampah_BANDUNG23-0059 ('Bank Sampah Induk Resik'), namun teks tidak menyebut kecamatan dan ada 5 bank sampah memuat 'resik' di Kota Bandung; ditandai perlu verifikasi."
               }
             },
             {
@@ -3043,19 +1899,7 @@
                 "BERT(GPE)",
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Kota_Bandung",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Kota_Bandung",
-                    "score": 1.0,
-                    "matched_term": "Kota Bandung"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Kota_Bandung",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_ABOX",
@@ -3078,32 +1922,10 @@
               "ner_sources": [
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_BotolPET",
-                "status": "NEW_ENTITY",
-                "score": 0.8084,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_BotolMinuman",
-                    "score": 0.8084,
-                    "matched_term": "Botol minuman"
-                  },
-                  {
-                    "uri": "ex:Produk_BotolDeterjen",
-                    "score": 0.8013,
-                    "matched_term": "Botol deterjen"
-                  },
-                  {
-                    "uri": "ex:Produk_KantongPelapisTempatSampah",
-                    "score": 0.4567,
-                    "matched_term": "Kantong pelapis tempat sampah"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_BotolPET",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.6853,
                 "lexical_overlap": 0.3333,
                 "matched_term": null,
@@ -3131,29 +1953,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PET",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 1.0,
-                    "matched_term": "PET"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4313,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3507,
-                    "matched_term": "OTHER"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PET",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -3206,16 +2006,10 @@
               "ner_sources": [
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Proses_DaurUlangDenganMekanis",
-                "status": "NEW_ENTITY",
-                "score": 0.0,
-                "top_candidates": []
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Proses_DaurUlangMekanis",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.0,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -3239,36 +2033,14 @@
               "ner_sources": [
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_BotolPET",
-                "status": "NEW_ENTITY",
-                "score": 0.8084,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_BotolMinuman",
-                    "score": 0.8084,
-                    "matched_term": "Botol minuman"
-                  },
-                  {
-                    "uri": "ex:Produk_BotolDeterjen",
-                    "score": 0.8013,
-                    "matched_term": "Botol deterjen"
-                  },
-                  {
-                    "uri": "ex:Produk_KantongPelapisTempatSampah",
-                    "score": 0.4567,
-                    "matched_term": "Kantong pelapis tempat sampah"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_BotolPET",
                 "status": "NEW_ENTITY_DEDUPLICATED",
                 "method": "SBERT+LEXICAL_DEDUP",
                 "sbert_score": 1.0,
                 "lexical_overlap": 1.0,
                 "matched_term": "botol PET",
-                "note": "Disederhanakan ke entitas baru kanonik 'botol PET'",
+                "note": "Disatukan ke entitas baru kanonik 'botol PET'",
                 "abox_produk_top": [
                   {
                     "uri": "ex:Produk_BotolMinuman",
@@ -3292,29 +2064,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PET",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 1.0,
-                    "matched_term": "PET"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4313,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3507,
-                    "matched_term": "OTHER"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PET",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -3348,20 +2098,14 @@
                 "LEXICON_DOMAIN",
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Proses_DaurUlangMekanis",
-                "status": "NEW_ENTITY",
-                "score": 0.0,
-                "top_candidates": []
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Proses_DaurUlangMekanis",
                 "status": "NEW_ENTITY_DEDUPLICATED",
                 "method": "SBERT+LEXICAL_DEDUP",
                 "sbert_score": 0.9638,
                 "lexical_overlap": 1.0,
                 "matched_term": "daur ulang dengan mekanis",
-                "note": "Disederhanakan ke entitas baru kanonik 'daur ulang dengan mekanis'"
+                "note": "Disatukan ke entitas baru kanonik 'daur ulang dengan mekanis'"
               }
             },
             {
@@ -3372,16 +2116,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Proses_PengecilanUkuran",
-                "status": "NEW_ENTITY",
-                "score": 0.0,
-                "top_candidates": []
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Proses_PengecilanUkuran",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.3171,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -3396,16 +2134,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Proses_Pencucian",
-                "status": "NEW_ENTITY",
-                "score": 0.0,
-                "top_candidates": []
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Proses_Pencucian",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.4169,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -3420,16 +2152,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Proses_PengondisianSerpihan",
-                "status": "NEW_ENTITY",
-                "score": 0.0,
-                "top_candidates": []
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Proses_PengondisianSerpihan",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.5447,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -3444,16 +2170,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Proses_Ekstrusi",
-                "status": "NEW_ENTITY",
-                "score": 0.0,
-                "top_candidates": []
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Proses_Ekstrusi",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.7035,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -3468,32 +2188,10 @@
               "ner_sources": [
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_GranulatPET",
-                "status": "NEW_ENTITY",
-                "score": 0.6243,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_Palet",
-                    "score": 0.6243,
-                    "matched_term": "palet"
-                  },
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.5358,
-                    "matched_term": "karpet"
-                  },
-                  {
-                    "uri": "ex:Produk_Sapu",
-                    "score": 0.5004,
-                    "matched_term": "Sapu"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_GranulatPET",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.605,
                 "lexical_overlap": 0.3333,
                 "matched_term": null,
@@ -3521,29 +2219,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PET",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 1.0,
-                    "matched_term": "PET"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4313,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3507,
-                    "matched_term": "OTHER"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PET",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -3596,32 +2272,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_KlemPemegangPipaParalon",
-                "status": "NEW_ENTITY",
-                "score": 0.6296,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_PipaDrainase",
-                    "score": 0.6296,
-                    "matched_term": "pipa drainase"
-                  },
-                  {
-                    "uri": "ex:Produk_Kabel",
-                    "score": 0.4981,
-                    "matched_term": "kabel"
-                  },
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.4866,
-                    "matched_term": "karpet"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_KlemPemegangPipaParalon",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.497,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -3649,16 +2303,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Proses_CompressionMolding",
-                "status": "NEW_ENTITY",
-                "score": 0.0,
-                "top_candidates": []
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Proses_CompressionMolding",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.3986,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -3682,29 +2330,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PET",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 1.0,
-                    "matched_term": "PET"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4313,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3507,
-                    "matched_term": "OTHER"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PET",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -3737,32 +2363,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_KemasanAirMineral",
-                "status": "NEW_ENTITY",
-                "score": 0.4811,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_PipaDrainase",
-                    "score": 0.4811,
-                    "matched_term": "pipa drainase"
-                  },
-                  {
-                    "uri": "ex:Produk_BahanInsulasi",
-                    "score": 0.4458,
-                    "matched_term": "Bahan insulasi"
-                  },
-                  {
-                    "uri": "ex:Produk_BotolDeterjen",
-                    "score": 0.4409,
-                    "matched_term": "Botol deterjen"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_KemasanAirMineral",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.4946,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -3790,29 +2394,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PP",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 1.0,
-                    "matched_term": "PP"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.7388,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.5104,
-                    "matched_term": "OTHER"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PP",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -3845,32 +2427,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_PeralatanRumahTangga",
-                "status": "NEW_ENTITY",
-                "score": 0.5823,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.5823,
-                    "matched_term": "karpet"
-                  },
-                  {
-                    "uri": "ex:Produk_Sapu",
-                    "score": 0.4789,
-                    "matched_term": "Sapu"
-                  },
-                  {
-                    "uri": "ex:Produk_BahanInsulasi",
-                    "score": 0.4737,
-                    "matched_term": "Bahan insulasi"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_PeralatanRumahTangga",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.636,
                 "lexical_overlap": 0.25,
                 "matched_term": null,
@@ -3898,36 +2458,14 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_KlemPipaParalon",
-                "status": "NEW_ENTITY",
-                "score": 0.6725,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_PipaDrainase",
-                    "score": 0.6725,
-                    "matched_term": "pipa drainase"
-                  },
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.6372,
-                    "matched_term": "karpet"
-                  },
-                  {
-                    "uri": "ex:Produk_Bangku",
-                    "score": 0.5795,
-                    "matched_term": "bangku"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_KlemPemegangPipaParalon",
                 "status": "NEW_ENTITY_DEDUPLICATED",
                 "method": "SBERT+LEXICAL_DEDUP",
                 "sbert_score": 0.8698,
                 "lexical_overlap": 0.75,
                 "matched_term": "klem pemegang pipa paralon",
-                "note": "Disederhanakan ke entitas baru kanonik 'klem pemegang pipa paralon'",
+                "note": "Disatukan ke entitas baru kanonik 'klem pemegang pipa paralon'",
                 "abox_produk_top": [
                   {
                     "uri": "ex:Produk_PipaDrainase",
@@ -3951,20 +2489,14 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Proses_CompressionMolding",
-                "status": "NEW_ENTITY",
-                "score": 0.0,
-                "top_candidates": []
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Proses_CompressionMolding",
                 "status": "NEW_ENTITY_DEDUPLICATED",
                 "method": "SBERT+LEXICAL_DEDUP",
                 "sbert_score": 1.0,
                 "lexical_overlap": 1.0,
                 "matched_term": "compression molding",
-                "note": "Disederhanakan ke entitas baru kanonik 'compression molding'"
+                "note": "Disatukan ke entitas baru kanonik 'compression molding'"
               }
             }
           ]
@@ -3995,32 +2527,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_Pipa",
-                "status": "NEW_ENTITY",
-                "score": 0.778,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_PipaDrainase",
-                    "score": 0.778,
-                    "matched_term": "pipa drainase"
-                  },
-                  {
-                    "uri": "ex:Produk_Sapu",
-                    "score": 0.6382,
-                    "matched_term": "Sapu"
-                  },
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.5997,
-                    "matched_term": "karpet"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_Pipa",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.5889,
                 "lexical_overlap": 0.25,
                 "matched_term": null,
@@ -4048,29 +2558,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PVC",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PVC",
-                    "score": 1.0,
-                    "matched_term": "PVC"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.506,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.468,
-                    "matched_term": "Low Density Polyethylene"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PVC",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -4112,36 +2600,14 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_Pipa",
-                "status": "NEW_ENTITY",
-                "score": 0.778,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_PipaDrainase",
-                    "score": 0.778,
-                    "matched_term": "pipa drainase"
-                  },
-                  {
-                    "uri": "ex:Produk_Sapu",
-                    "score": 0.6382,
-                    "matched_term": "Sapu"
-                  },
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.5997,
-                    "matched_term": "karpet"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_Pipa",
                 "status": "NEW_ENTITY_DEDUPLICATED",
                 "method": "SBERT+LEXICAL_DEDUP",
                 "sbert_score": 1.0,
                 "lexical_overlap": 1.0,
                 "matched_term": "pipa",
-                "note": "Disederhanakan ke entitas baru kanonik 'pipa'",
+                "note": "Disatukan ke entitas baru kanonik 'pipa'",
                 "abox_produk_top": [
                   {
                     "uri": "ex:Produk_PipaDrainase",
@@ -4165,29 +2631,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PVC",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PVC",
-                    "score": 1.0,
-                    "matched_term": "PVC"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.506,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.468,
-                    "matched_term": "Low Density Polyethylene"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PVC",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -4220,32 +2664,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_CampuranAspalACWC",
-                "status": "NEW_ENTITY",
-                "score": 0.3725,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_BahanInsulasi",
-                    "score": 0.3725,
-                    "matched_term": "Bahan insulasi"
-                  },
-                  {
-                    "uri": "ex:Produk_Palet",
-                    "score": 0.3279,
-                    "matched_term": "palet"
-                  },
-                  {
-                    "uri": "ex:Produk_Baki",
-                    "score": 0.2922,
-                    "matched_term": "baki"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_CampuranAspalACWC",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.2915,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -4273,16 +2695,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Proses_MetodeKering",
-                "status": "NEW_ENTITY",
-                "score": 0.0,
-                "top_candidates": []
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Proses_MetodeKering",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.4246,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -4317,29 +2733,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_HDPE",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 1.0,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.6414,
-                    "matched_term": "LDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.5104,
-                    "matched_term": "PS"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_HDPE",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -4372,34 +2766,11 @@
               "ner_sources": [
                 "BERT(PRD)+MORFO"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_HDPE",
-                "status": "RESOLVED_SBERT",
-                "score": 0.9883,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.9883,
-                    "matched_term": "High Density Polyethylene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.9298,
-                    "matched_term": "Low Density Polyethylene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.7398,
-                    "matched_term": "Polypropylene"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_HDPE",
                 "status": "RESOLVED_SBERT",
                 "method": "SBERT_COSINE",
                 "sbert_score": 0.9883,
-                "raw_sbert_score": 0.9883,
                 "normalized_query": null,
                 "margin": 0.0585,
                 "matched_term": "High Density Polyethylene",
@@ -4439,29 +2810,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_HDPE",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 1.0,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.6414,
-                    "matched_term": "LDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.5104,
-                    "matched_term": "PS"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_HDPE",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -4494,32 +2843,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_PavingBlock",
-                "status": "NEW_ENTITY",
-                "score": 0.4687,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.4687,
-                    "matched_term": "karpet"
-                  },
-                  {
-                    "uri": "ex:Produk_BahanInsulasi",
-                    "score": 0.4218,
-                    "matched_term": "Bahan insulasi"
-                  },
-                  {
-                    "uri": "ex:Produk_Penggaris",
-                    "score": 0.3703,
-                    "matched_term": "penggaris"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_PavingBlock",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.4666,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -4567,29 +2894,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_LDPE",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 1.0,
-                    "matched_term": "LDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.6414,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4466,
-                    "matched_term": "PS"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_LDPE",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -4622,32 +2927,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_PavingBlokBeton",
-                "status": "NEW_ENTITY",
-                "score": 0.4989,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_BahanInsulasi",
-                    "score": 0.4989,
-                    "matched_term": "Bahan insulasi"
-                  },
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.3745,
-                    "matched_term": "karpet"
-                  },
-                  {
-                    "uri": "ex:Produk_UbinLantai",
-                    "score": 0.37,
-                    "matched_term": "ubin lantai"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_PavingBlokBeton",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.8423,
                 "lexical_overlap": 0.25,
                 "matched_term": null,
@@ -4685,34 +2968,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_LDPE",
-                "status": "RESOLVED_SBERT",
-                "score": 0.9793,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 0.9793,
-                    "matched_term": "Low Density Polyethylene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.9368,
-                    "matched_term": "High Density Polyethylene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 0.746,
-                    "matched_term": "Polyethylene Terephthalate"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_LDPE",
                 "status": "RESOLVED_SBERT",
                 "method": "SBERT_COSINE",
                 "sbert_score": 0.9793,
-                "raw_sbert_score": 0.9793,
                 "normalized_query": null,
                 "margin": 0.0425,
                 "matched_term": "Low Density Polyethylene",
@@ -4743,29 +3003,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_LDPE",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_LDPE",
-                    "score": 1.0,
-                    "matched_term": "LDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_HDPE",
-                    "score": 0.6414,
-                    "matched_term": "HDPE"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4466,
-                    "matched_term": "PS"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_LDPE",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -4798,36 +3036,14 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_PavingBlokBeton",
-                "status": "NEW_ENTITY",
-                "score": 0.4989,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_BahanInsulasi",
-                    "score": 0.4989,
-                    "matched_term": "Bahan insulasi"
-                  },
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.3745,
-                    "matched_term": "karpet"
-                  },
-                  {
-                    "uri": "ex:Produk_UbinLantai",
-                    "score": 0.37,
-                    "matched_term": "ubin lantai"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_PavingBlokBeton",
                 "status": "NEW_ENTITY_DEDUPLICATED",
                 "method": "SBERT+LEXICAL_DEDUP",
                 "sbert_score": 1.0,
                 "lexical_overlap": 1.0,
                 "matched_term": "paving blok beton",
-                "note": "Disederhanakan ke entitas baru kanonik 'paving blok beton'",
+                "note": "Disatukan ke entitas baru kanonik 'paving blok beton'",
                 "abox_produk_top": [
                   {
                     "uri": "ex:Produk_BahanInsulasi",
@@ -4872,34 +3088,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.3573,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.3573,
-                    "matched_term": "Polystyrene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.3028,
-                    "matched_term": "PP"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3025,
-                    "matched_term": "Other"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": null,
                 "status": "UNRESOLVED_SUBTYPE",
                 "method": "SBERT_BELOW_THRESHOLD",
                 "sbert_score": 0.3573,
-                "raw_sbert_score": 0.3573,
                 "margin": 0.0545,
                 "matched_term": null,
                 "top_candidates": [
@@ -4919,7 +3112,7 @@
                     "matched_term": "Other"
                   }
                 ],
-                "note": "Skor SBERT di bawah ambang dan bukan sinonim penuh 7 resin utama (mis. sub-jenis/produk polimer seperti styrofoam tidak disamakan penuh dengan seluruh kelas PS)."
+                "note": "Skor SBERT di bawah ambang dan bukan sinonim penuh 7 resin utama (mis. sub-jenis seperti styrofoam tidak disamakan penuh dengan seluruh kelas PS)."
               }
             }
           ]
@@ -4940,34 +3133,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.3573,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.3573,
-                    "matched_term": "Polystyrene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.3028,
-                    "matched_term": "PP"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3025,
-                    "matched_term": "Other"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": null,
                 "status": "UNRESOLVED_SUBTYPE",
                 "method": "SBERT_BELOW_THRESHOLD",
                 "sbert_score": 0.3573,
-                "raw_sbert_score": 0.3573,
                 "margin": 0.0545,
                 "matched_term": null,
                 "top_candidates": [
@@ -4987,7 +3157,7 @@
                     "matched_term": "Other"
                   }
                 ],
-                "note": "Skor SBERT di bawah ambang dan bukan sinonim penuh 7 resin utama (mis. sub-jenis/produk polimer seperti styrofoam tidak disamakan penuh dengan seluruh kelas PS)."
+                "note": "Skor SBERT di bawah ambang dan bukan sinonim penuh 7 resin utama (mis. sub-jenis seperti styrofoam tidak disamakan penuh dengan seluruh kelas PS)."
               }
             },
             {
@@ -4998,20 +3168,14 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Proses_Ekstrusi",
-                "status": "NEW_ENTITY",
-                "score": 0.0,
-                "top_candidates": []
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Proses_Ekstrusi",
                 "status": "NEW_ENTITY_DEDUPLICATED",
                 "method": "SBERT+LEXICAL_DEDUP",
                 "sbert_score": 1.0,
                 "lexical_overlap": 1.0,
                 "matched_term": "ekstrusi",
-                "note": "Disederhanakan ke entitas baru kanonik 'ekstrusi'"
+                "note": "Disatukan ke entitas baru kanonik 'ekstrusi'"
               }
             }
           ]
@@ -5050,32 +3214,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_PoliesterStapleFiber",
-                "status": "NEW_ENTITY",
-                "score": 0.6046,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_SeratTekstil",
-                    "score": 0.6046,
-                    "matched_term": "serat tekstil"
-                  },
-                  {
-                    "uri": "ex:Produk_BahanInsulasi",
-                    "score": 0.4744,
-                    "matched_term": "Bahan insulasi"
-                  },
-                  {
-                    "uri": "ex:Produk_Kabel",
-                    "score": 0.3267,
-                    "matched_term": "kabel"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_PoliesterStapleFiber",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.325,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -5103,36 +3245,14 @@
               "ner_sources": [
                 "PATTERN_RULE"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_BotolPET",
-                "status": "NEW_ENTITY",
-                "score": 0.8084,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_BotolMinuman",
-                    "score": 0.8084,
-                    "matched_term": "Botol minuman"
-                  },
-                  {
-                    "uri": "ex:Produk_BotolDeterjen",
-                    "score": 0.8013,
-                    "matched_term": "Botol deterjen"
-                  },
-                  {
-                    "uri": "ex:Produk_KantongPelapisTempatSampah",
-                    "score": 0.4567,
-                    "matched_term": "Kantong pelapis tempat sampah"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_BotolPET",
                 "status": "NEW_ENTITY_DEDUPLICATED",
                 "method": "SBERT+LEXICAL_DEDUP",
                 "sbert_score": 1.0,
                 "lexical_overlap": 1.0,
                 "matched_term": "botol PET",
-                "note": "Disederhanakan ke entitas baru kanonik 'botol PET'",
+                "note": "Disatukan ke entitas baru kanonik 'botol PET'",
                 "abox_produk_top": [
                   {
                     "uri": "ex:Produk_BotolMinuman",
@@ -5156,29 +3276,7 @@
               "ner_sources": [
                 "GAZETTEER_ABOX"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PET",
-                "status": "RESOLVED_SBERT",
-                "score": 1.0,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 1.0,
-                    "matched_term": "PET"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.4313,
-                    "matched_term": "PS"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_Other",
-                    "score": 0.3507,
-                    "matched_term": "OTHER"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PET",
                 "status": "RESOLVED_ABOX_EXACT",
                 "method": "EXACT_SEARCH_TERMS",
@@ -5211,32 +3309,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Produk_Sapu",
-                "status": "RESOLVED_SBERT",
-                "score": 0.8941,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_Sapu",
-                    "score": 0.8941,
-                    "matched_term": "Sapu"
-                  },
-                  {
-                    "uri": "ex:Produk_Baki",
-                    "score": 0.8857,
-                    "matched_term": "baki"
-                  },
-                  {
-                    "uri": "ex:Produk_Alas",
-                    "score": 0.8398,
-                    "matched_term": "alas"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_Serat",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.8847,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -5285,34 +3361,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.765,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.765,
-                    "matched_term": "Polystyrene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PVC",
-                    "score": 0.7072,
-                    "matched_term": "Polyvinyl Chloride"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.7041,
-                    "matched_term": "Polypropylene"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": null,
                 "status": "UNRESOLVED_AMBIGUOUS",
                 "method": "SBERT_AMBIGUITY_GUARDRAIL",
                 "sbert_score": 0.8689,
-                "raw_sbert_score": 0.765,
                 "normalized_query": "polyethylene",
                 "margin": 0.0124,
                 "matched_term": null,
@@ -5333,7 +3386,7 @@
                     "matched_term": "Low Density Polyethylene"
                   }
                 ],
-                "note": "Ambigu (margin=0.0124 < 0.03): ex:JenisPlastik_HDPE (0.8689) vs ex:JenisPlastik_PET (0.8565); tidak dipetakan paksa tanpa konteks."
+                "note": "Ambigu (margin=0.0124 < 0.03): ex:JenisPlastik_HDPE (0.8689) vs ex:JenisPlastik_PET (0.8565); tidak dipetakan paksa."
               }
             },
             {
@@ -5345,34 +3398,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PP",
-                "status": "RESOLVED_SBERT",
-                "score": 0.8167,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.8167,
-                    "matched_term": "Polypropylene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.7765,
-                    "matched_term": "Polystyrene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 0.7156,
-                    "matched_term": "Polyethylene Terephthalate"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PP",
                 "status": "RESOLVED_SBERT",
                 "method": "SBERT_ORTOGRAFI_KIMIA",
                 "sbert_score": 0.9986,
-                "raw_sbert_score": 0.8167,
                 "normalized_query": "polypropylene",
                 "margin": 0.265,
                 "matched_term": "Polypropylene",
@@ -5404,34 +3434,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PVC",
-                "status": "RESOLVED_SBERT",
-                "score": 0.825,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PVC",
-                    "score": 0.825,
-                    "matched_term": "Polyvinyl Chloride"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 0.7002,
-                    "matched_term": "Polyethylene Terephthalate"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.6968,
-                    "matched_term": "Polypropylene"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PVC",
                 "status": "RESOLVED_SBERT",
                 "method": "SBERT_ORTOGRAFI_KIMIA",
                 "sbert_score": 0.8976,
-                "raw_sbert_score": 0.825,
                 "normalized_query": "polyvinyl chloride",
                 "margin": 0.1694,
                 "matched_term": "Polyvinyl Chloride",
@@ -5463,34 +3470,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.538,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.538,
-                    "matched_term": "PP"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.513,
-                    "matched_term": "Polystyrene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PVC",
-                    "score": 0.4397,
-                    "matched_term": "Polyvinyl Chloride"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PS",
                 "status": "RESOLVED_SBERT",
                 "method": "SBERT_ORTOGRAFI_KIMIA",
                 "sbert_score": 0.9885,
-                "raw_sbert_score": 0.538,
                 "normalized_query": "polystyrene",
                 "margin": 0.4404,
                 "matched_term": "Polystyrene",
@@ -5530,18 +3514,12 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "OUT_OF_ONTOLOGY_SCOPE",
-                "score": 0.0,
-                "top_candidates": []
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": null,
                 "status": "OUT_OF_ONTOLOGY_SCOPE",
                 "method": "SCOPE_FILTER",
                 "sbert_score": 0.0,
-                "note": "Lembaga/organisasi non-bank-sampah (konteks sumber, tidak dipetakan ke ex:BankSampah)."
+                "note": "Lembaga/organisasi non-bank-sampah (tidak dipetakan ke ex:BankSampah)."
               }
             },
             {
@@ -5552,32 +3530,10 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:Benda_KemasanPangan",
-                "status": "NEW_ENTITY",
-                "score": 0.4922,
-                "top_candidates": [
-                  {
-                    "uri": "ex:Produk_Karpet",
-                    "score": 0.4922,
-                    "matched_term": "karpet"
-                  },
-                  {
-                    "uri": "ex:Produk_KartonTelur",
-                    "score": 0.4693,
-                    "matched_term": "karton telur"
-                  },
-                  {
-                    "uri": "ex:Produk_KantongPelapisTempatSampah",
-                    "score": 0.4375,
-                    "matched_term": "Kantong pelapis tempat sampah"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:Benda_KemasanPangan",
                 "status": "NEW_ENTITY_DISCOVERED",
-                "method": "HYBRID_DISCOVERY",
+                "method": "NEW_ENTITY_DISCOVERY",
                 "sbert_score": 0.7546,
                 "lexical_overlap": 0.0,
                 "matched_term": null,
@@ -5606,34 +3562,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.765,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.765,
-                    "matched_term": "Polystyrene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PVC",
-                    "score": 0.7072,
-                    "matched_term": "Polyvinyl Chloride"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.7041,
-                    "matched_term": "Polypropylene"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": null,
                 "status": "UNRESOLVED_AMBIGUOUS",
                 "method": "SBERT_AMBIGUITY_GUARDRAIL",
                 "sbert_score": 0.8689,
-                "raw_sbert_score": 0.765,
                 "normalized_query": "polyethylene",
                 "margin": 0.0124,
                 "matched_term": null,
@@ -5654,7 +3587,7 @@
                     "matched_term": "Low Density Polyethylene"
                   }
                 ],
-                "note": "Ambigu (margin=0.0124 < 0.03): ex:JenisPlastik_HDPE (0.8689) vs ex:JenisPlastik_PET (0.8565); tidak dipetakan paksa tanpa konteks."
+                "note": "Ambigu (margin=0.0124 < 0.03): ex:JenisPlastik_HDPE (0.8689) vs ex:JenisPlastik_PET (0.8565); tidak dipetakan paksa."
               }
             },
             {
@@ -5666,34 +3599,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PP",
-                "status": "RESOLVED_SBERT",
-                "score": 0.8167,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.8167,
-                    "matched_term": "Polypropylene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.7765,
-                    "matched_term": "Polystyrene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 0.7156,
-                    "matched_term": "Polyethylene Terephthalate"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PP",
                 "status": "RESOLVED_SBERT",
                 "method": "SBERT_ORTOGRAFI_KIMIA",
                 "sbert_score": 0.9986,
-                "raw_sbert_score": 0.8167,
                 "normalized_query": "polypropylene",
                 "margin": 0.265,
                 "matched_term": "Polypropylene",
@@ -5725,34 +3635,11 @@
                 "BERT(PRD)+MORFO",
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": "ex:JenisPlastik_PVC",
-                "status": "RESOLVED_SBERT",
-                "score": 0.825,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PVC",
-                    "score": 0.825,
-                    "matched_term": "Polyvinyl Chloride"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PET",
-                    "score": 0.7002,
-                    "matched_term": "Polyethylene Terephthalate"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.6968,
-                    "matched_term": "Polypropylene"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PVC",
                 "status": "RESOLVED_SBERT",
                 "method": "SBERT_ORTOGRAFI_KIMIA",
                 "sbert_score": 0.8976,
-                "raw_sbert_score": 0.825,
                 "normalized_query": "polyvinyl chloride",
                 "margin": 0.1694,
                 "matched_term": "Polyvinyl Chloride",
@@ -5783,34 +3670,11 @@
               "ner_sources": [
                 "LEXICON_DOMAIN"
               ],
-              "baseline_pure_sbert": {
-                "uri": null,
-                "status": "UNRESOLVED",
-                "score": 0.538,
-                "top_candidates": [
-                  {
-                    "uri": "ex:JenisPlastik_PP",
-                    "score": 0.538,
-                    "matched_term": "PP"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PS",
-                    "score": 0.513,
-                    "matched_term": "Polystyrene"
-                  },
-                  {
-                    "uri": "ex:JenisPlastik_PVC",
-                    "score": 0.4397,
-                    "matched_term": "Polyvinyl Chloride"
-                  }
-                ]
-              },
-              "hybrid_er": {
+              "er": {
                 "uri": "ex:JenisPlastik_PS",
                 "status": "RESOLVED_SBERT",
                 "method": "SBERT_ORTOGRAFI_KIMIA",
                 "sbert_score": 0.9885,
-                "raw_sbert_score": 0.538,
                 "normalized_query": "polystyrene",
                 "margin": 0.4404,
                 "matched_term": "Polystyrene",

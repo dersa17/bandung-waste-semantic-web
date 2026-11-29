@@ -1,15 +1,28 @@
 """
-Tahap 2 (Bagian 3) - Modul Entity Resolution (ER) berbasis SBERT & Cosine Similarity.
+===============================================================================
+TAHAP 2 (BAGIAN 3) — MODUL ENTITY RESOLUTION (ER)
+(Sentence-BERT & Cosine Similarity + Guardrails Anti-Salah-Pemetaan)
+===============================================================================
 
-Memetakan entitas hasil NER (`outputs/ner_results.json`) ke URI standar pada A-Box
-terstruktur (`data_abox_structured.ttl`, mengacu pada individu & `ex:search_terms`),
-sekaligus melakukan Hybrid Discovery + deduplikasi entitas baru secara konsisten.
+Tujuan Modul:
+  Memetakan variasi istilah, singkatan, dan sinonim hasil NER ke satu URI
+  standar pada A-Box terstruktur (`data_abox_structured.ttl`, mengacu pada
+  individu & `ex:search_terms`), serta melakukan deduplikasi entitas baru
+  (Hybrid Discovery) agar tidak terbentuk triples kotor.
 
-Menyediakan dua mode untuk evaluasi komparatif di BAB III (Bagian 3.2):
-  1. `baseline_pure_sbert` : pencocokan langsung mention mentah -> A-Box via Cosine Similarity.
-  2. `hybrid_er`           : SBERT Cosine Similarity + normalisasi ortografi/nama distingtif
-                             + location blocking + resolusi definisional kontekstual
-                             + ambiguitas/dual-signal guardrails.
+Mekanisme Utama:
+  1. Indeks embedding SBERT (`paraphrase-multilingual-MiniLM-L12-v2`) yang
+     dibangun dinamis dari `data_abox_structured.ttl` via RDFLib.
+  2. Pencocokan semantik dengan Cosine Similarity (dot product vektor L2).
+  3. Mekanisme pengaman yang diperlukan untuk mencegah kesalahan pemetaan:
+     - Lookup eksak `ex:kodeResin` untuk angka resin 1–7 (mencegah kekeliruan digit SBERT).
+     - Normalisasi ortografi kimia Indonesia -> Inggris (`polipropilen` -> `polypropylene`)
+       serta margin ambiguitas (menolak pemetaan paksa pada istilah payung `polietilen`).
+     - Resolusi konteks definisional di dalam kalimat (`PE-HD`, `V`, `PE-LD`, kategori `Other`).
+     - Location Blocking + penghapusan prefiks generik `"Bank Sampah"` + deteksi ambiguitas
+       nama bank sampah lintas kecamatan (`CANDIDATE_REVIEW` untuk `Bank Sampah Resik`).
+     - Dual-Signal Verification (SBERT + token overlap) untuk mencegah *false merge*
+       pada benda/proses plastik pendek sambil tetap mendeduplikasi variasi frasa yang sama.
 """
 
 from __future__ import annotations
@@ -31,7 +44,7 @@ SCHEMA = Namespace("https://schema.org/")
 
 SBERT_MODEL_ID = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 
-# Ambang batas terkalibrasi (didokumentasikan di docs/tahap2_er.md)
+# Ambang batas Cosine Similarity & margin pembeda kandidat teratas vs kedua
 THRESH_PLASTIK = 0.80
 MARGIN_PLASTIK = 0.03
 THRESH_WILAYAH = 0.85
@@ -42,10 +55,10 @@ THRESH_BANK_UNBLOCKED = 0.90
 THRESH_DUAL_SBERT = 0.85
 THRESH_DUAL_LEXICAL = 0.60
 
-# Stopword ringan untuk perhitungan token overlap pada Dual-Signal Verification
+# Stopword ringan untuk perhitungan token overlap pada benda & proses baru
 _STOPWORDS_ID = {"dengan", "dan", "atau", "dari", "di", "ke", "yang", "untuk", "pada", "dalam", "jenis"}
 
-# Aturan normalisasi ortografi kimia serapan Indonesia -> standar Inggris (untuk SBERT)
+# Aturan normalisasi ortografi kimia serapan Indonesia -> Inggris agar embedding SBERT konsisten
 _ORTOGRAFI_KIMIA = (
     (r"^poli", "poly"),
     (r"vinil", "vinyl"),
@@ -65,17 +78,16 @@ def slug_uri(teks: str) -> str:
 
 
 def normalisasi_ortografi_kimia(teks: str) -> str:
-    """Normalisasi serapan kimia Indonesia -> Inggris agar skor SBERT konsisten."""
+    """Normalisasi serapan kimia Indonesia -> Inggris (mis. 'polisterina' -> 'polystyrene')."""
     s = teks.strip().lower()
     for pola, ganti in _ORTOGRAFI_KIMIA:
         s = re.sub(pola, ganti, s)
-    # Pisahkan kata majemuk seperti 'polyvinylchloride' -> 'polyvinyl chloride'
     s = re.sub(r"vinylchloride$", "vinyl chloride", s)
     return s
 
 
 def normalisasi_nama_bank(nama: str, kec_nama: str = "") -> str:
-    """Hapus prefiks generik ('Bank Sampah', 'Induk', nama kecamatan) untuk mengatasi prefix dominance."""
+    """Hapus prefiks generik ('Bank Sampah', 'Induk', nama kecamatan) agar tidak mendominasi vektor."""
     s = nama.lower()
     s = re.sub(r'["\']', " ", s)
     s = re.sub(r"\bbank\s+sampah\b", " ", s)
@@ -89,7 +101,7 @@ def normalisasi_nama_bank(nama: str, kec_nama: str = "") -> str:
 
 
 def token_overlap(a: str, b: str) -> float:
-    """Jaccard overlap token (tanpa stopword) sebagai guardrail terhadap short-word anisotropy SBERT."""
+    """Jaccard overlap token (tanpa stopword) sebagai pengaman terhadap kemiripan palsu kata pendek."""
     ta = {w for w in re.findall(r"[a-z0-9]+", a.lower()) if w not in _STOPWORDS_ID}
     tb = {w for w in re.findall(r"[a-z0-9]+", b.lower()) if w not in _STOPWORDS_ID}
     if not ta or not tb:
@@ -98,13 +110,13 @@ def token_overlap(a: str, b: str) -> float:
 
 
 class ABoxIndex:
-    """Memuat seluruh individu & `ex:search_terms` dari data_abox_structured.ttl beserta embedding SBERT."""
+    """Memuat seluruh individu & `ex:search_terms` dari `data_abox_structured.ttl` beserta vektor SBERT."""
 
     def __init__(self, model: SentenceTransformer, abox_path: Path = ABOX_STRUCTURED_PATH) -> None:
         self.model = model
         self.g = Graph().parse(abox_path, format="turtle")
 
-        # 1. JenisPlastik: URI -> {kode_resin, name, search_terms}
+        # 1. JenisPlastik (7 resin) beserta seluruh `ex:search_terms`, `schema:name`, `schema:alternateName`
         self.plastik_by_kode: dict[int, str] = {}
         self.plastik_exact: dict[str, str] = {}
         self.plastik_terms: list[tuple[str, str]] = []  # (uri_qname, term)
@@ -120,7 +132,6 @@ class ABoxIndex:
                     if t and t != "-":
                         istilah_set.add(t)
                         self.plastik_exact[t.lower()] = qname
-            # Untuk embedding, kecualikan frasa gabungan "/" (sudah dipecah ke search_terms)
             for t in sorted(istilah_set):
                 if "/" not in t:
                     self.plastik_terms.append((qname, t))
@@ -133,14 +144,14 @@ class ABoxIndex:
             nama = str(self.g.value(s, SCHEMA.name)).strip()
             self.kota_cands.append((qname, f"Kota {nama}"))
 
-        # 3. Kecamatan
+        # 3. Kecamatan (29 kecamatan Bandung)
         self.kec_cands: list[tuple[str, str, str]] = []  # (qname, "Kecamatan X", "X")
         for s in sorted(self.g.subjects(RDF.type, EX.Kecamatan), key=str):
             qname = "ex:" + str(s).split("#")[-1]
             nama = str(self.g.value(s, SCHEMA.name)).strip()
             self.kec_cands.append((qname, f"Kecamatan {nama}", nama))
 
-        # 4. BankSampah
+        # 4. BankSampah (435 bank sampah + lokasi kecamatan untuk Location Blocking)
         self.bank_cands: list[dict[str, str]] = []
         for s in sorted(self.g.subjects(RDF.type, EX.BankSampah), key=str):
             qname = "ex:" + str(s).split("#")[-1]
@@ -158,23 +169,22 @@ class ABoxIndex:
                 }
             )
 
-        # 5. ProdukDaurUlang
+        # 5. ProdukDaurUlang (18 produk dari katalog plastik)
         self.produk_cands: list[tuple[str, str]] = []
         for s in sorted(self.g.subjects(RDF.type, EX.ProdukDaurUlang), key=str):
             qname = "ex:" + str(s).split("#")[-1]
             nama = str(self.g.value(s, SCHEMA.name)).strip()
             self.produk_cands.append((qname, nama))
 
-        # Precompute embeddings (L2-normalized -> dot product == Cosine Similarity)
+        # Hitung seluruh vektor embedding L2-normalized di awal (dot product == Cosine Similarity)
         self.emb_plastik = self._encode([t for _, t in self.plastik_terms])
         self.emb_kota = self._encode([t for _, t in self.kota_cands])
         self.emb_kec = self._encode([t for _, t, _ in self.kec_cands])
-        self.emb_bank_raw = self._encode([b["raw_name"] for b in self.bank_cands])
         self.emb_bank_norm = self._encode([b["norm_name"] for b in self.bank_cands])
         self.emb_produk = self._encode([t.lower() for _, t in self.produk_cands])
 
     def _encode(self, texts: list[str]) -> np.ndarray:
-        """Hitung vektor embedding SBERT ternormalisasi L2 (sehingga dot product == Cosine Similarity)."""
+        """Encode daftar teks menjadi vektor SBERT ternormalisasi L2."""
         if not texts:
             return np.zeros((0, 384), dtype=np.float32)
         return self.model.encode(texts, normalize_embeddings=True, show_progress_bar=False)
@@ -198,7 +208,7 @@ class ABoxIndex:
         """Peringkatkan 7 individu JenisPlastik A-Box terhadap mention teks via SBERT."""
         return self._top_k_per_uri(text, self.plastik_terms, self.emb_plastik, k=k)
 
-    def rank_kota(self, text: str, k: int = 3) -> list[dict[str, Any]]:
+    def rank_kota(self, text: str, k: int = 2) -> list[dict[str, Any]]:
         """Peringkatkan individu Kota A-Box terhadap mention teks via SBERT."""
         return self._top_k_per_uri(text, self.kota_cands, self.emb_kota, k=k)
 
@@ -211,12 +221,11 @@ class ABoxIndex:
         return self._top_k_per_uri(text.lower(), self.produk_cands, self.emb_produk, k=k)
 
     def rank_bank(
-        self, text: str, pakai_norm: bool = True, kec_uri_filter: str | None = None, k: int = 4
+        self, text: str, kec_uri_filter: str | None = None, k: int = 4
     ) -> list[dict[str, Any]]:
         """
-        Peringkatkan individu BankSampah A-Box via SBERT.
-        Jika `kec_uri_filter` diisi, ruang pencarian dipersempit hanya ke kecamatan tersebut (Location Blocking).
-        Jika `pakai_norm=True`, prefiks generik 'Bank Sampah' dihapus agar tidak mendominasi vektor.
+        Peringkatkan individu BankSampah A-Box via SBERT dengan normalisasi nama distingtif
+        dan Location Blocking (jika kecamatan disebut di dalam segmen yang sama).
         """
         if kec_uri_filter:
             indices = [i for i, b in enumerate(self.bank_cands) if b["kec_uri"] == kec_uri_filter]
@@ -228,10 +237,9 @@ class ABoxIndex:
         kec_nama = ""
         if kec_uri_filter:
             kec_nama = next((kn for u, _, kn in self.kec_cands if u == kec_uri_filter), "")
-        q = normalisasi_nama_bank(text, kec_nama) if pakai_norm else text
+        q = normalisasi_nama_bank(text, kec_nama)
         emb_q = self._encode([q])[0]
-        mat = self.emb_bank_norm[indices] if pakai_norm else self.emb_bank_raw[indices]
-        sims = mat @ emb_q
+        sims = self.emb_bank_norm[indices] @ emb_q
 
         urut = np.argsort(-sims)[:k]
         hasil = []
@@ -251,85 +259,42 @@ class ABoxIndex:
 
 
 class EntityResolver:
-    """Menjalankan Entity Resolution Baseline (Pure SBERT) dan Hybrid ER."""
+    """Menjalankan Entity Resolution berbasis SBERT & Cosine Similarity terhadap A-Box terstruktur."""
 
     def __init__(self, model_name: str = SBERT_MODEL_ID, abox_path: Path = ABOX_STRUCTURED_PATH) -> None:
         self.model_name = model_name
         self.model = SentenceTransformer(model_name)
         self.index = ABoxIndex(self.model, abox_path=abox_path)
 
-        # Registri Hybrid Discovery untuk deduplikasi lintas-artikel (PROSES & BENDA baru)
+        # Registri entitas baru lintas-segmen agar variasi frasa yang sama mendapat satu URI unik
         self._discovered: dict[str, list[dict[str, Any]]] = {
             "PROSES_DAUR_ULANG": [],
             "BENDA_PLASTIK": [],
         }
 
     def reset_discovery(self) -> None:
-        """Kosongkan registri Hybrid Discovery (dipanggil sebelum pengujian independen seperti unseen holdout)."""
+        """Kosongkan registri entitas baru (berguna saat menjalankan demo teks independen)."""
         self._discovered = {"PROSES_DAUR_ULANG": [], "BENDA_PLASTIK": []}
 
-    # ------------------------------------------------------------------
-    # Mode 1: Baseline Pure SBERT (tanpa blocking / guardrails / konteks)
-    # ------------------------------------------------------------------
-    def resolve_baseline_pure_sbert(self, text: str, label: str) -> dict[str, Any]:
-        """Pembanding baseline: mencocokkan mention mentah langsung ke A-Box memakai Cosine Similarity murni."""
-        if label in ("JENIS_PLASTIK", "KODE_RESIN"):
-            top = self.index.rank_plastik(text, k=3)
-            best = top[0]
-            if best["score"] >= THRESH_PLASTIK:
-                return {"uri": best["uri"], "status": "RESOLVED_SBERT", "score": best["score"], "top_candidates": top}
-            return {"uri": None, "status": "UNRESOLVED", "score": best["score"], "top_candidates": top}
+    def hitung_kemiripan_pasangan(self, teks_a: str, teks_b: str) -> float:
+        """Hitung skor Cosine Similarity SBERT langsung antara dua istilah teks."""
+        emb = self.model.encode([teks_a, teks_b], normalize_embeddings=True, show_progress_bar=False)
+        return round(float(emb[0] @ emb[1]), 4)
 
-        if label == "KOTA":
-            top = self.index.rank_kota(text, k=2)
-            best = top[0]
-            status = "RESOLVED_SBERT" if best["score"] >= THRESH_WILAYAH else "UNRESOLVED"
-            return {"uri": best["uri"] if status != "UNRESOLVED" else None, "status": status, "score": best["score"], "top_candidates": top}
-
-        if label == "KECAMATAN":
-            top = self.index.rank_kecamatan(text, k=3)
-            best = top[0]
-            status = "RESOLVED_SBERT" if best["score"] >= THRESH_WILAYAH else "UNRESOLVED"
-            return {"uri": best["uri"] if status != "UNRESOLVED" else None, "status": status, "score": best["score"], "top_candidates": top}
-
-        if label == "BANK_SAMPAH":
-            top = self.index.rank_bank(text, pakai_norm=False, kec_uri_filter=None, k=4)
-            best = top[0]
-            status = "RESOLVED_SBERT" if best["score"] >= THRESH_BANK_BLOCKED else "UNRESOLVED"
-            return {"uri": best["uri"] if status != "UNRESOLVED" else None, "status": status, "score": best["score"], "top_candidates": top}
-
-        if label == "BENDA_PLASTIK":
-            top = self.index.rank_produk(text, k=3)
-            best = top[0]
-            if best["score"] >= THRESH_DUAL_SBERT:
-                return {"uri": best["uri"], "status": "RESOLVED_SBERT", "score": best["score"], "top_candidates": top}
-            return {"uri": f"ex:Benda_{slug_uri(text)}", "status": "NEW_ENTITY", "score": best["score"], "top_candidates": top}
-
-        if label == "PROSES_DAUR_ULANG":
-            return {"uri": f"ex:Proses_{slug_uri(text)}", "status": "NEW_ENTITY", "score": 0.0, "top_candidates": []}
-
-        return {"uri": None, "status": "OUT_OF_ONTOLOGY_SCOPE", "score": 0.0, "top_candidates": []}
-
-    # ------------------------------------------------------------------
-    # Mode 2: Hybrid ER (SBERT + Normalisasi + Blocking + Konteks + Guardrails)
-    # ------------------------------------------------------------------
     def _ekstrak_konteks_definisional(
         self, segmen_text: str, entitas_segmen: list[dict[str, Any]], resolved_awal: dict[int, dict[str, Any]]
     ) -> dict[int, tuple[str, str, str]]:
         """
-        Deteksi hubungan definisional/sinonim & keanggotaan kategori eksplisit di dalam teks,
-        mis.:
+        Deteksi hubungan definisional/sinonim & anggota kategori eksplisit di dalam kalimat, mis.:
           - 'HDPE memiliki sebutan PE-HD', 'PVC dapat ditulis V', 'LDPE disebut pula PE-LD'
           - 'Kode 7 untuk OTHER. ... kategori ini, yaitu SAN, ABS, PC, dan nylon'
-          - 'Kategori Other mencakup antara lain PC, SAN, ABS, dan nilon'
-        Mengembalikan map: index_entitas -> (target_uri, status, alasan).
         """
         hasil: dict[int, tuple[str, str, str]] = {}
         plastik_idx = [
             i for i, e in enumerate(entitas_segmen) if e["label"] in ("JENIS_PLASTIK", "KODE_RESIN")
         ]
 
-        # 1. Pola sinonim langsung bersebelahan: <A> (memiliki sebutan|dapat ditulis|disebut pula|juga dikenal sebagai) <B>
+        # 1. Pola sinonim langsung bersebelahan
         pola_sinonim = re.compile(
             r"^\s*(?:memiliki\s+sebutan|dapat\s+ditulis|disebut\s+pula|juga\s+dikenal\s+sebagai|atau)\s*$",
             re.IGNORECASE,
@@ -361,7 +326,6 @@ class EntityResolver:
             re.IGNORECASE,
         )
         if pola_kat:
-            # Cari URI kategori induk (Other) yang muncul sebelum atau di dalam frasa pola_kat
             uri_induk = None
             for i in plastik_idx:
                 if entitas_segmen[i]["start_char"] <= pola_kat.end():
@@ -380,7 +344,7 @@ class EntityResolver:
         return hasil
 
     def _dedup_or_discover(self, text: str, label: str) -> dict[str, Any]:
-        """Hybrid Discovery + Cross-Mention Deduplication berbasis Dual-Signal (SBERT + lexical)."""
+        """Hybrid Discovery + deduplikasi entitas baru berbasis Dual-Signal (SBERT + lexical overlap)."""
         daftar = self._discovered[label]
         emb_q = self.model.encode([text], normalize_embeddings=True, show_progress_bar=False)[0]
 
@@ -403,7 +367,7 @@ class EntityResolver:
                 "sbert_score": round(best_score, 4),
                 "lexical_overlap": round(best_lex, 4),
                 "matched_term": best_match["canonical_text"],
-                "note": f"Disederhanakan ke entitas baru kanonik '{best_match['canonical_text']}'",
+                "note": f"Disatukan ke entitas baru kanonik '{best_match['canonical_text']}'",
             }
 
         prefix = "ex:Proses_" if label == "PROSES_DAUR_ULANG" else "ex:Benda_"
@@ -413,20 +377,20 @@ class EntityResolver:
         return {
             "uri": uri_baru,
             "status": "NEW_ENTITY_DISCOVERED",
-            "method": "HYBRID_DISCOVERY",
+            "method": "NEW_ENTITY_DISCOVERY",
             "sbert_score": round(best_score, 4) if best_match is not None else 0.0,
             "lexical_overlap": round(best_lex, 4) if best_match is not None else 0.0,
             "matched_term": None,
             "note": "Entitas baru di luar A-Box terstruktur (kandidat A-Box teks)",
         }
 
-    def resolve_segment_hybrid(
+    def resolve_segment(
         self, segmen_text: str, entitas_segmen: list[dict[str, Any]]
     ) -> list[dict[str, Any]]:
-        """Jalankan Hybrid ER pada satu segmen teks dengan memanfaatkan konteks antar-entitas."""
+        """Jalankan Entity Resolution pada satu segmen teks beserta konteks antar-entitasnya."""
         hasil_per_idx: dict[int, dict[str, Any]] = {}
 
-        # Tahap 1: Resolve KOTA & KECAMATAN terlebih dahulu agar bisa menjadi Location Block bagi BANK_SAMPAH
+        # Tahap 1: Resolve KOTA & KECAMATAN lebih dulu untuk Location Blocking BANK_SAMPAH
         kec_terdeteksi: list[str] = []
         for idx, ent in enumerate(entitas_segmen):
             teks, lbl = ent["text"], ent["label"]
@@ -470,7 +434,7 @@ class EntityResolver:
 
         kec_block = kec_terdeteksi[0] if len(set(kec_terdeteksi)) == 1 else None
 
-        # Tahap 2: Resolve KODE_RESIN & JENIS_PLASTIK (exact + SBERT + ortografi kimia)
+        # Tahap 2: Resolve KODE_RESIN & JENIS_PLASTIK (exact search_terms + SBERT + ortografi kimia)
         for idx, ent in enumerate(entitas_segmen):
             teks, lbl = ent["text"], ent["label"]
             if lbl == "KODE_RESIN":
@@ -478,15 +442,14 @@ class EntityResolver:
                 top_sbert = self.index.rank_plastik(teks, k=3)
                 if m and int(m.group(1)) in self.index.plastik_by_kode:
                     kode = int(m.group(1))
-                    uri = self.index.plastik_by_kode[kode]
                     hasil_per_idx[idx] = {
-                        "uri": uri,
+                        "uri": self.index.plastik_by_kode[kode],
                         "status": "RESOLVED_ABOX_EXACT",
                         "method": "KODE_RESIN_LOOKUP",
                         "sbert_score": top_sbert[0]["score"],
                         "matched_term": f"ex:kodeResin {kode}",
                         "top_candidates": top_sbert,
-                        "note": "Dicocokkan eksak ke properti ex:kodeResin (menghindari kekeliruan digit SBERT)",
+                        "note": "Dicocokkan eksak ke properti ex:kodeResin (mencegah kekeliruan digit SBERT)",
                     }
                 else:
                     hasil_per_idx[idx] = {
@@ -498,7 +461,7 @@ class EntityResolver:
                     }
 
             elif lbl == "JENIS_PLASTIK":
-                # 2a. Exact lookup di ex:search_terms / schema:name / alternateName A-Box
+                # 2a. Exact lookup pada ex:search_terms / schema:name / schema:alternateName A-Box
                 if teks.lower() in self.index.plastik_exact:
                     uri = self.index.plastik_exact[teks.lower()]
                     top = self.index.rank_plastik(teks, k=3)
@@ -512,7 +475,7 @@ class EntityResolver:
                     }
                     continue
 
-                # 2b. SBERT Cosine Similarity (mentah & normalisasi ortografi kimia Indonesia -> Inggris)
+                # 2b. SBERT Cosine Similarity (beserta normalisasi ortografi kimia Indonesia -> Inggris)
                 top_raw = self.index.rank_plastik(teks, k=3)
                 norm_kimia = normalisasi_ortografi_kimia(teks)
                 pakai_norm = norm_kimia != teks.lower()
@@ -528,21 +491,18 @@ class EntityResolver:
                         "status": "RESOLVED_SBERT",
                         "method": "SBERT_ORTOGRAFI_KIMIA" if pakai_norm else "SBERT_COSINE",
                         "sbert_score": best["score"],
-                        "raw_sbert_score": top_raw[0]["score"],
                         "normalized_query": norm_kimia if pakai_norm else None,
                         "margin": round(margin, 4),
                         "matched_term": best["matched_term"],
                         "top_candidates": top_use,
                     }
                 elif best["score"] >= THRESH_PLASTIK and margin < MARGIN_PLASTIK:
-                    # Guardrail ambiguitas! Contoh nyata: 'polietilen' -> 'polyethylene'
-                    # memiliki skor hampir identik ke HDPE dan LDPE!
+                    # Guardrail ambiguitas (mis. 'polietilen' memiliki skor hampir sama ke HDPE, PET, LDPE)
                     hasil_per_idx[idx] = {
                         "uri": None,
                         "status": "UNRESOLVED_AMBIGUOUS",
                         "method": "SBERT_AMBIGUITY_GUARDRAIL",
                         "sbert_score": best["score"],
-                        "raw_sbert_score": top_raw[0]["score"],
                         "normalized_query": norm_kimia if pakai_norm else None,
                         "margin": round(margin, 4),
                         "matched_term": None,
@@ -550,17 +510,15 @@ class EntityResolver:
                         "note": (
                             f"Ambigu (margin={margin:.4f} < {MARGIN_PLASTIK}): "
                             f"{top_use[0]['uri']} ({top_use[0]['score']}) vs "
-                            f"{top_use[1]['uri']} ({top_use[1]['score']}); tidak dipetakan paksa tanpa konteks."
+                            f"{top_use[1]['uri']} ({top_use[1]['score']}); tidak dipetakan paksa."
                         ),
                     }
                 else:
-                    # Belum terpecahkan oleh SBERT -> akan dicek di Tahap 3 (konteks definisional)
                     hasil_per_idx[idx] = {
                         "uri": None,
                         "status": "UNRESOLVED_PENDING_CONTEXT",
                         "method": "SBERT_BELOW_THRESHOLD",
                         "sbert_score": best["score"],
-                        "raw_sbert_score": top_raw[0]["score"],
                         "margin": round(margin, 4),
                         "matched_term": None,
                         "top_candidates": top_use,
@@ -575,22 +533,21 @@ class EntityResolver:
             prev["method"] = "CONTEXT_DEFINITIONAL"
             prev["note"] = alasan_ctx
 
-        # Finalisasi sisa JENIS_PLASTIK yang tidak ter-resolve (mis. 'styrofoam' -> sub-jenis, bukan seluruh PS)
+        # Finalisasi sisa JENIS_PLASTIK di bawah ambang (mis. 'styrofoam' tidak disamakan penuh dengan PS)
         for idx, ent in enumerate(entitas_segmen):
             if ent["label"] == "JENIS_PLASTIK" and hasil_per_idx[idx]["status"] == "UNRESOLVED_PENDING_CONTEXT":
                 hasil_per_idx[idx]["status"] = "UNRESOLVED_SUBTYPE"
                 hasil_per_idx[idx]["note"] = (
                     "Skor SBERT di bawah ambang dan bukan sinonim penuh 7 resin utama "
-                    "(mis. sub-jenis/produk polimer seperti styrofoam tidak disamakan penuh dengan seluruh kelas PS)."
+                    "(mis. sub-jenis seperti styrofoam tidak disamakan penuh dengan seluruh kelas PS)."
                 )
 
-        # Tahap 4: Resolve BANK_SAMPAH (Location Blocking + Prefix Stripping + Verifikasi Ambiguitas)
+        # Tahap 4: Resolve BANK_SAMPAH (Location Blocking + Prefix Stripping + Cek Ambiguitas Kota)
         for idx, ent in enumerate(entitas_segmen):
             if ent["label"] != "BANK_SAMPAH":
                 continue
             teks = ent["text"]
-            top = self.index.rank_bank(teks, pakai_norm=True, kec_uri_filter=kec_block, k=4)
-            top_raw = self.index.rank_bank(teks, pakai_norm=False, kec_uri_filter=None, k=3)
+            top = self.index.rank_bank(teks, kec_uri_filter=kec_block, k=4)
             best = top[0]
             second = top[1] if len(top) > 1 else {"score": 0.0}
             margin = best["score"] - second["score"]
@@ -603,11 +560,10 @@ class EntityResolver:
                         "status": "RESOLVED_SBERT_BLOCKED",
                         "method": f"LOCATION_BLOCK({kec_block})+PREFIX_NORM+SBERT",
                         "sbert_score": best["score"],
-                        "raw_sbert_score": top_raw[0]["score"],
                         "margin": round(margin, 4),
                         "matched_term": best["matched_term"],
                         "top_candidates": top,
-                        "note": f"Cocok dalam blok lokasi {kec_block} (raw A-Box: '{best['matched_term']}')",
+                        "note": f"Cocok dalam blok lokasi {kec_block} (A-Box: '{best['matched_term']}')",
                     }
                 else:
                     hasil_per_idx[idx] = {
@@ -619,7 +575,6 @@ class EntityResolver:
                         "top_candidates": top,
                     }
             else:
-                # Tidak ada kecamatan di teks: cek apakah ada >1 bank sampah se-kota mengandung kata distingtif
                 norm_q = normalisasi_nama_bank(teks)
                 kandidat_leksikal = [
                     b for b in self.index.bank_cands if norm_q and norm_q in b["raw_name"].lower()
@@ -630,7 +585,6 @@ class EntityResolver:
                         "status": "CANDIDATE_REVIEW",
                         "method": "PREFIX_NORM+SBERT+CITY_AMBIGUITY_CHECK",
                         "sbert_score": best["score"],
-                        "raw_sbert_score": top_raw[0]["score"],
                         "margin": round(margin, 4),
                         "matched_term": best["matched_term"],
                         "top_candidates": top,
@@ -639,9 +593,9 @@ class EntityResolver:
                             for b in kandidat_leksikal
                         ],
                         "note": (
-                            f"Kandidat teratas {best['uri']} ('{best['matched_term']}'), namun teks tidak menyebut "
-                            f"kecamatan dan ditemukan {len(kandidat_leksikal)} bank sampah memuat '{norm_q}' di Kota Bandung; "
-                            "ditandai perlu verifikasi identitas."
+                            f"Kandidat teratas {best['uri']} ('{best['matched_term']}'), namun teks tidak "
+                            f"menyebut kecamatan dan ada {len(kandidat_leksikal)} bank sampah memuat '{norm_q}' "
+                            "di Kota Bandung; ditandai perlu verifikasi."
                         ),
                     }
                 elif best["score"] >= THRESH_BANK_UNBLOCKED and margin >= MARGIN_BANK_BLOCKED:
@@ -671,7 +625,7 @@ class EntityResolver:
                 hasil_per_idx[idx] = self._dedup_or_discover(teks, "PROSES_DAUR_ULANG")
 
             elif lbl == "BENDA_PLASTIK":
-                # Cek dulu ke 18 ex:ProdukDaurUlang A-Box dengan Dual-Signal Verification
+                # Cek kecocokan ke 18 ProdukDaurUlang A-Box dengan Dual-Signal Verification
                 top_p = self.index.rank_produk(teks, k=2)
                 best_p = top_p[0]
                 lex_p = token_overlap(teks, best_p["matched_term"])
@@ -697,10 +651,10 @@ class EntityResolver:
                     "status": "OUT_OF_ONTOLOGY_SCOPE",
                     "method": "SCOPE_FILTER",
                     "sbert_score": 0.0,
-                    "note": "Lembaga/organisasi non-bank-sampah (konteks sumber, tidak dipetakan ke ex:BankSampah).",
+                    "note": "Lembaga/organisasi non-bank-sampah (tidak dipetakan ke ex:BankSampah).",
                 }
 
-        # Susun output berurutan
+        # Susun luaran per entitas secara berurutan
         keluaran: list[dict[str, Any]] = []
         for idx, ent in enumerate(entitas_segmen):
             keluaran.append(
@@ -710,8 +664,7 @@ class EntityResolver:
                     "start_char": ent["start_char"],
                     "end_char": ent["end_char"],
                     "ner_sources": ent["sources"],
-                    "baseline_pure_sbert": self.resolve_baseline_pure_sbert(ent["text"], ent["label"]),
-                    "hybrid_er": hasil_per_idx[idx],
+                    "er": hasil_per_idx[idx],
                 }
             )
         return keluaran
