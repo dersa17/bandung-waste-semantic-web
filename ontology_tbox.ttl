@@ -1,0 +1,141 @@
+@prefix ex: <https://example.org/daurulang#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix schema: <https://schema.org/> .
+
+ex:OntologiDaurUlangBandung a owl:Ontology ;
+    rdfs:label "Ontologi Katalog Daur Ulang Plastik dan Bank Sampah Kota Bandung"@id .
+
+# Hierarki Kelas
+ex:EntitasDaurUlang a owl:Class ;
+    rdfs:label "Entitas Daur Ulang"@id .
+
+ex:BankSampah a owl:Class ;
+    rdfs:subClassOf ex:EntitasDaurUlang, schema:Place ;
+    rdfs:label "Bank Sampah"@id .
+
+ex:JenisPlastik a owl:Class ;
+    rdfs:subClassOf ex:EntitasDaurUlang ;
+    rdfs:label "Jenis Plastik"@id .
+
+ex:ContohSampahPlastik a owl:Class ;
+    rdfs:subClassOf ex:EntitasDaurUlang ;
+    rdfs:label "Contoh Sampah Plastik"@id .
+
+ex:WilayahAdministratif a owl:Class ;
+    rdfs:subClassOf ex:EntitasDaurUlang, schema:AdministrativeArea ;
+    rdfs:label "Wilayah Administratif"@id .
+
+ex:Kota a owl:Class ;
+    rdfs:subClassOf ex:WilayahAdministratif, schema:City ;
+    rdfs:label "Kota"@id .
+
+ex:Kecamatan a owl:Class ;
+    rdfs:subClassOf ex:WilayahAdministratif ;
+    rdfs:label "Kecamatan"@id .
+
+ex:ProsesDaurUlang a owl:Class ;
+    rdfs:subClassOf ex:EntitasDaurUlang ;
+    rdfs:label "Proses Daur Ulang"@id .
+
+ex:ProdukDaurUlang a owl:Class ;
+    rdfs:subClassOf ex:EntitasDaurUlang ;
+    rdfs:label "Produk Daur Ulang"@id .
+
+ex:PET a owl:Class ;
+    rdfs:subClassOf ex:JenisPlastik ;
+    rdfs:label "PET / PETE - Polyethylene Terephthalate"@id .
+
+ex:HDPE a owl:Class ;
+    rdfs:subClassOf ex:JenisPlastik ;
+    rdfs:label "HDPE - High-Density Polyethylene"@id .
+
+ex:PVC a owl:Class ;
+    rdfs:subClassOf ex:JenisPlastik ;
+    rdfs:label "PVC - Polyvinyl Chloride"@id .
+
+ex:LDPE a owl:Class ;
+    rdfs:subClassOf ex:JenisPlastik ;
+    rdfs:label "LDPE - Low-Density Polyethylene"@id .
+
+ex:PP a owl:Class ;
+    rdfs:subClassOf ex:JenisPlastik ;
+    rdfs:label "PP - Polypropylene"@id .
+
+ex:PS a owl:Class ;
+    rdfs:subClassOf ex:JenisPlastik ;
+    rdfs:label "PS - Polystyrene"@id .
+
+ex:Other a owl:Class ;
+    rdfs:subClassOf ex:JenisPlastik ;
+    rdfs:label "Other - Kategori Resin Lainnya"@id .
+
+# Object Property
+schema:containedInPlace a owl:ObjectProperty .
+
+ex:beradaDiWilayah a owl:ObjectProperty ;
+    rdfs:subPropertyOf schema:containedInPlace ;
+    rdfs:domain ex:BankSampah ; rdfs:range ex:WilayahAdministratif ;
+    rdfs:label "berada di wilayah"@id .
+
+ex:beradaDiKecamatan a owl:ObjectProperty ;
+    rdfs:subPropertyOf ex:beradaDiWilayah ;
+    rdfs:domain ex:BankSampah ; rdfs:range ex:Kecamatan ;
+    rdfs:label "berada di kecamatan"@id .
+
+ex:bagianDariKota a owl:ObjectProperty ;
+    rdfs:subPropertyOf schema:containedInPlace ;
+    rdfs:domain ex:Kecamatan ; rdfs:range ex:Kota ;
+    rdfs:label "bagian dari kota"@id .
+
+ex:beradaDiKota a owl:ObjectProperty ;
+    rdfs:subPropertyOf ex:beradaDiWilayah ;
+    rdfs:domain ex:BankSampah ; rdfs:range ex:Kota ;
+    rdfs:label "berada di kota"@id .
+
+ex:menerimaJenisPlastik a owl:ObjectProperty ;
+    rdfs:domain ex:BankSampah ; rdfs:range ex:JenisPlastik ;
+    rdfs:label "menerima jenis plastik"@id .
+
+ex:terbuatDari a owl:ObjectProperty ;
+    rdfs:domain ex:ContohSampahPlastik ; rdfs:range ex:JenisPlastik ;
+    rdfs:label "terbuat dari"@id .
+
+ex:dapatDiolahDengan a owl:ObjectProperty ;
+    rdfs:domain ex:JenisPlastik ; rdfs:range ex:ProsesDaurUlang ;
+    rdfs:label "dapat diolah dengan"@id .
+
+ex:menghasilkanProduk a owl:ObjectProperty ;
+    rdfs:domain ex:ProsesDaurUlang ; rdfs:range ex:ProdukDaurUlang ;
+    rdfs:label "menghasilkan produk"@id .
+
+ex:memilikiContohProduk a owl:ObjectProperty ;
+    rdfs:domain ex:JenisPlastik ; rdfs:range ex:ProdukDaurUlang ;
+    rdfs:label "memiliki contoh produk daur ulang"@id .
+
+# Datatype Property
+schema:identifier a owl:DatatypeProperty .
+schema:name a owl:DatatypeProperty .
+schema:address a owl:DatatypeProperty .
+schema:alternateName a owl:DatatypeProperty .
+schema:description a owl:DatatypeProperty .
+schema:hasMap a owl:DatatypeProperty .
+
+ex:kodeResin a owl:DatatypeProperty ;
+    rdfs:domain ex:JenisPlastik ; rdfs:range xsd:integer ;
+    rdfs:label "kode resin"@id .
+
+ex:search_terms a owl:DatatypeProperty ;
+    rdfs:domain ex:EntitasDaurUlang ; rdfs:range xsd:string ;
+    rdfs:label "istilah pencarian"@id .
+
+# Aturan Logika Ontologi
+
+# Disjoint Classes: kategori resin saling eksklusif
+[] a owl:AllDisjointClasses ;
+    owl:members ( ex:PET ex:HDPE ex:PVC ex:LDPE ex:PP ex:PS ex:Other ) .
+
+# Disjoint Classes: kota dan kecamatan tidak boleh menjadi satu individu
+ex:Kota owl:disjointWith ex:Kecamatan .
+
