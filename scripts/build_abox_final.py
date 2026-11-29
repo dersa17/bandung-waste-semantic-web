@@ -1,5 +1,5 @@
 """
-Tahap 2 (Bagian 5 - Final) - Konversi hasil RE tervalidasi menjadi `data_abox_text.ttl`
+Tahap 2 (Bagian 5 — Final) — Konversi hasil RE tervalidasi menjadi `data_abox_text.ttl`
 dan penggabungan dengan `data_abox_structured.ttl` menjadi `data_abox.ttl`.
 
 Input :
@@ -43,7 +43,6 @@ from rdflib.namespace import OWL, RDF, RDFS, XSD
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-# Gunakan ulang pemetaan resin dan validator T-Box agar aturan validasi konsisten
 from build_abox_structured import RESIN_KE_KELAS, validasi as validasi_tbox  # noqa: E402
 
 TBOX_PATH = ROOT / "ontology_tbox.ttl"
@@ -55,7 +54,6 @@ ABOX_TEXT_PATH = ROOT / "data_abox_text.ttl"
 ABOX_FINAL_PATH = ROOT / "data_abox.ttl"
 SUMMARY_OUT_PATH = ROOT / "outputs" / "abox_final_summary.json"
 
-# Namespace harus identik dengan ontology_tbox.ttl agar seluruh URI saling terhubung
 EX = Namespace("https://example.org/daurulang#")
 SCHEMA = Namespace("https://schema.org/")
 
@@ -92,8 +90,8 @@ def kumpulkan_sinonim_terverifikasi(
 ) -> dict[URIRef, set[str]]:
     """
     Kumpulkan variasi sebutan (sinonim) terverifikasi hasil ER untuk memperkaya `ex:search_terms`
-    pada individu A-Box terstruktur (hanya status RESOLVED_SBERT / RESOLVED_SBERT_BLOCKED /
-    RESOLVED_CONTEXT_SYNONYM — TIDAK termasuk CANDIDATE_REVIEW, UNRESOLVED_*, atau CATEGORY_MEMBER).
+    pada individu A-Box terstruktur (hanya status terverifikasi — TIDAK termasuk CANDIDATE_REVIEW,
+    UNRESOLVED_*, atau CATEGORY_MEMBER).
     """
     status_sinonim = {"RESOLVED_SBERT", "RESOLVED_SBERT_BLOCKED", "RESOLVED_CONTEXT_SYNONYM"}
     sinonim: dict[URIRef, set[str]] = {}
@@ -102,21 +100,18 @@ def kumpulkan_sinonim_terverifikasi(
     for art in er_data["artikel"]:
         for seg in art["segmen"].values():
             for ent in seg["entities_resolved"]:
-                h = ent["hybrid_er"]
-                # Saring hanya hasil ER yang sudah pasti (bukan kandidat review atau ambigu)
-                if h["status"] not in status_sinonim:
+                er = ent["er"]
+                if er["status"] not in status_sinonim:
                     continue
-                uri_str = h.get("uri")
+                uri_str = er.get("uri")
                 if not uri_str or not uri_str.startswith("ex:"):
                     continue
                 u = qname_ke_uriref(uri_str)
-                # Hanya memperkaya individu yang memang sudah ada di A-Box terstruktur
                 if u not in individu_terstruktur:
                     continue
                 teks = ent["text"].strip()
                 if not teks or teks.lower() in _SKIP_TYPO_SEARCH_TERMS:
                     continue
-                # Hindari menambahkan duplikat istilah yang sudah ada (case-insensitive)
                 existing = {
                     str(o).strip().lower()
                     for p in (EX.search_terms, SCHEMA.name, SCHEMA.alternateName)
@@ -136,10 +131,9 @@ def kumpulkan_varian_entitas_baru(er_data: dict[str, Any]) -> dict[str, set[str]
     for art in er_data["artikel"]:
         for seg in art["segmen"].values():
             for ent in seg["entities_resolved"]:
-                h = ent["hybrid_er"]
-                if h["status"] in ("NEW_ENTITY_DISCOVERED", "NEW_ENTITY_DEDUPLICATED") and h.get("uri"):
-                    # Ambil bagian slug di belakang prefix kelas (mis. 'Proses_DaurUlangMekanis' -> 'DaurUlangMekanis')
-                    lokal = h["uri"].split(":")[-1]
+                er = ent["er"]
+                if er["status"] in ("NEW_ENTITY_DISCOVERED", "NEW_ENTITY_DEDUPLICATED") and er.get("uri"):
+                    lokal = er["uri"].split(":")[-1]
                     slug = lokal.split("_", 1)[1] if "_" in lokal else lokal
                     varian_by_slug.setdefault(slug, set()).add(ent["text"].strip())
     return varian_by_slug
@@ -153,22 +147,17 @@ def bangun_abox_text(
 ) -> tuple[Graph, dict[str, Any]]:
     """Konversi `validated_unique_relations` menjadi RDF Graph `data_abox_text.ttl`."""
     g_text = buat_graph_kosong()
-    # Catat semua individu yang sudah eksis di A-Box terstruktur agar tidak diduplikasi
     individu_terstruktur = set(g_structured.subjects(RDF.type, None))
     varian_baru = kumpulkan_varian_entitas_baru(er_data)
-
-    # 1. Kumpulkan metadata individu baru dari seluruh relasi tervalidasi
     individu_baru_info: dict[URIRef, dict[str, Any]] = {}
 
     def daftar_jika_baru(uri_qname: str, kelas_qname: str, label_teks: str) -> URIRef:
         u = qname_ke_uriref(uri_qname)
         if u in individu_terstruktur:
-            # Penting: JANGAN tambahkan rdf:type baru (mis. ex:JenisPlastik generik)
-            # pada individu yang sudah terdefinisi di data_abox_structured.ttl!
+            # JANGAN tulis ulang `rdf:type` pada individu yang sudah ada di data_abox_structured.ttl
             return u
         kelas_u = qname_ke_uriref(kelas_qname)
         info = individu_baru_info.setdefault(u, {"kelas": kelas_u, "labels": set()})
-        # Pastikan satu URI baru tidak dipetakan ke dua kelas berbeda
         if info["kelas"] != kelas_u:
             raise ValueError(f"Konflik kelas untuk individu baru {uri_qname}: {info['kelas']} vs {kelas_u}")
         info["labels"].add(label_teks.strip())
@@ -176,15 +165,13 @@ def bangun_abox_text(
 
     relasi_baru_vs_existing = {"baru": [], "terkonfirmasi_di_structured": []}
 
-    # Hanya iterasi `validated_unique_relations`; `blocked_relations_audit` tidak pernah disentuh
+    # Hanya iterasi `validated_unique_relations`; `blocked_relations_audit` tidak pernah masuk A-Box
     for rel in re_data["validated_unique_relations"]:
         s_u = daftar_jika_baru(rel["subject"], rel["subject_class"], rel["subject_label"])
         p_u = qname_ke_uriref(rel["predicate"])
         o_u = daftar_jika_baru(rel["object"], rel["object_class"], rel["object_label"])
 
-        # Tambahkan triple relasi (Subject - Predicate - Object) ke graph teks
         g_text.add((s_u, p_u, o_u))
-        # Pisahkan pencatatan relasi yang benar-benar baru vs sudah terkonfirmasi di data terstruktur
         if (s_u, p_u, o_u) in g_structured:
             relasi_baru_vs_existing["terkonfirmasi_di_structured"].append(
                 [rel["subject"], rel["predicate"], rel["object"]]
@@ -194,15 +181,13 @@ def bangun_abox_text(
                 [rel["subject"], rel["predicate"], rel["object"]]
             )
 
-    # 2. Tulis deklarasi tipe (rdf:type), schema:name (@id), dan ex:search_terms untuk setiap individu baru
+    # Tulis rdf:type, schema:name (@id), dan ex:search_terms untuk setiap individu baru
     for u, info in sorted(individu_baru_info.items(), key=lambda x: str(x[0])):
         lokal = str(u).split("#")[-1]
         slug = lokal.split("_", 1)[1] if "_" in lokal else lokal
         semua_label = set(info["labels"]) | varian_baru.get(slug, set())
 
-        # Pilih nama kanonik yang konsisten (utamakan frasa paling deskriptif/panjang, lalu abjad)
         nama_kanonik = sorted(semua_label, key=lambda t: (-len(t), t.lower()))[0]
-        # Khusus 'daur ulang mekanis' lebih baku daripada 'daur ulang dengan mekanis'
         if "daur ulang mekanis" in {t.lower() for t in semua_label}:
             nama_kanonik = "daur ulang mekanis"
 
@@ -211,7 +196,7 @@ def bangun_abox_text(
         for term in sorted(semua_label, key=lambda t: t.lower()):
             g_text.add((u, EX.search_terms, Literal(term)))
 
-    # 3. Pengayaan `ex:search_terms` terverifikasi pada individu terstruktur (untuk Semantic Search Tahap 5)
+    # Pengayaan `ex:search_terms` terverifikasi pada individu terstruktur
     sinonim_terstruktur = kumpulkan_sinonim_terverifikasi(er_data, g_structured)
     daftar_pengayaan_sinonim: dict[str, list[str]] = {}
     for u, terms in sorted(sinonim_terstruktur.items(), key=lambda x: str(x[0])):
@@ -236,40 +221,39 @@ def bangun_abox_text(
 
 
 # ---------------------------------------------------------------------------
-# 4. Validasi 7 lapis pada A-Box gabungan (`data_abox.ttl`)
+# 4. Validasi pada A-Box gabungan (`data_abox.ttl`)
 # ---------------------------------------------------------------------------
 def validasi_khusus_final(
     g_final: Graph, g_text: Graph, tbox: Graph, re_data: dict[str, Any]
 ) -> list[str]:
-    """Validasi T-Box + seluruh invariant kualitas Tahap 2 & kesiapan Reasoning Tahap 4."""
-    # Cek dasar T-Box: kelas/properti terdaftar, tipe objek/literal, domain/range, dan disjointness
+    """Validasi T-Box + invariant kualitas Tahap 2 & kesiapan Reasoning Tahap 4."""
     errors = validasi_tbox(g_final, tbox)
 
-    # 1. Pastikan tidak ada triple eksplisit `rdf:type ex:JenisPlastik` (agar disimpulkan reasoner Tahap 4)
+    # 1. Tidak ada triple eksplisit `rdf:type ex:JenisPlastik` (disimpulkan reasoner Tahap 4)
     eksplisit_jp = list(g_final.subjects(RDF.type, EX.JenisPlastik))
     if eksplisit_jp:
         errors.append(f"Individu plastik tidak boleh bertipe eksplisit ex:JenisPlastik: {eksplisit_jp}")
 
-    # 2. Pastikan tepat 7 individu plastik bertipe subkelas spesifik (PET..Other)
+    # 2. Tepat 7 individu plastik bertipe subkelas spesifik (PET..Other)
     plastik_spesifik = {
         s for k in RESIN_KE_KELAS.values() for s in g_final.subjects(RDF.type, k)
     }
     if len(plastik_spesifik) != 7:
         errors.append(f"Jumlah individu JenisPlastik spesifik harus 7, ditemukan {len(plastik_spesifik)}")
 
-    # 3. Pastikan tidak ada triple eksplisit ex:beradaDiKota / ex:beradaDiWilayah (keputusan desain Tahap 4)
+    # 3. Tidak ada triple eksplisit ex:beradaDiKota / ex:beradaDiWilayah (khusus reasoning Tahap 4)
     for prop in (EX.beradaDiKota, EX.beradaDiWilayah):
         found = list(g_final.triples((None, prop, None)))
         if found:
             errors.append(f"Properti khusus reasoning tidak boleh ditulis eksplisit: {prop} ({len(found)} triple)")
 
-    # 4. Pastikan tidak ada URI generik sementara `ex:Benda_*` yang bocor
+    # 4. Tidak ada URI generik sementara `ex:Benda_*` yang bocor
     for s, _, o in g_final:
         for node in (s, o):
             if isinstance(node, URIRef) and "#Benda_" in str(node):
                 errors.append(f"URI sementara ex:Benda_* bocor ke A-Box: {node}")
 
-    # 5. Pastikan tidak ada satu pun relasi dari `blocked_relations_audit` yang masuk
+    # 5. Tidak ada satu pun relasi dari `blocked_relations_audit` yang masuk
     for blk in re_data.get("blocked_relations_audit", []):
         s_cand = blk.get("subject_uri_candidate")
         o_cand = blk.get("object_uri_candidate")
@@ -278,7 +262,6 @@ def validasi_khusus_final(
             triple_blk = (qname_ke_uriref(s_cand), qname_ke_uriref(p_q), qname_ke_uriref(o_cand))
             if triple_blk in g_final:
                 errors.append(f"Relasi terblokir bocor ke A-Box: {s_cand} {p_q} {o_cand}")
-        # Pastikan juga tidak ada entitas styrofoam / polietilen dibuat sebagai individu
         for txt_key in ("subject_text", "object_text"):
             val = (blk.get(txt_key) or "").lower()
             if val in ("styrofoam", "polietilen", "polietilena"):
@@ -286,13 +269,13 @@ def validasi_khusus_final(
                     if val in str(s).lower():
                         errors.append(f"Entitas terblokir '{val}' ditemukan sebagai individu: {s}")
 
-    # 6. Pastikan setiap individu hanya memiliki tepat 1 rdf:type (tidak ada duplikasi / konflik kelas)
+    # 6. Setiap individu memiliki tepat 1 rdf:type
     for s in set(g_final.subjects(RDF.type, None)):
         types = list(g_final.objects(s, RDF.type))
         if len(types) != 1:
             errors.append(f"Individu {s} memiliki {len(types)} rdf:type: {types}")
 
-    # 7. Pastikan setiap subjek/objek resource pada g_text terdefinisi tipenya di g_final
+    # 7. Setiap subjek/objek resource pada g_text terdefinisi tipenya di g_final
     semua_ber_tipe = set(g_final.subjects(RDF.type, None))
     for s, p, o in g_text:
         if p == RDF.type:
@@ -306,10 +289,10 @@ def validasi_khusus_final(
 
 
 # ---------------------------------------------------------------------------
-# 5. Pelaporan ringkasan & alur eksekusi utama
+# 5. Pelaporan ringkasan, sampel RDF triples & alur eksekusi utama
 # ---------------------------------------------------------------------------
 def ringkas_individu(g: Graph) -> dict[str, int]:
-    """Hitung jumlah individu unik per kelas ontologi untuk tabel perbandingan sebelum vs sesudah."""
+    """Hitung jumlah individu unik per kelas ontologi."""
     def cnt(kelas: URIRef) -> int:
         return len(set(g.subjects(RDF.type, kelas)))
 
@@ -331,8 +314,6 @@ def ringkas_individu(g: Graph) -> dict[str, int]:
 
 
 def main() -> int:
-    """Jalankan konversi A-Box teks, penggabungan graph, validasi, dan penyimpanan luaran."""
-    # Langkah 1: Muat T-Box, A-Box terstruktur, serta hasil RE & ER
     tbox = Graph().parse(TBOX_PATH, format="turtle")
     g_structured = Graph().parse(ABOX_STRUCTURED_PATH, format="turtle")
     re_data = json.loads(RE_RESULTS_PATH.read_text(encoding="utf-8"))
@@ -341,46 +322,41 @@ def main() -> int:
     print(f"[1] T-Box dimuat              : {len(tbox)} triples")
     print(f"[2] A-Box terstruktur dimuat  : {len(g_structured)} triples")
 
-    # Langkah 2: Bangun graph A-Box teks dari relasi tervalidasi & sinonim ER
     g_text, meta_text = bangun_abox_text(g_structured, re_data, er_data)
     print(f"[3] A-Box teks terbentuk      : {len(g_text)} triples")
 
-    # Langkah 3: Gabungkan graph (operasi set RDFLib otomatis menduplikasi-bersihkan triple identik)
+    # Gabungkan graph (operasi himpunan RDFLib otomatis menduplikasi-bersihkan triple identik)
     g_final = buat_graph_kosong()
     for tr in g_structured:
         g_final.add(tr)
     for tr in g_text:
         g_final.add(tr)
 
-    # Langkah 4: Jalankan seluruh validasi sebelum menulis file (fail-fast bila ada pelanggaran)
     errors = validasi_khusus_final(g_final, g_text, tbox, re_data)
     if errors:
         print(f"[X] Validasi A-Box final GAGAL ({len(errors)} masalah):")
         for e in errors:
             print("    -", e)
         return 1
-    print("[4] Validasi A-Box final      : OK (T-Box, domain/range, disjoint, anti-blokir, anti-duplikat, siap reasoning)")
+    print("[4] Validasi A-Box final      : OK (T-Box, domain/range, disjoint, anti-blokir, siap reasoning)")
 
-    # Langkah 5: Serialisasi kedua graph ke format RDF Turtle (.ttl)
     g_text.serialize(ABOX_TEXT_PATH, format="turtle")
     g_final.serialize(ABOX_FINAL_PATH, format="turtle")
 
-    # Langkah 6: Uji parse ulang file tersimpan & union T-Box + A-Box (kesiapan upload Fuseki Tahap 3)
     cek_text = Graph().parse(ABOX_TEXT_PATH, format="turtle")
     cek_final = Graph().parse(ABOX_FINAL_PATH, format="turtle")
     cek_union = tbox + cek_final
 
-    print(f"[5] Tersimpan & tervalidasi   : {ABOX_TEXT_PATH.name} ({len(cek_text)} triples), "
-          f"{ABOX_FINAL_PATH.name} ({len(cek_final)} triples)")
+    print(
+        f"[5] Tersimpan & tervalidasi   : {ABOX_TEXT_PATH.name} ({len(cek_text)} triples), "
+        f"{ABOX_FINAL_PATH.name} ({len(cek_final)} triples)"
+    )
     print(f"[6] Uji Union T-Box + A-Box   : OK ({len(cek_union)} triples gabungan, siap untuk Fuseki Tahap 3)")
 
-    # Ringkasan perbandingan
     ind_before = ringkas_individu(g_structured)
     ind_after = ringkas_individu(cek_final)
     triple_baru_netto = len(cek_final) - len(g_structured)
-    pred_baru = Counter(
-        rel[1] for rel in meta_text["relasi_baru"]
-    )
+    pred_baru = Counter(rel[1] for rel in meta_text["relasi_baru"])
 
     print("\n" + "=" * 78)
     print("RINGKASAN A-BOX AKHIR (data_abox_structured.ttl -> data_abox.ttl)")
@@ -404,16 +380,30 @@ def main() -> int:
         delta = f"(+{a - b})" if a > b else ""
         print(f"    - {k:<30}: {b:>4} -> {a:>4} {delta}")
 
-    print(f"\n  Fakta Relasi Baru dari Artikel ({len(meta_text['relasi_baru'])} relasi baru + "
-          f"{len(meta_text['relasi_terkonfirmasi_structured'])} terkonfirmasi):")
+    print(
+        f"\n  Fakta Relasi Baru dari Artikel ({len(meta_text['relasi_baru'])} relasi baru + "
+        f"{len(meta_text['relasi_terkonfirmasi_structured'])} terkonfirmasi):"
+    )
     for p, n in sorted(pred_baru.items()):
         print(f"    - {p:<28}: +{n}")
     for s, p, o in meta_text["relasi_baru"]:
         print(f"      * {s} {p} {o} .")
 
-    print(f"\n  Pengayaan ex:search_terms Terverifikasi ({sum(len(v) for v in meta_text['pengayaan_search_terms'].values())} istilah):")
+    print(
+        f"\n  Pengayaan ex:search_terms Terverifikasi "
+        f"({sum(len(v) for v in meta_text['pengayaan_search_terms'].values())} istilah):"
+    )
     for u_q, terms in meta_text["pengayaan_search_terms"].items():
         print(f"    - {u_q:<30}: {terms}")
+
+    # Tampilkan sampel RDF Triples (Turtle) untuk bahan dokumentasi BAB III
+    print("\n" + "=" * 78)
+    print("SAMPEL RDF TRIPLES (cuplikan data_abox_text.ttl)")
+    print("=" * 78)
+    baris_ttl = ABOX_TEXT_PATH.read_text(encoding="utf-8").splitlines()
+    for baris in baris_ttl[:30]:
+        print(f"  {baris}")
+    print(f"  ... ({len(baris_ttl)} baris total pada {ABOX_TEXT_PATH.name})")
 
     summary = {
         "triples": {

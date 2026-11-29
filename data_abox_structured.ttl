@@ -5,2605 +5,3040 @@
 ex:BankSampah_BANDUNG23-0001 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Andir ;
     schema:address "JL.BP.OHE RT.04/RW.05" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+CAMPAKA+HARUM%2C+JL.BP.OHE+RT.04%2FRW.05%2C+Kecamatan+Andir%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0001" ;
     schema:name "BANK SAMPAH CAMPAKA HARUM" .
 
 ex:BankSampah_BANDUNG23-0002 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Andir ;
     schema:address "JL.DADALI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MALEBER+JUARA%2C+JL.DADALI%2C+Kecamatan+Andir%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0002" ;
     schema:name "BANK SAMPAH MALEBER JUARA" .
 
 ex:BankSampah_BANDUNG23-0003 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Andir ;
     schema:address "GG.IHKLAS RT.08/RW.11" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+AL-HIDAYAH%2C+GG.IHKLAS+RT.08%2FRW.11%2C+Kecamatan+Andir%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0003" ;
     schema:name "BANK SAMPAH AL-HIDAYAH" .
 
 ex:BankSampah_BANDUNG23-0004 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Andir ;
     schema:address "KOMPLEK RAJAWALI PLAZA RW.04" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+SADUL%2C+KOMPLEK+RAJAWALI+PLAZA+RW.04%2C+Kecamatan+Andir%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0004" ;
     schema:name "BANK SAMPAH SADUL" .
 
 ex:BankSampah_BANDUNG23-0005 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Andir ;
     schema:address "JL.CIROYOM NO.27" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+CITRA+JUARA%2C+JL.CIROYOM+NO.27%2C+Kecamatan+Andir%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0005" ;
     schema:name "BANK SAMPAH CITRA JUARA" .
 
 ex:BankSampah_BANDUNG23-0006 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Andir ;
     schema:address "JL.BABATAN NO.2" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MANGSAUKI%2C+JL.BABATAN+NO.2%2C+Kecamatan+Andir%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0006" ;
     schema:name "BANK SAMPAH MANGSAUKI" .
 
 ex:BankSampah_BANDUNG23-0007 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Jl. Bojongloa No. 69" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kecamatan%2C+Jl.+Bojongloa+No.+69%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0007" ;
     schema:name "Bank Sampah Kecamatan" .
 
 ex:BankSampah_BANDUNG23-0008 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "RW 003 Kelurahan Cibadak" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Kelurahan+Cibadak%2C+RW+003+Kelurahan+Cibadak%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0008" ;
     schema:name "Kelurahan Cibadak" .
 
 ex:BankSampah_BANDUNG23-0009 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "RT 002 RW 003 Kelurahan Cibadak" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Posyandu+Kenanga%2C+RT+002+RW+003+Kelurahan+Cibadak%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0009" ;
     schema:name "Posyandu Kenanga" .
 
 ex:BankSampah_BANDUNG23-0010 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "RT 007 RW 004 Kelurahan Cibadak" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Posyandu+Sejahtera%2C+RT+007+RW+004+Kelurahan+Cibadak%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0010" ;
     schema:name "Posyandu Sejahtera" .
 
 ex:BankSampah_BANDUNG23-0011 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "RW 005 Kelurahan Cibadak" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Posyandu+Rahayu%2C+RW+005+Kelurahan+Cibadak%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0011" ;
     schema:name "Posyandu Rahayu" .
 
 ex:BankSampah_BANDUNG23-0012 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "RW 007 Kelurahan Cibadak" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Posyandu+Soka+I%5CII%2C+RW+007+Kelurahan+Cibadak%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0012" ;
     schema:name "Posyandu Soka I\\II" .
 
 ex:BankSampah_BANDUNG23-0013 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "RW 009 Kelurahan Cibadak" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Posyandu+Melati%2C+RW+009+Kelurahan+Cibadak%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0013" ;
     schema:name "Posyandu Melati" .
 
 ex:BankSampah_BANDUNG23-0014 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Jl Pamarset No 9 RT 07 RW 07 Kelurahan Karanganyar" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kelurahan+Karanganyar%2C+Jl+Pamarset+No+9+RT+07+RW+07+Kelurahan+Karanganyar%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0014" ;
     schema:name "Bank Sampah Kelurahan Karanganyar" .
 
 ex:BankSampah_BANDUNG23-0015 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Jl. Pamarset Kelurahan Karanganyar" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Posyandu+RW+07%2C+Jl.+Pamarset+Kelurahan+Karanganyar%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0015" ;
     schema:name "Bank Sampah Posyandu RW 07" .
 
 ex:BankSampah_BANDUNG23-0016 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Jl.Karasak Selatan No.54" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kelurahan+Karasak%2C+Jl.Karasak+Selatan+No.54%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0016" ;
     schema:name "Bank Sampah Kelurahan Karasak" .
 
 ex:BankSampah_BANDUNG23-0017 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Jl. Pajagalan No. 72 Nyengseret" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Berseri+Nyengseret%2C+Jl.+Pajagalan+No.+72+Nyengseret%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0017" ;
     schema:name "Bank Sampah Berseri Nyengseret" .
 
 ex:BankSampah_BANDUNG23-0018 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "RT 01 RW 03 Kelurahan Nyengseret" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Komposku%2C+RT+01+RW+03+Kelurahan+Nyengseret%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0018" ;
     schema:name "Bank Sampah Komposku" .
 
 ex:BankSampah_BANDUNG23-0019 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Jl. Maksudi RW 04 Kelurahan Panjunan" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Posyandu+Bhakti+Ibu%2C+Jl.+Maksudi+RW+04+Kelurahan+Panjunan%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0019" ;
     schema:name "Posyandu Bhakti Ibu" .
 
 ex:BankSampah_BANDUNG23-0020 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Gg. Al Hikmah RT 04 RW 05 Panjunan" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=TPS3R+AL-Hikmah%2C+Gg.+Al+Hikmah+RT+04+RW+05+Panjunan%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0020" ;
     schema:name "TPS3R AL-Hikmah" .
 
 ex:BankSampah_BANDUNG23-0021 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Gg. Karyamas RT. 006 RW. 009" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Aster+I%2C+Gg.+Karyamas+RT.+006+RW.+009%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0021" ;
     schema:name "Aster I" .
 
 ex:BankSampah_BANDUNG23-0022 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Gg. Karyamas RT. 002 RW. 009" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Aster+II%2C+Gg.+Karyamas+RT.+002+RW.+009%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0022" ;
     schema:name "Aster II" .
 
 ex:BankSampah_BANDUNG23-0023 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Jl. Pelindung Hewan No. 46" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Kelurahan+Pelindung+Hewan%2C+Jl.+Pelindung+Hewan+No.+46%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0023" ;
     schema:name "Kelurahan Pelindung Hewan" .
 
 ex:BankSampah_BANDUNG23-0024 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "RW. 01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+ANGGREK%2C+RW.+01%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0024" ;
     schema:name "BANK SAMPAH ANGGREK" .
 
 ex:BankSampah_BANDUNG23-0025 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "RW 008 Kelurahan Cibadak" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=POSYANDU+ALAMANDA%2C+RW+008+Kelurahan+Cibadak%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0025" ;
     schema:name "POSYANDU ALAMANDA" .
 
 ex:BankSampah_BANDUNG23-0026 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Gg. Kasmin RT. 01 RW. 01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW.+01%2C+Gg.+Kasmin+RT.+01+RW.+01%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0026" ;
     schema:name "BSU RW. 01" .
 
 ex:BankSampah_BANDUNG23-0027 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Gg. Kote RT. 04 RW. 02" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW.+02%2C+Gg.+Kote+RT.+04+RW.+02%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0027" ;
     schema:name "BSU RW. 02" .
 
 ex:BankSampah_BANDUNG23-0028 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Gg. Siti RT 04 RW. 05" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW.+05%2C+Gg.+Siti+RT+04+RW.+05%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0028" ;
     schema:name "BSU RW. 05" .
 
 ex:BankSampah_BANDUNG23-0029 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Jl. Sitimunigar" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+01%2C+Jl.+Sitimunigar%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0029" ;
     schema:name "BSU RW 01" .
 
 ex:BankSampah_BANDUNG23-0030 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Jl Sitimunigar No. 28 RW. 02" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+02%2C+Jl+Sitimunigar+No.+28+RW.+02%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0030" ;
     schema:name "BSU RW 02" .
 
 ex:BankSampah_BANDUNG23-0031 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "GG. Liogenteng RW. 05" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+05%2C+GG.+Liogenteng+RW.+05%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0031" ;
     schema:name "BSU RW 05" .
 
 ex:BankSampah_BANDUNG23-0032 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Jl. Astana Anyar RT. 03 RW. 07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+07%2C+Jl.+Astana+Anyar+RT.+03+RW.+07%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0032" ;
     schema:name "BSU RW 07" .
 
 ex:BankSampah_BANDUNG23-0033 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_AstanaAnyar ;
     schema:address "Gg. Durahim Kelurahan Karanganyar" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+06%2C+Gg.+Durahim+Kelurahan+Karanganyar%2C+Kecamatan+Astana+Anyar%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0033" ;
     schema:name "Bank Sampah RW 06" .
 
 ex:BankSampah_BANDUNG23-0034 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Antapani ;
     schema:address "Jl. Tanjungsari 4 No. 32" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Anwet+Lima%2C+Jl.+Tanjungsari+4+No.+32%2C+Kecamatan+Antapani%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0034" ;
     schema:name "Anwet Lima" .
 
 ex:BankSampah_BANDUNG23-0035 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Antapani ;
     schema:address "Jl. Kalijati 7 No.17 RW 03" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Sahabat+Jemput+Sampah%2C+Jl.+Kalijati+7+No.17+RW+03%2C+Kecamatan+Antapani%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0035" ;
     schema:name "Sahabat Jemput Sampah" .
 
 ex:BankSampah_BANDUNG23-0036 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Antapani ;
     schema:address "Jl. Purwakarta 204 A" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Antik%2C+Jl.+Purwakarta+204+A%2C+Kecamatan+Antapani%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0036" ;
     schema:name "Antik" .
 
 ex:BankSampah_BANDUNG23-0037 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Antapani ;
     schema:address "Jl. Pratista II" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Dallas%2C+Jl.+Pratista+II%2C+Kecamatan+Antapani%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0037" ;
     schema:name "Dallas" .
 
 ex:BankSampah_BANDUNG23-0038 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Antapani ;
     schema:address "Jl. Randusari II" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Bougenville%2C+Jl.+Randusari+II%2C+Kecamatan+Antapani%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0038" ;
     schema:name "Bank Sampah Bougenville" .
 
 ex:BankSampah_BANDUNG23-0039 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Antapani ;
     schema:address "RW 08 Anteng" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sehati+RW+08%2C+RW+08+Anteng%2C+Kecamatan+Antapani%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0039" ;
     schema:name "Bank Sampah Sehati RW 08" .
 
 ex:BankSampah_BANDUNG23-0040 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Antapani ;
     schema:address "RW 19 Anteng" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Jasmine%2C+RW+19+Anteng%2C+Kecamatan+Antapani%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0040" ;
     schema:name "Bank Sampah Jasmine" .
 
 ex:BankSampah_BANDUNG23-0041 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Antapani ;
     schema:address "Jl. Cicalengka 3" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Tulip%2C+Jl.+Cicalengka+3%2C+Kecamatan+Antapani%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0041" ;
     schema:name "Tulip" .
 
 ex:BankSampah_BANDUNG23-0042 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Antapani ;
     schema:address "RW 24 Kel. Antapani Tengah" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+24%2C+RW+24+Kel.+Antapani+Tengah%2C+Kecamatan+Antapani%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0042" ;
     schema:name "Bank Sampah RW 24" .
 
 ex:BankSampah_BANDUNG23-0043 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Antapani ;
     schema:address "RW 12 Kel. Antapani Tengah" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+12+Sauyunan%2C+RW+12+Kel.+Antapani+Tengah%2C+Kecamatan+Antapani%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0043" ;
     schema:name "Bank Sampah RW 12 Sauyunan" .
 
 ex:BankSampah_BANDUNG23-0044 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Antapani ;
     schema:address "Jl.Rengasdengklok 2" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Teratai%2C+Jl.Rengasdengklok+2%2C+Kecamatan+Antapani%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0044" ;
     schema:name "Bank Sampah Teratai" .
 
 ex:BankSampah_BANDUNG23-0045 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Antapani ;
     schema:address "RW 02 Kel. Antapani Tengah" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+02%2C+RW+02+Kel.+Antapani+Tengah%2C+Kecamatan+Antapani%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0045" ;
     schema:name "Bank Sampah 02" .
 
 ex:BankSampah_BANDUNG23-0046 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Arcamanik ;
     schema:address "Kantor Kecamatan Arcamanik" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kecamatan+Arcamanik%2C+Kantor+Kecamatan+Arcamanik%2C+Kecamatan+Arcamanik%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0046" ;
     schema:name "Bank Sampah Kecamatan Arcamanik" .
 
 ex:BankSampah_BANDUNG23-0047 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Arcamanik ;
     schema:address "Jl. Simpang Sari RT 05 RW 02" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+01+Simple%2C+Jl.+Simpang+Sari+RT+05+RW+02%2C+Kecamatan+Arcamanik%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0047" ;
     schema:name "RW 01 Simple" .
 
 ex:BankSampah_BANDUNG23-0048 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Arcamanik ;
     schema:address "Banjirsari RT 05 RW 02" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+02+BCL%2C+Banjirsari+RT+05+RW+02%2C+Kecamatan+Arcamanik%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0048" ;
     schema:name "RW 02 BCL" .
 
 ex:BankSampah_BANDUNG23-0049 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Arcamanik ;
     schema:address "Jl. Pacuan Kuda RT 02 RW 06 Kel. Sukamiskin" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+06%2C+Jl.+Pacuan+Kuda+RT+02+RW+06+Kel.+Sukamiskin%2C+Kecamatan+Arcamanik%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0049" ;
     schema:name "RW 06" .
 
 ex:BankSampah_BANDUNG23-0050 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Arcamanik ;
     schema:address "Jl. Pesantren Rt. 07 Rw. 08 Kel. Sukamiskin" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+08+Hijau+Lestari%2C+Jl.+Pesantren+Rt.+07+Rw.+08+Kel.+Sukamiskin%2C+Kecamatan+Arcamanik%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0050" ;
     schema:name "RW 08 Hijau Lestari" .
 
 ex:BankSampah_BANDUNG23-0051 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Arcamanik ;
     schema:address "Jl. Olahraga RT 04 RW 09 Kel. Sukamiskin" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+09%2C+Jl.+Olahraga+RT+04+RW+09+Kel.+Sukamiskin%2C+Kecamatan+Arcamanik%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0051" ;
     schema:name "RW 09" .
 
 ex:BankSampah_BANDUNG23-0052 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Arcamanik ;
     schema:address "Jl. Olah Raga Rt. 01 Rw. 10 Kel. Sukamiskin" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+10%2C+Jl.+Olah+Raga+Rt.+01+Rw.+10+Kel.+Sukamiskin%2C+Kecamatan+Arcamanik%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0052" ;
     schema:name "RW 10" .
 
 ex:BankSampah_BANDUNG23-0053 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Arcamanik ;
     schema:address "Jl. Atlentik RT 07 RW 13 Kel. Sukamiskin" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+13%2C+Jl.+Atlentik+RT+07+RW+13+Kel.+Sukamiskin%2C+Kecamatan+Arcamanik%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0053" ;
     schema:name "RW 13" .
 
 ex:BankSampah_BANDUNG23-0054 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Arcamanik ;
     schema:address "JL.Bojong Awi, RW.04 RT.02 Kel. Cisaranten Bina Harapan" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Bojong+Awi%2C+JL.Bojong+Awi%2C+RW.04+RT.02+Kel.+Cisaranten+Bina+Harapan%2C+Kecamatan+Arcamanik%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0054" ;
     schema:name "Bank Sampah Bojong Awi" .
 
 ex:BankSampah_BANDUNG23-0055 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Arcamanik ;
     schema:address "JL.Cicukang, RW.06 RT.01 Kel. Cisaranten Bina Harapan" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Cicukang%2C+JL.Cicukang%2C+RW.06+RT.01+Kel.+Cisaranten+Bina+Harapan%2C+Kecamatan+Arcamanik%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0055" ;
     schema:name "Bank Sampah Cicukang" .
 
 ex:BankSampah_BANDUNG23-0056 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Arcamanik ;
     schema:address "JL. Anta Baru RW 10" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Sumber+Sari%2C+JL.+Anta+Baru+RW+10%2C+Kecamatan+Arcamanik%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0056" ;
     schema:name "Sumber Sari" .
 
 ex:BankSampah_BANDUNG23-0057 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Arcamanik ;
     schema:address "Lio Girang RW 07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bapak+Sudaryat%2C+Lio+Girang+RW+07%2C+Kecamatan+Arcamanik%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0057" ;
     schema:name "Bapak Sudaryat" .
 
 ex:BankSampah_BANDUNG23-0058 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Arcamanik ;
     schema:address "komp Arcamanik RW 02" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Kelompok+Sampah+RW+02%2C+komp+Arcamanik+RW+02%2C+Kecamatan+Arcamanik%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0058" ;
     schema:name "Kelompok Sampah RW 02" .
 
 ex:BankSampah_BANDUNG23-0059 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BabakanCiparay ;
     schema:address "Jl. Babakan Ciparay No. 212" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Induk+Resik%2C+Jl.+Babakan+Ciparay+No.+212%2C+Kecamatan+Babakan+Ciparay%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0059" ;
     schema:name "Bank Sampah Induk Resik" .
 
 ex:BankSampah_BANDUNG23-0060 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BabakanCiparay ;
     schema:address "Jl. Gerhana No. 2 Kopo Elok" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Cirangrang+Berseka%2C+Jl.+Gerhana+No.+2+Kopo+Elok%2C+Kecamatan+Babakan+Ciparay%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0060" ;
     schema:name "Bank Sampah Cirangrang Berseka" .
 
 ex:BankSampah_BANDUNG23-0061 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BabakanCiparay ;
     schema:address "Jl. Aki Padma No. 179" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Bisa%2C+Jl.+Aki+Padma+No.+179%2C+Kecamatan+Babakan+Ciparay%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0061" ;
     schema:name "Bank Sampah Bisa" .
 
 ex:BankSampah_BANDUNG23-0062 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKulon ;
     schema:address "Jl. Holis 210/191a" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Bersahabat%2C+Jl.+Holis+210%2F191a%2C+Kecamatan+Bandung+Kulon%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0062" ;
     schema:name "Bank Sampah Bersahabat" .
 
 ex:BankSampah_BANDUNG23-0063 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Jl. Arhanudri III RT 05 RW 10" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Babarengan%2C+Jl.+Arhanudri+III+RT+05+RW+10%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0063" ;
     schema:name "Babarengan" .
 
 ex:BankSampah_BANDUNG23-0064 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Jl. Terusan Buah Batu RT 02 RW 04" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bina+Lansia+Keluarga+%28BKL%29%2C+Jl.+Terusan+Buah+Batu+RT+02+RW+04%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0064" ;
     schema:name "Bina Lansia Keluarga (BKL)" .
 
 ex:BankSampah_BANDUNG23-0065 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Jl. Gotong Royong Rw. 06" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Kujangsari+Ngahiji%2C+Jl.+Gotong+Royong+Rw.+06%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0065" ;
     schema:name "Kujangsari Ngahiji" .
 
 ex:BankSampah_BANDUNG23-0066 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Komplek Sapta Taruna Rw, 08" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Taruna+08%2C+Komplek+Sapta+Taruna+Rw%2C+08%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0066" ;
     schema:name "Taruna 08" .
 
 ex:BankSampah_BANDUNG23-0067 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Kantor Kelurahan Kujangsari" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Ngahiji%2FSrikandi+05%2C+Kantor+Kelurahan+Kujangsari%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0067" ;
     schema:name "Bank Sampah Ngahiji/Srikandi 05" .
 
 ex:BankSampah_BANDUNG23-0068 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Jl. Moch Toha No. 431" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=SEMPAG+WTS%2FIMAH+WATES%2C+Jl.+Moch+Toha+No.+431%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0068" ;
     schema:name "SEMPAG WTS/IMAH WATES" .
 
 ex:BankSampah_BANDUNG23-0069 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Jl. Mengger Tengah" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Mandiri+Lestari%2C+Jl.+Mengger+Tengah%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0069" ;
     schema:name "Mandiri Lestari" .
 
 ex:BankSampah_BANDUNG23-0070 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Jl Batununggal No 03" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bankid+Dinamis%2C+Jl+Batununggal+No+03%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0070" ;
     schema:name "Bankid Dinamis" .
 
 ex:BankSampah_BANDUNG23-0071 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Jl. H. Bardan RW 10" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Guyub+Rukun+Sabilulungan%2C+Jl.+H.+Bardan+RW+10%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0071" ;
     schema:name "Guyub Rukun Sabilulungan" .
 
 ex:BankSampah_BANDUNG23-0072 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Jl Swadharma RT 05/ RW 04" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bina+Keluarga+Lansia%2C+Jl+Swadharma+RT+05%2F+RW+04%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0072" ;
     schema:name "Bina Keluarga Lansia" .
 
 ex:BankSampah_BANDUNG23-0073 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Jl. H. Bardan Raya No.294" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Kujangsari+Ngahiji%2C+Jl.+H.+Bardan+Raya+No.294%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0073" ;
     schema:name "Kujangsari Ngahiji" .
 
 ex:BankSampah_BANDUNG23-0074 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Jl. Cileutik" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+04%2C+Jl.+Cileutik%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0074" ;
     schema:name "RW 04" .
 
 ex:BankSampah_BANDUNG23-0075 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Jl. Parakan" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+02%2C+Jl.+Parakan%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0075" ;
     schema:name "RW 02" .
 
 ex:BankSampah_BANDUNG23-0076 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungKidul ;
     schema:address "Jl. Batununggal" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+10%2C+Jl.+Batununggal%2C+Kecamatan+Bandung+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0076" ;
     schema:name "RW 10" .
 
 ex:BankSampah_BANDUNG23-0077 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungWetan ;
     schema:address "Jalan Sabang No 2A RW 01 Kelurahan Cihapit" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Bersemi%2C+Jalan+Sabang+No+2A+RW+01+Kelurahan+Cihapit%2C+Kecamatan+Bandung+Wetan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0077" ;
     schema:name "Bank Sampah Bersemi" .
 
 ex:BankSampah_BANDUNG23-0078 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungWetan ;
     schema:address "Taman Wira Angun-Angun RW 02 Citarum" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Wira+Angun+Angun%2C+Taman+Wira+Angun-Angun+RW+02+Citarum%2C+Kecamatan+Bandung+Wetan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0078" ;
     schema:name "Bank Sampah Wira Angun Angun" .
 
 ex:BankSampah_BANDUNG23-0079 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungWetan ;
     schema:address "Jalan Sultan Tirtayasa RW 05 Citarum" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sultan+Tirtayasa%2C+Jalan+Sultan+Tirtayasa+RW+05+Citarum%2C+Kecamatan+Bandung+Wetan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0079" ;
     schema:name "Bank Sampah Sultan Tirtayasa" .
 
 ex:BankSampah_BANDUNG23-0080 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungWetan ;
     schema:address "Jalan Pelesiran II No. 8 RT 01 RW 06" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sampurasun%2C+Jalan+Pelesiran+II+No.+8+RT+01+RW+06%2C+Kecamatan+Bandung+Wetan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0080" ;
     schema:name "Bank Sampah Sampurasun" .
 
 ex:BankSampah_BANDUNG23-0081 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungWetan ;
     schema:address "Gang Cimaung RT 03 RW 07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RT+03+RW+07%2C+Gang+Cimaung+RT+03+RW+07%2C+Kecamatan+Bandung+Wetan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0081" ;
     schema:name "Bank Sampah RT 03 RW 07" .
 
 ex:BankSampah_BANDUNG23-0082 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungWetan ;
     schema:address "Kelurahan Tamansari" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+14%2C+Kelurahan+Tamansari%2C+Kecamatan+Bandung+Wetan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0082" ;
     schema:name "Bank Sampah RW 14" .
 
 ex:BankSampah_BANDUNG23-0083 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungWetan ;
     schema:address "Gg. Bongkaran RT 03" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Mekar+Wangi%2C+Gg.+Bongkaran+RT+03%2C+Kecamatan+Bandung+Wetan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0083" ;
     schema:name "Bank Sampah Mekar Wangi" .
 
 ex:BankSampah_BANDUNG23-0084 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungWetan ;
     schema:address "Jl. Tamansari Atas RW 16" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sabilulungan%2C+Jl.+Tamansari+Atas+RW+16%2C+Kecamatan+Bandung+Wetan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0084" ;
     schema:name "Bank Sampah Sabilulungan" .
 
 ex:BankSampah_BANDUNG23-0085 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BandungWetan ;
     schema:address "Jl. Nangkasuni RW 18 RT 06" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+18%2C+Jl.+Nangkasuni+RW+18+RT+06%2C+Kecamatan+Bandung+Wetan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0085" ;
     schema:name "Bank Sampah RW 18" .
 
 ex:BankSampah_BANDUNG23-0086 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL. SUKABUMI DALAM" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Kacapiring+Akrab%2C+JL.+SUKABUMI+DALAM%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0086" ;
     schema:name "Kacapiring Akrab" .
 
 ex:BankSampah_BANDUNG23-0087 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL. ANAK KALI CIKAPUNDUNG RT 05 RW 06" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Katara%2C+JL.+ANAK+KALI+CIKAPUNDUNG+RT+05+RW+06%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0087" ;
     schema:name "Bank Sampah Katara" .
 
 ex:BankSampah_BANDUNG23-0088 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL. ANAK KALI CIKAPUNDUNG RT 04 RW 06" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Posyandu+Melati%2C+JL.+ANAK+KALI+CIKAPUNDUNG+RT+04+RW+06%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0088" ;
     schema:name "Posyandu Melati" .
 
 ex:BankSampah_BANDUNG23-0089 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL. ANAK KALI CIKAPUNDUNG RT 05 RW 07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Posyandu+Dahlia%2C+JL.+ANAK+KALI+CIKAPUNDUNG+RT+05+RW+07%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0089" ;
     schema:name "Posyandu Dahlia" .
 
 ex:BankSampah_BANDUNG23-0090 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL. ANYER" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kel.+Kebonwaru%2C+JL.+ANYER%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0090" ;
     schema:name "Bank Sampah Kel. Kebonwaru" .
 
 ex:BankSampah_BANDUNG23-0091 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL. KIARACONDONG BARAT RT.01 RW.08" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kibar%2C+JL.+KIARACONDONG+BARAT+RT.01+RW.08%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0091" ;
     schema:name "Bank Sampah Kibar" .
 
 ex:BankSampah_BANDUNG23-0092 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL. CIPICUNG RT.02 RW.01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Patriot%2C+JL.+CIPICUNG+RT.02+RW.01%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0092" ;
     schema:name "Bank Sampah Patriot" .
 
 ex:BankSampah_BANDUNG23-0093 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL.KEBON GEDANGTIMUR RT.001 RW.012/JL.GATOT SUBROTO 405 RT.01 RW.08" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+09+Maleer%2C+JL.KEBON+GEDANGTIMUR+RT.001+RW.012%2FJL.GATOT+SUBROTO+405+RT.01+RW.08%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0093" ;
     schema:name "Bank Sampah RW 09 Maleer" .
 
 ex:BankSampah_BANDUNG23-0094 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL.KEBON GEDANG III RT.04 RW.012" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=TPS+3R+RW+03%2C+JL.KEBON+GEDANG+III+RT.04+RW.012%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0094" ;
     schema:name "TPS 3R RW 03" .
 
 ex:BankSampah_BANDUNG23-0095 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL.KEBON GEDANG III RT.04 RW.011" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+11+Maleer%2C+JL.KEBON+GEDANG+III+RT.04+RW.011%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0095" ;
     schema:name "Bank Sampah RW 11 Maleer" .
 
 ex:BankSampah_BANDUNG23-0096 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL.H.BASUKI NO 28 B" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Gober+Binong+Mandiri%2C+JL.H.BASUKI+NO+28+B%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0096" ;
     schema:name "Bank Sampah Gober Binong Mandiri" .
 
 ex:BankSampah_BANDUNG23-0097 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL. SATURNUS NO. 8 RT 09 RW 06" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Gumuruh+Bangkit%2C+JL.+SATURNUS+NO.+8+RT+09+RW+06%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0097" ;
     schema:name "Gumuruh Bangkit" .
 
 ex:BankSampah_BANDUNG23-0098 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL. CENTEH 38" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kel.+Samoja%2C+JL.+CENTEH+38%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0098" ;
     schema:name "Bank Sampah Kel. Samoja" .
 
 ex:BankSampah_BANDUNG23-0099 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "Jl. Karees Timur RT. 02 RW. 08" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+08+Kel.+Samoja%2C+Jl.+Karees+Timur+RT.+02+RW.+08%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0099" ;
     schema:name "Bank Sampah RW 08 Kel. Samoja" .
 
 ex:BankSampah_BANDUNG23-0100 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Gober+Maleer%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0100" ;
     schema:name "Gober Maleer" .
 
 ex:BankSampah_BANDUNG23-0101 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL.H.BASUKI III RT 07 RW 10" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sodaqoh+Runtah+Asik%2C+JL.H.BASUKI+III+RT+07+RW+10%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0101" ;
     schema:name "Bank Sampah Sodaqoh Runtah Asik" .
 
 ex:BankSampah_BANDUNG23-0102 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL.Jembatan Opat RW.06" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW.06%2C+JL.Jembatan+Opat+RW.06%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0102" ;
     schema:name "RW.06" .
 
 ex:BankSampah_BANDUNG23-0103 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Batununggal ;
     schema:address "JL.Maleer Indah RW.03" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=TPS+3R+RW.03%2C+JL.Maleer+Indah+RW.03%2C+Kecamatan+Batununggal%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0103" ;
     schema:name "TPS 3R RW.03" .
 
 ex:BankSampah_BANDUNG23-0104 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKaler ;
     schema:address "Jl. Kopo No. 258" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sebongkah+Berlian%2C+Jl.+Kopo+No.+258%2C+Kecamatan+Bojongloa+Kaler%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0104" ;
     schema:name "Bank Sampah Sebongkah Berlian" .
 
 ex:BankSampah_BANDUNG23-0105 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKaler ;
     schema:address "Jl. Kopo Sukarma No. 22" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Bebbstikk%2C+Jl.+Kopo+Sukarma+No.+22%2C+Kecamatan+Bojongloa+Kaler%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0105" ;
     schema:name "Bank Sampah Bebbstikk" .
 
 ex:BankSampah_BANDUNG23-0106 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKaler ;
     schema:address "Kelurahan Babakan Tarogong" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Babakan+Tarogong%2C+Kelurahan+Babakan+Tarogong%2C+Kecamatan+Bojongloa+Kaler%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0106" ;
     schema:name "Bank Sampah Babakan Tarogong" .
 
 ex:BankSampah_BANDUNG23-0107 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKaler ;
     schema:address "Jl. Pagarsih Gg. Pa Oyon RT 06 RW 06" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kelurahan+Jamika%2C+Jl.+Pagarsih+Gg.+Pa+Oyon+RT+06+RW+06%2C+Kecamatan+Bojongloa+Kaler%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0107" ;
     schema:name "Bank Sampah Kelurahan Jamika" .
 
 ex:BankSampah_BANDUNG23-0108 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKaler ;
     schema:address "Jl. Madesa RT 02 RW 12" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kopo+Kiwari%2C+Jl.+Madesa+RT+02+RW+12%2C+Kecamatan+Bojongloa+Kaler%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0108" ;
     schema:name "Bank Sampah Kopo Kiwari" .
 
 ex:BankSampah_BANDUNG23-0109 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKaler ;
     schema:address "Jl. Tugu Kencan 11 B" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Bussekel%2C+Jl.+Tugu+Kencan+11+B%2C+Kecamatan+Bojongloa+Kaler%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0109" ;
     schema:name "Bank Sampah Bussekel" .
 
 ex:BankSampah_BANDUNG23-0110 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Kantor RW.10 Jalan Mekar Sari, Kebonlega" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+KUMPLIT%2C+Kantor+RW.10+Jalan+Mekar+Sari%2C+Kebonlega%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0110" ;
     schema:name "BANK SAMPAH KUMPLIT" .
 
 ex:BankSampah_BANDUNG23-0111 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Jl. Leuwi Anyar VII RT 009 RW 004" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+Lestari+Istimewa%2C+Jl.+Leuwi+Anyar+VII+RT+009+RW+004%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0111" ;
     schema:name "BS Lestari Istimewa" .
 
 ex:BankSampah_BANDUNG23-0112 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Jl. Kopo Situsaeur / Jl. Nyengseret RT 06/ 01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+BUMI+BEBEB+UNIT+RW+01%2C+Jl.+Kopo+Situsaeur+%2F+Jl.+Nyengseret+RT+06%2F+01%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0112" ;
     schema:name "BS BUMI BEBEB UNIT RW 01" .
 
 ex:BankSampah_BANDUNG23-0113 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Jl.Nyengseret" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+RITEN+UNIT+RW+02%2C+Jl.Nyengseret%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0113" ;
     schema:name "BS RITEN UNIT RW 02" .
 
 ex:BankSampah_BANDUNG23-0114 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Jl. Parasdi dalam IV RT 02 RW 07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+ASRI+UNIT+RW+07%2C+Jl.+Parasdi+dalam+IV+RT+02+RW+07%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0114" ;
     schema:name "BS ASRI UNIT RW 07" .
 
 ex:BankSampah_BANDUNG23-0115 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Jl. Parasdi dalam IV, Gg. Sarpai II No. 10" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+BERKAH+UNIT+RW+08%2C+Jl.+Parasdi+dalam+IV%2C+Gg.+Sarpai+II+No.+10%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0115" ;
     schema:name "BS BERKAH UNIT RW 08" .
 
 ex:BankSampah_BANDUNG23-0116 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Jl.Galuh Pakuan Tengah No.1A RT 06 RW 05 Kel.Cibaduyut Wetan" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Ciwet+Resik%2C+Jl.Galuh+Pakuan+Tengah+No.1A+RT+06+RW+05+Kel.Cibaduyut+Wetan%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0116" ;
     schema:name "Ciwet Resik" .
 
 ex:BankSampah_BANDUNG23-0117 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Sekekuda RT 01 RW 07 Kel. Mekarwangi" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=SEKEKUDA%2C+Sekekuda+RT+01+RW+07+Kel.+Mekarwangi%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0117" ;
     schema:name "SEKEKUDA" .
 
 ex:BankSampah_BANDUNG23-0118 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Jl. MA EJA RT 01 RW 04" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RACIK+SAMARA%2C+Jl.+MA+EJA+RT+01+RW+04%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0118" ;
     schema:name "RACIK SAMARA" .
 
 ex:BankSampah_BANDUNG23-0119 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Jl. Ciparay Tengah RT 07 RW 06" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=HEGAR%2C+Jl.+Ciparay+Tengah+RT+07+RW+06%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0119" ;
     schema:name "HEGAR" .
 
 ex:BankSampah_BANDUNG23-0120 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Babakan TVRI RT 05 RW 01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+01%2C+Babakan+TVRI+RT+05+RW+01%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0120" ;
     schema:name "Bank Sampah RW 01" .
 
 ex:BankSampah_BANDUNG23-0121 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Blok Sepatu RT 02 RW 04 Kel. Cibaduyut Kidul" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sadimas+RW+04%2C+Blok+Sepatu+RT+02+RW+04+Kel.+Cibaduyut+Kidul%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0121" ;
     schema:name "Bank Sampah Sadimas RW 04" .
 
 ex:BankSampah_BANDUNG23-0122 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Jl. Ma Eja No. 77 RT 02 RW 05" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=CINTA+ABADI%2C+Jl.+Ma+Eja+No.+77+RT+02+RW+05%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0122" ;
     schema:name "CINTA ABADI" .
 
 ex:BankSampah_BANDUNG23-0123 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "RW 03 Kelurahan Situsaeur" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+Sinar+Harapan+baru%2C+RW+03+Kelurahan+Situsaeur%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0123" ;
     schema:name "BS Sinar Harapan baru" .
 
 ex:BankSampah_BANDUNG23-0124 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Kantor Kecamatan Bojongloa Kidul" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+%22SAPATU%22%2C+Kantor+Kecamatan+Bojongloa+Kidul%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0124" ;
     schema:name "Bank Sampah \"SAPATU\"" .
 
 ex:BankSampah_BANDUNG23-0125 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Jl Kopo Gg. H Mukti RT 04 RW06 Kel. Situsaeur" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+Mukti+Mekar+RW06%2C+Jl+Kopo+Gg.+H+Mukti+RT+04+RW06+Kel.+Situsaeur%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0125" ;
     schema:name "BS Mukti Mekar RW06" .
 
 ex:BankSampah_BANDUNG23-0126 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "KANTOR KELURAHAN KEBONLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+%22KUMPLIT%22+ASN+DAN+GOBERLIN+KEL+KEBONLEGA%2C+KANTOR+KELURAHAN+KEBONLEGA%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0126" ;
     schema:name "Bank Sampah \"KUMPLIT\" ASN DAN GOBERLIN KEL KEBONLEGA" .
 
 ex:BankSampah_BANDUNG23-0127 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Jl. Warung Nangka RT 02 RW 08 Cibaduyut" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RACIK+SAMARA+UNIT+RW+08%2C+Jl.+Warung+Nangka+RT+02+RW+08+Cibaduyut%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0127" ;
     schema:name "RACIK SAMARA UNIT RW 08" .
 
 ex:BankSampah_BANDUNG23-0128 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "Jl.Kopo Gg.Cetarip Timur 3 RT 06 RW 05" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+BERIMAN%2C+Jl.Kopo+Gg.Cetarip+Timur+3+RT+06+RW+05%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0128" ;
     schema:name "BANK SAMPAH BERIMAN" .
 
 ex:BankSampah_BANDUNG23-0129 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Berseka%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0129" ;
     schema:name "Bank Sampah Berseka" .
 
 ex:BankSampah_BANDUNG23-0130 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BojongloaKidul ;
     schema:address "RW 08" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+%22RAKSA+BERSERI%22%2C+RW+08%2C+Kecamatan+Bojongloa+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0130" ;
     schema:name "BANK SAMPAH \"RAKSA BERSERI\"" .
 
 ex:BankSampah_BANDUNG23-0131 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cibiru ;
     schema:address "Babakan Dangdeur RW.04 Kel. Pasirbiru" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+Kel.+Pasirbiru%2C+Babakan+Dangdeur+RW.04+Kel.+Pasirbiru%2C+Kecamatan+Cibiru%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0131" ;
     schema:name "BSU Kel. Pasirbiru" .
 
 ex:BankSampah_BANDUNG23-0132 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cibiru ;
     schema:address "Cikuda RW 11 Kel. Pasirbiru" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW.11%2C+Cikuda+RW+11+Kel.+Pasirbiru%2C+Kecamatan+Cibiru%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0132" ;
     schema:name "Bank Sampah RW.11" .
 
 ex:BankSampah_BANDUNG23-0133 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cibiru ;
     schema:address "Sukaluyu RW 12 Kel. Pasirbiru" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW.12%2C+Sukaluyu+RW+12+Kel.+Pasirbiru%2C+Kecamatan+Cibiru%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0133" ;
     schema:name "Bank Sampah RW.12" .
 
 ex:BankSampah_BANDUNG23-0134 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cibiru ;
     schema:address "Jl. Manglayang IV RW.06 Kelurahan Palasari" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Wargi+Manglayang%2C+Jl.+Manglayang+IV+RW.06+Kelurahan+Palasari%2C+Kecamatan+Cibiru%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0134" ;
     schema:name "Bank Sampah Wargi Manglayang" .
 
 ex:BankSampah_BANDUNG23-0135 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cibiru ;
     schema:address "Jl. Galumpit No.1 RT 06 RW 14 Kel Palasari" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+%22APIKMAN%22%2C+Jl.+Galumpit+No.1+RT+06+RW+14+Kel+Palasari%2C+Kecamatan+Cibiru%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0135" ;
     schema:name "Bank Sampah \"APIKMAN\"" .
 
 ex:BankSampah_BANDUNG23-0136 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cibiru ;
     schema:address "Jl. Cilengkrang I No. 130 Kelurahan Cisurupan" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Barokah%2C+Jl.+Cilengkrang+I+No.+130+Kelurahan+Cisurupan%2C+Kecamatan+Cibiru%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0136" ;
     schema:name "Bank Sampah Barokah" .
 
 ex:BankSampah_BANDUNG23-0137 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cibiru ;
     schema:address "JL. AH. NASUTION 73 RW 03 Kel. Cipadung" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Lestari%2C+JL.+AH.+NASUTION+73+RW+03+Kel.+Cipadung%2C+Kecamatan+Cibiru%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0137" ;
     schema:name "Bank Sampah Lestari" .
 
 ex:BankSampah_BANDUNG23-0138 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cibiru ;
     schema:address "JL. MOH.DAMIN IV RW 14 Kel. Cipadung" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+RW+14%2C+JL.+MOH.DAMIN+IV+RW+14+Kel.+Cipadung%2C+Kecamatan+Cibiru%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0138" ;
     schema:name "BANK SAMPAH RW 14" .
 
 ex:BankSampah_BANDUNG23-0139 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cibiru ;
     schema:address "JL. TERUSAN PERMAI RW 08 Kel. Cipadung" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+RW+08%2C+JL.+TERUSAN+PERMAI+RW+08+Kel.+Cipadung%2C+Kecamatan+Cibiru%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0139" ;
     schema:name "BANK SAMPAH RW 08" .
 
 ex:BankSampah_BANDUNG23-0140 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cibiru ;
     schema:address "Jl. Manisi No. 13 Kel. Cipadung" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Cibiru+Mantap%2C+Jl.+Manisi+No.+13+Kel.+Cipadung%2C+Kecamatan+Cibiru%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0140" ;
     schema:name "Bank Sampah Cibiru Mantap" .
 
 ex:BankSampah_BANDUNG23-0141 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cibiru ;
     schema:address "Jl. Hegarmanah Tengah No.1" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Cidadap+Asri+Bersama%2C+Jl.+Hegarmanah+Tengah+No.1%2C+Kecamatan+Cibiru%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0141" ;
     schema:name "Bank Sampah Cidadap Asri Bersama" .
 
 ex:BankSampah_BANDUNG23-0142 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cibiru ;
     schema:address "Jl. Bukit Resik" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+GOBER+ONFIRE%2C+Jl.+Bukit+Resik%2C+Kecamatan+Cibiru%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0142" ;
     schema:name "Bank Sampah GOBER ONFIRE" .
 
 ex:BankSampah_BANDUNG23-0143 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BuahBatu ;
     schema:address "Jalan Ciwastra No. 291 Bandung" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=%22PINTER%22+KECAMATAN+BUAHBATU%2C+Jalan+Ciwastra+No.+291+Bandung%2C+Kecamatan+Buah+Batu%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0143" ;
     schema:name "\"PINTER\" KECAMATAN BUAHBATU" .
 
 ex:BankSampah_BANDUNG23-0144 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BuahBatu ;
     schema:address "Jl. Ciwastra No. 3" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Jempol+Kel.+Cijawura%2C+Jl.+Ciwastra+No.+3%2C+Kecamatan+Buah+Batu%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0144" ;
     schema:name "Bank Sampah Jempol Kel. Cijawura" .
 
 ex:BankSampah_BANDUNG23-0145 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BuahBatu ;
     schema:address "Jl. Cipagalo Girang No.09 Bandung" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=%22SABAR%22+KELURAHAN+MARGASARI%2C+Jl.+Cipagalo+Girang+No.09+Bandung%2C+Kecamatan+Buah+Batu%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0145" ;
     schema:name "\"SABAR\" KELURAHAN MARGASARI" .
 
 ex:BankSampah_BANDUNG23-0146 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_BuahBatu ;
     schema:address "RW 13" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MAWAR+13%2C+RW+13%2C+Kecamatan+Buah+Batu%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0146" ;
     schema:name "BANK SAMPAH MAWAR 13" .
 
 ex:BankSampah_BANDUNG23-0147 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKaler ;
     schema:address "Jl. Cigadung Selatan No. 100C" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+%22BERSEKA%22%2C+Jl.+Cigadung+Selatan+No.+100C%2C+Kecamatan+Cibeunying+Kaler%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0147" ;
     schema:name "Bank Sampah \"BERSEKA\"" .
 
 ex:BankSampah_BANDUNG23-0148 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKaler ;
     schema:address "Jl. Surapati No.126, Cihaur Geulis" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+Kel.+Cihaurgeulis%2C+Jl.+Surapati+No.126%2C+Cihaur+Geulis%2C+Kecamatan+Cibeunying+Kaler%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0148" ;
     schema:name "BSU Kel. Cihaurgeulis" .
 
 ex:BankSampah_BANDUNG23-0149 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKaler ;
     schema:address "Jl. Rereng Wulung No.16, Sukaluyu" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sukaluyu+%22MASLAHAT%22%2C+Jl.+Rereng+Wulung+No.16%2C+Sukaluyu%2C+Kecamatan+Cibeunying+Kaler%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0149" ;
     schema:name "Bank Sampah Sukaluyu \"MASLAHAT\"" .
 
 ex:BankSampah_BANDUNG23-0150 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKaler ;
     schema:address "Balai RW 002 Jl.Cikutra" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Dahlia%2C+Balai+RW+002+Jl.Cikutra%2C+Kecamatan+Cibeunying+Kaler%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0150" ;
     schema:name "Bank Sampah Dahlia" .
 
 ex:BankSampah_BANDUNG23-0151 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Jl. Sukasenang No. 11" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kec.+Cibeunying+Kidul%2C+Jl.+Sukasenang+No.+11%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0151" ;
     schema:name "Bank Sampah Kec. Cibeunying Kidul" .
 
 ex:BankSampah_BANDUNG23-0152 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Kantor RW.01 Belakang Kantor Puskesmas Padasuka" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW.01+Kel.+Padasuka%2C+Kantor+RW.01+Belakang+Kantor+Puskesmas+Padasuka%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0152" ;
     schema:name "BSU RW.01 Kel. Padasuka" .
 
 ex:BankSampah_BANDUNG23-0153 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "CIDURIAN NO. 24/208 C RW 05" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=MELATI+PUTIH+RW+05%2C+CIDURIAN+NO.+24%2F208+C+RW+05%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0153" ;
     schema:name "MELATI PUTIH RW 05" .
 
 ex:BankSampah_BANDUNG23-0154 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "JL. CIDURIAN UTARA RT 02 RW 07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=CITRA%2C+JL.+CIDURIAN+UTARA+RT+02+RW+07%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0154" ;
     schema:name "CITRA" .
 
 ex:BankSampah_BANDUNG23-0155 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "JL. BBK H TAMIM RW 06" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=TANJUNG+06%2C+JL.+BBK+H+TAMIM+RW+06%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0155" ;
     schema:name "TANJUNG 06" .
 
 ex:BankSampah_BANDUNG23-0156 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "RT 06 RW 09" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=FLAMBOYAN%2C+RT+06+RW+09%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0156" ;
     schema:name "FLAMBOYAN" .
 
 ex:BankSampah_BANDUNG23-0157 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "GSG RW 11" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=MAWAR+11%2C+GSG+RW+11%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0157" ;
     schema:name "MAWAR 11" .
 
 ex:BankSampah_BANDUNG23-0158 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "JL. SUKASIRNA RT 01 RW 12" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW.12+Kel+Padasuka%2C+JL.+SUKASIRNA+RT+01+RW+12%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0158" ;
     schema:name "BSU RW.12 Kel Padasuka" .
 
 ex:BankSampah_BANDUNG23-0159 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Jl. Cikutra Gg. Padasuka I RW.15 RT.03" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RT.03+RW.15+Kel.+Padasuka%2C+Jl.+Cikutra+Gg.+Padasuka+I+RW.15+RT.03%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0159" ;
     schema:name "BSU RT.03 RW.15 Kel. Padasuka" .
 
 ex:BankSampah_BANDUNG23-0160 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Gedung Posyandu RW.08. Jl. Terusan Awi Bitung No. 235 RT.03 RW.08 Kel. Cicadas" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RT.07.RW.08+Kel.+Cicadas%2C+Gedung+Posyandu+RW.08.+Jl.+Terusan+Awi+Bitung+No.+235+RT.03+RW.08+Kel.+Cicadas%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0160" ;
     schema:name "BSU RT.07.RW.08 Kel. Cicadas" .
 
 ex:BankSampah_BANDUNG23-0161 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Perum Green Valley Blok C14 RT 7, RW 1" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+GVR.%2C+Perum+Green+Valley+Blok+C14+RT+7%2C+RW+1%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0161" ;
     schema:name "BSU GVR." .
 
 ex:BankSampah_BANDUNG23-0162 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Gedung Serba Guna Pasirlayung Asri RT 6, RW 1," ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW.01+Kel.+Pasirlayung%2C+Gedung+Serba+Guna+Pasirlayung+Asri+RT+6%2C+RW+1%2C%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0162" ;
     schema:name "BSU RW.01 Kel. Pasirlayung" .
 
 ex:BankSampah_BANDUNG23-0163 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "RW 04, Kel. Pasirlayung" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+04%2C+Kel.+Pasirlayung%2C+RW+04%2C+Kel.+Pasirlayung%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0163" ;
     schema:name "BSU RW 04, Kel. Pasirlayung" .
 
 ex:BankSampah_BANDUNG23-0164 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "RW.05" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+05+Kel.+Pasirlayung%2C+RW.05%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0164" ;
     schema:name "BSU RW 05 Kel. Pasirlayung" .
 
 ex:BankSampah_BANDUNG23-0165 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Kantor SG RW.06 RT.08 RW.06" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW.+06+Kel.+Pasirlayung%2C+Kantor+SG+RW.06+RT.08+RW.06%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0165" ;
     schema:name "BSU RW. 06 Kel. Pasirlayung" .
 
 ex:BankSampah_BANDUNG23-0166 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Jl. Padasuka Gg. Umar" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Resik+Berkah%2C+Jl.+Padasuka+Gg.+Umar%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0166" ;
     schema:name "Bank Sampah Resik Berkah" .
 
 ex:BankSampah_BANDUNG23-0167 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Jl. Cimuncang gg. Sanem RT.01 RW.12" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW.12+Kel.+Pasirlayung%2C+Jl.+Cimuncang+gg.+Sanem+RT.01+RW.12%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0167" ;
     schema:name "BSU RW.12 Kel. Pasirlayung" .
 
 ex:BankSampah_BANDUNG23-0168 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Balai RW RT 01 RW 4 Kelurahan Cikutra" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+04+CIKUTRA%2C+Balai+RW+RT+01+RW+4+Kelurahan+Cikutra%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0168" ;
     schema:name "BSU RW 04 CIKUTRA" .
 
 ex:BankSampah_BANDUNG23-0169 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "RT 01 RW 7 Kelurahan Cikutra" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+07+CIKUTRA%2C+RT+01+RW+7+Kelurahan+Cikutra%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0169" ;
     schema:name "BSU RW 07 CIKUTRA" .
 
 ex:BankSampah_BANDUNG23-0170 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Cicadas Girang 2 RT 05 RW 06 Kel. Cikutra" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+06+CIKUTRA%2C+Cicadas+Girang+2+RT+05+RW+06+Kel.+Cikutra%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0170" ;
     schema:name "BSU RW 06 CIKUTRA" .
 
 ex:BankSampah_BANDUNG23-0171 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Jl. Sukasenang VI Rw.13 Kel. Cikutra" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Pengepul+Mang+Udin%2C+Jl.+Sukasenang+VI+Rw.13+Kel.+Cikutra%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0171" ;
     schema:name "Pengepul Mang Udin" .
 
 ex:BankSampah_BANDUNG23-0172 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Jl. Sukasenang V" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+Kel.+Cikutra%2C+Jl.+Sukasenang+V%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0172" ;
     schema:name "BSU Kel. Cikutra" .
 
 ex:BankSampah_BANDUNG23-0173 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Kantor Kel. Padasuka, Jl. Padasuka" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+Kel.+Padasuka%2C+Kantor+Kel.+Padasuka%2C+Jl.+Padasuka%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0173" ;
     schema:name "BSU Kel. Padasuka" .
 
 ex:BankSampah_BANDUNG23-0174 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Dari RW.01 s/d RW.12" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kel.+Sukamaju%2C+Dari+RW.01+s%2Fd+RW.12%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0174" ;
     schema:name "Bank Sampah Kel. Sukamaju" .
 
 ex:BankSampah_BANDUNG23-0175 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Dari RT.01 s/d RW.07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kel.+Sukamaju%2C+Dari+RT.01+s%2Fd+RW.07%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0175" ;
     schema:name "Bank Sampah Kel. Sukamaju" .
 
 ex:BankSampah_BANDUNG23-0176 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Kantor Serba Guna RW.08 Kel. Sukapada" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW.08+Kel.+Sukapada%2C+Kantor+Serba+Guna+RW.08+Kel.+Sukapada%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0176" ;
     schema:name "BSU RW.08 Kel. Sukapada" .
 
 ex:BankSampah_BANDUNG23-0177 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Gg. Sukarasa" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW.10+Kel.+Cicadas%2C+Gg.+Sukarasa%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0177" ;
     schema:name "BSU RW.10 Kel. Cicadas" .
 
 ex:BankSampah_BANDUNG23-0178 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Kantor Kel. Cicadas" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+Gober+Kel.+Cicadas%2C+Kantor+Kel.+Cicadas%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0178" ;
     schema:name "BSU Gober Kel. Cicadas" .
 
 ex:BankSampah_BANDUNG23-0179 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Kantor Kel. Pasirlayung" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kel.+Pasirlayung%2C+Kantor+Kel.+Pasirlayung%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0179" ;
     schema:name "Bank Sampah Kel. Pasirlayung" .
 
 ex:BankSampah_BANDUNG23-0180 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "jl. Bojong koneng RT.02 RW.13" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Pengepul+RW.13+Kel.+Sukapada%2C+jl.+Bojong+koneng+RT.02+RW.13%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0180" ;
     schema:name "Pengepul RW.13 Kel. Sukapada" .
 
 ex:BankSampah_BANDUNG23-0181 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Jl. Padasuka Gg. Umar" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW.%2C08%2C+Jl.+Padasuka+Gg.+Umar%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0181" ;
     schema:name "BSU RW.,08" .
 
 ex:BankSampah_BANDUNG23-0182 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Kantor Kel. Sukapada" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kel.+Sukapada%2C+Kantor+Kel.+Sukapada%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0182" ;
     schema:name "Bank Sampah Kel. Sukapada" .
 
 ex:BankSampah_BANDUNG23-0183 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Gedung Sebra Guna RW.03 Kel. Pasirlayung" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW.03Kel.+Pasirlayung%2C+Gedung+Sebra+Guna+RW.03+Kel.+Pasirlayung%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0183" ;
     schema:name "BSU RW.03Kel. Pasirlayung" .
 
 ex:BankSampah_BANDUNG23-0184 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Jl. Setia RT.07 RW.14" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RT.07+RW.14+Kel.+Padasuka%2C+Jl.+Setia+RT.07+RW.14%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0184" ;
     schema:name "BSU RT.07 RW.14 Kel. Padasuka" .
 
 ex:BankSampah_BANDUNG23-0185 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "JL. PADASUKA RT 03 RW 01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=PADASUKA+MANDIRI%2C+JL.+PADASUKA+RT+03+RW+01%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0185" ;
     schema:name "PADASUKA MANDIRI" .
 
 ex:BankSampah_BANDUNG23-0186 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Jl. Babakan Tamim" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Dahlia%2C+Jl.+Babakan+Tamim%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0186" ;
     schema:name "Dahlia" .
 
 ex:BankSampah_BANDUNG23-0187 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_CibeunyingKidul ;
     schema:address "Jl. Pramuka III, Komplek PPI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW.13+Kel.+Cicadas%2C+Jl.+Pramuka+III%2C+Komplek+PPI%2C+Kecamatan+Cibeunying+Kidul%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0187" ;
     schema:name "BSU RW.13 Kel. Cicadas" .
 
 ex:BankSampah_BANDUNG23-0188 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jl.Kesatriaan Gg.Saleh RT.005 RW.006" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Hijau+Lestari+RW.006%2C+Jl.Kesatriaan+Gg.Saleh+RT.005+RW.006%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0188" ;
     schema:name "Hijau Lestari RW.006" .
 
 ex:BankSampah_BANDUNG23-0189 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jl.Industri Dalam RT.009 RW.008" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Mawar+II+RW+008%2C+Jl.Industri+Dalam+RT.009+RW.008%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0189" ;
     schema:name "Bank Sampah Mawar II RW 008" .
 
 ex:BankSampah_BANDUNG23-0190 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jl.Babakan Radio RT.004 RW.007" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Hijau+Lestari+RW.007%2C+Jl.Babakan+Radio+RT.004+RW.007%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0190" ;
     schema:name "Hijau Lestari RW.007" .
 
 ex:BankSampah_BANDUNG23-0191 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jl.Amir Mahmud No. 210RT.001 RW.010" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sukaraja%2C+Jl.Amir+Mahmud+No.+210RT.001+RW.010%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0191" ;
     schema:name "Bank Sampah Sukaraja" .
 
 ex:BankSampah_BANDUNG23-0192 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jslt. aCniate Epyuasn IgI,) RW 06" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Induk+Kelurahan+Pajajaran+%28A%2C+Jslt.+aCniate+Epyuasn+IgI%2C%29+RW+06%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0192" ;
     schema:name "Bank Sampah Induk Kelurahan Pajajaran (A" .
 
 ex:BankSampah_BANDUNG23-0193 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Panti Asuhan Putera Maranatha" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Maranatha+Bersinar%2C+Panti+Asuhan+Putera+Maranatha%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0193" ;
     schema:name "Maranatha Bersinar" .
 
 ex:BankSampah_BANDUNG23-0194 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jl Pajajaran BLK No 37" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Pasirkaliki%2C+Jl+Pajajaran+BLK+No+37%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0194" ;
     schema:name "Bank Sampah Pasirkaliki" .
 
 ex:BankSampah_BANDUNG23-0195 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jl.Lesmana 1A RT 05 RW 01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sahate%2C+Jl.Lesmana+1A+RT+05+RW+01%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0195" ;
     schema:name "Bank Sampah Sahate" .
 
 ex:BankSampah_BANDUNG23-0196 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jl.Pandu RW 04" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Pandu%2C+Jl.Pandu+RW+04%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0196" ;
     schema:name "Bank Sampah Pandu" .
 
 ex:BankSampah_BANDUNG23-0197 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jl. Aruna No. 27" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Sahabat%2C+Jl.+Aruna+No.+27%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0197" ;
     schema:name "Sahabat" .
 
 ex:BankSampah_BANDUNG23-0198 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "RW 01 Kel. Husein Sastranegara" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Perkutut+2%2C+RW+01+Kel.+Husein+Sastranegara%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0198" ;
     schema:name "Perkutut 2" .
 
 ex:BankSampah_BANDUNG23-0199 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "RW 02 Kel. Husein Sastranegara" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Puma%2C+RW+02+Kel.+Husein+Sastranegara%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0199" ;
     schema:name "Puma" .
 
 ex:BankSampah_BANDUNG23-0200 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "RW 03 Kel. Husein Sastranegara" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Merpati%2C+RW+03+Kel.+Husein+Sastranegara%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0200" ;
     schema:name "Merpati" .
 
 ex:BankSampah_BANDUNG23-0201 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "RW 04 Kel. Husein Sastranegara" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Mustang+1%2C+RW+04+Kel.+Husein+Sastranegara%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0201" ;
     schema:name "Mustang 1" .
 
 ex:BankSampah_BANDUNG23-0202 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "RW 05 Kel. Husein Sastranegara" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Garuda+1%2C+RW+05+Kel.+Husein+Sastranegara%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0202" ;
     schema:name "Garuda 1" .
 
 ex:BankSampah_BANDUNG23-0203 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "RW 06 Kel. Husein Sastranegara" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Gelatik+1%2C+RW+06+Kel.+Husein+Sastranegara%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0203" ;
     schema:name "Gelatik 1" .
 
 ex:BankSampah_BANDUNG23-0204 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "RW 07 Kel. Husein Sastranegara" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Buroq+1%2C+RW+07+Kel.+Husein+Sastranegara%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0204" ;
     schema:name "Buroq 1" .
 
 ex:BankSampah_BANDUNG23-0205 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "RW 08 Kel. Husein Sastranegara" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Tetuko%2C+RW+08+Kel.+Husein+Sastranegara%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0205" ;
     schema:name "Tetuko" .
 
 ex:BankSampah_BANDUNG23-0206 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "RW 09 Kel. Husein Sastranegara" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Hercules%2C+RW+09+Kel.+Husein+Sastranegara%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0206" ;
     schema:name "Hercules" .
 
 ex:BankSampah_BANDUNG23-0207 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "RW 10 Kel. Husein Sastranegara" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Parahiyangan%2C+RW+10+Kel.+Husein+Sastranegara%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0207" ;
     schema:name "Parahiyangan" .
 
 ex:BankSampah_BANDUNG23-0208 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "RW 11 Kel. Husein Sastranegara" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Perkutut+4%2C+RW+11+Kel.+Husein+Sastranegara%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0208" ;
     schema:name "Perkutut 4" .
 
 ex:BankSampah_BANDUNG23-0209 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "RW 12 Kel. Husein Sastranegara" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Helly+1%2C+RW+12+Kel.+Husein+Sastranegara%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0209" ;
     schema:name "Helly 1" .
 
 ex:BankSampah_BANDUNG23-0210 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jalan Arjuna No. 70 RT. 011 RW. 004" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Jamparing+Arjuna%2C+Jalan+Arjuna+No.+70+RT.+011+RW.+004%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0210" ;
     schema:name "Bank Sampah Jamparing Arjuna" .
 
 ex:BankSampah_BANDUNG23-0211 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jalan Babakan Radio RT 07 RW 02" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Unit+RW+02%2C+Jalan+Babakan+Radio+RT+07+RW+02%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0211" ;
     schema:name "Bank Sampah Unit RW 02" .
 
 ex:BankSampah_BANDUNG23-0212 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jl H. Akbar No. 9" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Pasirkaliki%2C+Jl+H.+Akbar+No.+9%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0212" ;
     schema:name "Bank Sampah Pasirkaliki" .
 
 ex:BankSampah_BANDUNG23-0213 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jln. Moh Yunus RW 08" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Mojus+RW+08%2C+Jln.+Moh+Yunus+RW+08%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0213" ;
     schema:name "Bank Sampah Mojus RW 08" .
 
 ex:BankSampah_BANDUNG23-0214 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cicendo ;
     schema:address "Jl. Purabaya No.1" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+AMANAH%2C+Jl.+Purabaya+No.1%2C+Kecamatan+Cicendo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0214" ;
     schema:name "BANK SAMPAH AMANAH" .
 
 ex:BankSampah_BANDUNG23-0215 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cinambo ;
     schema:address "Kantor Kelurahan Babakan Penghulu" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Bapeng%2C+Kantor+Kelurahan+Babakan+Penghulu%2C+Kecamatan+Cinambo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0215" ;
     schema:name "Bank Sampah Bapeng" .
 
 ex:BankSampah_BANDUNG23-0216 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cinambo ;
     schema:address "Kantor Kelurahan Cisaranten Wetan" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+KUMAN%2C+Kantor+Kelurahan+Cisaranten+Wetan%2C+Kecamatan+Cinambo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0216" ;
     schema:name "Bank Sampah KUMAN" .
 
 ex:BankSampah_BANDUNG23-0217 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cinambo ;
     schema:address "Andir Kidul Rw. 03" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Guyub%2C+Andir+Kidul+Rw.+03%2C+Kecamatan+Cinambo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0217" ;
     schema:name "Guyub" .
 
 ex:BankSampah_BANDUNG23-0218 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cinambo ;
     schema:address "Kantor Kelurahan Pakemitan" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Istiqamah%2C+Kantor+Kelurahan+Pakemitan%2C+Kecamatan+Cinambo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0218" ;
     schema:name "Bank Sampah Istiqamah" .
 
 ex:BankSampah_BANDUNG23-0219 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cinambo ;
     schema:address "RW.04" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+Posyandu+Anggrek+RW.04%2C+RW.04%2C+Kecamatan+Cinambo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0219" ;
     schema:name "BSU Posyandu Anggrek RW.04" .
 
 ex:BankSampah_BANDUNG23-0220 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cinambo ;
     schema:address "RW.01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Mawar%2C+RW.01%2C+Kecamatan+Cinambo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0220" ;
     schema:name "Bank Sampah Mawar" .
 
 ex:BankSampah_BANDUNG23-0221 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cinambo ;
     schema:address "Kantor Kecamatan Cinambo" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Cinta%2C+Kantor+Kecamatan+Cinambo%2C+Kecamatan+Cinambo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0221" ;
     schema:name "Bank Sampah Cinta" .
 
 ex:BankSampah_BANDUNG23-0222 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Cinambo ;
     schema:address "RW.06" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Dahlia%2C+RW.06%2C+Kecamatan+Cinambo%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0222" ;
     schema:name "Bank Sampah Dahlia" .
 
 ex:BankSampah_BANDUNG23-0223 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jl. Tubagus Ismail XII No. 5 RT.01 RW.11" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sekeloa+Bersih%2C+Jl.+Tubagus+Ismail+XII+No.+5+RT.01+RW.11%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0223" ;
     schema:name "Bank Sampah Sekeloa Bersih" .
 
 ex:BankSampah_BANDUNG23-0224 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jl. Ciheulang No.11 RT 04 RW 11 Kel. Sekeloa" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+11+SEKELOA%2C+Jl.+Ciheulang+No.11+RT+04+RW+11+Kel.+Sekeloa%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0224" ;
     schema:name "BSU RW 11 SEKELOA" .
 
 ex:BankSampah_BANDUNG23-0225 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jalan Tamansari No. 75" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+Kel.+Lebak+Siliwangi+Damai%2C+Jalan+Tamansari+No.+75%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0225" ;
     schema:name "BS Kel. Lebak Siliwangi Damai" .
 
 ex:BankSampah_BANDUNG23-0226 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jalan Ir. H. Juanda" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+RW+03+Kel.+Lebak+Siliwangi%2C+Jalan+Ir.+H.+Juanda%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0226" ;
     schema:name "BS RW 03 Kel. Lebak Siliwangi" .
 
 ex:BankSampah_BANDUNG23-0227 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jalan Badak Singa" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+RW+04+Kel.+Lebak+Siliwangi%2C+Jalan+Badak+Singa%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0227" ;
     schema:name "BS RW 04 Kel. Lebak Siliwangi" .
 
 ex:BankSampah_BANDUNG23-0228 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jl. Cihampelas RT.08/RW.05" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=KBSU+Cihampelas+Mandiri%2C+Jl.+Cihampelas+RT.08%2FRW.05%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0228" ;
     schema:name "KBSU Cihampelas Mandiri" .
 
 ex:BankSampah_BANDUNG23-0229 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "JL. DAGO BAR NO,84/159B RT.08 BRW.05" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=KSM+DABARESIH+RW.05+DAGO%2C+JL.+DAGO+BAR+NO%2C84%2F159B+RT.08+BRW.05%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0229" ;
     schema:name "KSM DABARESIH RW.05 DAGO" .
 
 ex:BankSampah_BANDUNG23-0230 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jl. Panyingkiran, RW 03 Kel. Sadang Serang" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Unit+RW+03%2C+Jl.+Panyingkiran%2C+RW+03+Kel.+Sadang+Serang%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0230" ;
     schema:name "Bank Sampah Unit RW 03" .
 
 ex:BankSampah_BANDUNG23-0231 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "RW 04 Kelurahan Dago" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BENG12AS%2C+RW+04+Kelurahan+Dago%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0231" ;
     schema:name "BENG12AS" .
 
 ex:BankSampah_BANDUNG23-0232 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jalan Bagusrangin RW 07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=SEMBARA%2C+Jalan+Bagusrangin+RW+07%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0232" ;
     schema:name "SEMBARA" .
 
 ex:BankSampah_BANDUNG23-0233 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jl. Tubagus Ismail Babakan Sembung RW 12 Kel. Sekeloa" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+12+SEKELOA%2C+Jl.+Tubagus+Ismail+Babakan+Sembung+RW+12+Kel.+Sekeloa%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0233" ;
     schema:name "BSU RW 12 SEKELOA" .
 
 ex:BankSampah_BANDUNG23-0234 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "GSG RW 13 Jl.Sadang Serang & Youth Space Jl. Melati I Blok 8 Kelurahan Sekeloa" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Unit+Meladjoe+RW+13%2C+GSG+RW+13+Jl.Sadang+Serang+%26+Youth+Space+Jl.+Melati+I+Blok+8+Kelurahan+Sekeloa%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0234" ;
     schema:name "Bank Sampah Unit Meladjoe RW 13" .
 
 ex:BankSampah_BANDUNG23-0235 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "RW 9 KELURAHAN SADANG SERANG" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+RW+09%2C+RW+9+KELURAHAN+SADANG+SERANG%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0235" ;
     schema:name "BANK SAMPAH RW 09" .
 
 ex:BankSampah_BANDUNG23-0236 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jl. Cisitu Lama RT 04 RW 12" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+12+Kel.+Dago%2C+Jl.+Cisitu+Lama+RT+04+RW+12%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0236" ;
     schema:name "Bank Sampah RW 12 Kel. Dago" .
 
 ex:BankSampah_BANDUNG23-0237 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Bale RW 05 Jl. Sekeloa Utara Gg Amat RT 04 RW 05" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+05+Kelurahan+Sekeloa%2C+Bale+RW+05+Jl.+Sekeloa+Utara+Gg+Amat+RT+04+RW+05%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0237" ;
     schema:name "BSU RW 05 Kelurahan Sekeloa" .
 
 ex:BankSampah_BANDUNG23-0238 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jalan Taman Hewan" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+RW+05+Kel.+Lebak+Siliwangi%2C+Jalan+Taman+Hewan%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0238" ;
     schema:name "BS RW 05 Kel. Lebak Siliwangi" .
 
 ex:BankSampah_BANDUNG23-0239 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jalan Tamansari Gang Abah Winata RT 01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+RW+06+Kel.+Lebak+Siliwangi%2C+Jalan+Tamansari+Gang+Abah+Winata+RT+01%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0239" ;
     schema:name "BS RW 06 Kel. Lebak Siliwangi" .
 
 ex:BankSampah_BANDUNG23-0240 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jalan Taman Hewan" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+RW+07+Kel.+Lebak+Siliwangi%2C+Jalan+Taman+Hewan%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0240" ;
     schema:name "BS RW 07 Kel. Lebak Siliwangi" .
 
 ex:BankSampah_BANDUNG23-0241 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jalan Ir. H. Djuanda" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+RW+08+Kel.+Lebak+Siliwangi%2C+Jalan+Ir.+H.+Djuanda%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0241" ;
     schema:name "BS RW 08 Kel. Lebak Siliwangi" .
 
 ex:BankSampah_BANDUNG23-0242 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Sekeloa Tengah RT 04 RW 04 Kelurahan Sekeloa" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+04+SEKELOA%2C+Sekeloa+Tengah+RT+04+RW+04+Kelurahan+Sekeloa%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0242" ;
     schema:name "BSU RW 04 SEKELOA" .
 
 ex:BankSampah_BANDUNG23-0243 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "Jl. Kubang Sari VII RT 03 RW 06 Kelurahan Sekeloa" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+06+Kelurahan+Sekeloa%2C+Jl.+Kubang+Sari+VII+RT+03+RW+06+Kelurahan+Sekeloa%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0243" ;
     schema:name "BSU RW 06 Kelurahan Sekeloa" .
 
 ex:BankSampah_BANDUNG23-0244 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "RW 11 Kelurahan Sadang Serang" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+11+Kelurahan+Sadang+Serang%2C+RW+11+Kelurahan+Sadang+Serang%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0244" ;
     schema:name "RW 11 Kelurahan Sadang Serang" .
 
 ex:BankSampah_BANDUNG23-0245 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
     schema:address "RW 15 Kelurahan Sadang Serang" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+15+Kelurahan+Sadang+Serang%2C+RW+15+Kelurahan+Sadang+Serang%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0245" ;
     schema:name "RW 15 Kelurahan Sadang Serang" .
 
 ex:BankSampah_BANDUNG23-0246 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "Kecamatan Gedebage" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Mandiri%2C+Kecamatan+Gedebage%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0246" ;
     schema:name "Bank Sampah Mandiri" .
 
 ex:BankSampah_BANDUNG23-0247 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "Jl. Raya Rancanumpang No. 1 RT. 02 RW. 01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Ranum+Rumasa%2C+Jl.+Raya+Rancanumpang+No.+1+RT.+02+RW.+01%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0247" ;
     schema:name "Bank Sampah Ranum Rumasa" .
 
 ex:BankSampah_BANDUNG23-0248 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "Jl. Raya Rancanumpang RT. 01 RW. 01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+TPS+RW.+01%2C+Jl.+Raya+Rancanumpang+RT.+01+RW.+01%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0248" ;
     schema:name "Bank Sampah TPS RW. 01" .
 
 ex:BankSampah_BANDUNG23-0249 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "Jl. Ustman Bin A(cid:431)an RT. 02 RW. 07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Griya+Cempaka+Arum%2C+Jl.+Ustman+Bin+A%28cid%3A431%29an+RT.+02+RW.+07%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0249" ;
     schema:name "Bank Sampah Griya Cempaka Arum" .
 
 ex:BankSampah_BANDUNG23-0250 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "Kantor Kel. Cimincrang Jalan Cimincrang No. 99 Bandung" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sauyunan%2C+Kantor+Kel.+Cimincrang+Jalan+Cimincrang+No.+99+Bandung%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0250" ;
     schema:name "Bank Sampah Sauyunan" .
 
 ex:BankSampah_BANDUNG23-0251 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "RW 01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+sampah+Istiqomah%2C+RW+01%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0251" ;
     schema:name "Bank sampah Istiqomah" .
 
 ex:BankSampah_BANDUNG23-0252 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "Komplek Griya Cempaka Arum RW.07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+sampah+Hijau+lestari%2C+Komplek+Griya+Cempaka+Arum+RW.07%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0252" ;
     schema:name "Bank sampah Hijau lestari" .
 
 ex:BankSampah_BANDUNG23-0253 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "Cluster Andalus RW.08" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Andalus+Pengepul+Sampah+Lokal+%28Apit%29%2C+Cluster+Andalus+RW.08%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0253" ;
     schema:name "Bank Sampah Andalus Pengepul Sampah Lokal (Apit)" .
 
 ex:BankSampah_BANDUNG23-0254 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "SIMPANG PERTIGAAN JL. PENDAMPING TOL MENUJU JL. RAYA SAPAN RW 03" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Mekar+harum+TPSTE%2C+SIMPANG+PERTIGAAN+JL.+PENDAMPING+TOL+MENUJU+JL.+RAYA+SAPAN+RW+03%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0254" ;
     schema:name "Mekar harum TPSTE" .
 
 ex:BankSampah_BANDUNG23-0255 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "JL. Riung Wulan NO. 3 RT 01 RW 09 Komplek Riung Bandung Kel. Cisaranten Kidul" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sembara%2C+JL.+Riung+Wulan+NO.+3+RT+01+RW+09+Komplek+Riung+Bandung+Kel.+Cisaranten+Kidul%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0255" ;
     schema:name "Bank Sampah Sembara" .
 
 ex:BankSampah_BANDUNG23-0256 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "Komplek Riung Bandung, Jl. Riung Purna VII No. 2A Kel. Cisaranten Kidul" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Nurul+Fikri%2C+Komplek+Riung+Bandung%2C+Jl.+Riung+Purna+VII+No.+2A+Kel.+Cisaranten+Kidul%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0256" ;
     schema:name "Bank Sampah Nurul Fikri" .
 
 ex:BankSampah_BANDUNG23-0257 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "Bojong Manjah RT 02 RW 06 Kel. Cisaranten Kidul" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Pakubomas%2C+Bojong+Manjah+RT+02+RW+06+Kel.+Cisaranten+Kidul%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0257" ;
     schema:name "Bank Sampah Pakubomas" .
 
 ex:BankSampah_BANDUNG23-0258 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "Rancabayawak RW 02" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Rancabayawak%2C+Rancabayawak+RW+02%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0258" ;
     schema:name "Bank Sampah Rancabayawak" .
 
 ex:BankSampah_BANDUNG23-0259 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Gedebage ;
     schema:address "Summarecon" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Summarecon%2C+Summarecon%2C+Kecamatan+Gedebage%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0259" ;
     schema:name "Bank Sampah Summarecon" .
 
 ex:BankSampah_BANDUNG23-0260 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "Jl Kampus I/36 Babakan Sari" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Babakan+Sari+Giat%2C+Jl+Kampus+I%2F36+Babakan+Sari%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0260" ;
     schema:name "Bank Sampah Babakan Sari Giat" .
 
 ex:BankSampah_BANDUNG23-0261 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "Gg. Garu XI No.2 RT.02 RW.11 Babakan Sari" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Al-Amal%2C+Gg.+Garu+XI+No.2+RT.02+RW.11+Babakan+Sari%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0261" ;
     schema:name "Bank Sampah Al-Amal" .
 
 ex:BankSampah_BANDUNG23-0262 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "Jl. Babakan Sari III RT.05 RW.15 Babakan Sari" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Cinta+Damai+RW+15%2C+Jl.+Babakan+Sari+III+RT.05+RW.15+Babakan+Sari%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0262" ;
     schema:name "Bank Sampah Cinta Damai RW 15" .
 
 ex:BankSampah_BANDUNG23-0263 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "Aula Kantor RW.14 Jalan Babakan Sari" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Unit+Mandiri+RW+14%2C+Aula+Kantor+RW.14+Jalan+Babakan+Sari%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0263" ;
     schema:name "Bank Sampah Unit Mandiri RW 14" .
 
 ex:BankSampah_BANDUNG23-0264 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "Jl. Babakan Sari No.177 Kantor Kecamatan Kiaracondong" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kircon+Hade%2C+Jl.+Babakan+Sari+No.177+Kantor+Kecamatan+Kiaracondong%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0264" ;
     schema:name "Bank Sampah Kircon Hade" .
 
 ex:BankSampah_BANDUNG23-0265 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "RW 11 Cicaheum" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Laksana%2C+RW+11+Cicaheum%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0265" ;
     schema:name "Laksana" .
 
 ex:BankSampah_BANDUNG23-0266 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "RW 07 Cicaheum" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Gober%2C+RW+07+Cicaheum%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0266" ;
     schema:name "Gober" .
 
 ex:BankSampah_BANDUNG23-0267 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "Jl Sukapura No.1 Kelurahan Sukapura" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Bersinar+Kel.+Sukapura%2C+Jl+Sukapura+No.1+Kelurahan+Sukapura%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0267" ;
     schema:name "Bank Sampah Bersinar Kel. Sukapura" .
 
 ex:BankSampah_BANDUNG23-0268 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "BINONG KIDUL NO. 75/127C RT 04 RW 03 KEBON KANGKUNG" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+RW+03%2C+BINONG+KIDUL+NO.+75%2F127C+RT+04+RW+03+KEBON+KANGKUNG%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0268" ;
     schema:name "BANK SAMPAH RW 03" .
 
 ex:BankSampah_BANDUNG23-0269 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "Jalan Warung Jambu GG Binong Utara V no 116" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Hijau+Lestari+RW+01%2C+Jalan+Warung+Jambu+GG+Binong+Utara+V+no+116%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0269" ;
     schema:name "Bank Sampah Hijau Lestari RW 01" .
 
 ex:BankSampah_BANDUNG23-0270 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "Jl. Kebon Jayanti RT.001 RW.001" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+DAHLIA%2C+Jl.+Kebon+Jayanti+RT.001+RW.001%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0270" ;
     schema:name "BANK SAMPAH DAHLIA" .
 
 ex:BankSampah_BANDUNG23-0271 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "Jl Atlas III RW 13 Babakan Surabaya" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+BAKSUR+BERKAH%2C+Jl+Atlas+III+RW+13+Babakan+Surabaya%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0271" ;
     schema:name "BANK SAMPAH BAKSUR BERKAH" .
 
 ex:BankSampah_BANDUNG23-0272 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "Gg Slamet RW 04 Babakan Surabaya" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Anugerah+Plastik%2C+Gg+Slamet+RW+04+Babakan+Surabaya%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0272" ;
     schema:name "Bank Sampah Anugerah Plastik" .
 
 ex:BankSampah_BANDUNG23-0273 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "RW.13" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+Berkah+Sehati+RW+13%2C+RW.13%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0273" ;
     schema:name "BSU Berkah Sehati RW 13" .
 
 ex:BankSampah_BANDUNG23-0274 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "RW.04" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+04+Lemah+Hegar%2C+RW.04%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0274" ;
     schema:name "BSU RW 04 Lemah Hegar" .
 
 ex:BankSampah_BANDUNG23-0275 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "RW.07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+RW+07%2C+RW.07%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0275" ;
     schema:name "BSU RW 07" .
 
 ex:BankSampah_BANDUNG23-0276 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "BSU Sekolah Has Darul Ilmi" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+Sekolah+Has+Darul+Ilmi%2C+BSU+Sekolah+Has+Darul+Ilmi%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0276" ;
     schema:name "BSU Sekolah Has Darul Ilmi" .
 
 ex:BankSampah_BANDUNG23-0277 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "RW 03" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Campernik%2C+RW+03%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0277" ;
     schema:name "Campernik" .
 
 ex:BankSampah_BANDUNG23-0278 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "RW.10" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MOM+SIAGA+GUMELIS%2C+RW.10%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0278" ;
     schema:name "BANK SAMPAH MOM SIAGA GUMELIS" .
 
 ex:BankSampah_BANDUNG23-0279 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "RW 02" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Binagkit%2C+RW+02%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0279" ;
     schema:name "Bank Sampah Binagkit" .
 
 ex:BankSampah_BANDUNG23-0280 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "RW 11" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=DELIMA%2C+RW+11%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0280" ;
     schema:name "DELIMA" .
 
 ex:BankSampah_BANDUNG23-0281 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "RW 08" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=KOMPAS%2C+RW+08%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0281" ;
     schema:name "KOMPAS" .
 
 ex:BankSampah_BANDUNG23-0282 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
     schema:address "RW 07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=SUKABAKTI+MENCRANG%2C+RW+07%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0282" ;
     schema:name "SUKABAKTI MENCRANG" .
 
 ex:BankSampah_BANDUNG23-0283 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "Kantor Kecamatan Lengkong Jl. Talaga Bodas No. 35" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kang+Pisman+Kec.+Lengkong%2C+Kantor+Kecamatan+Lengkong+Jl.+Talaga+Bodas+No.+35%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0283" ;
     schema:name "Bank Sampah Kang Pisman Kec. Lengkong" .
 
 ex:BankSampah_BANDUNG23-0284 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "Puskesmas Talaga Bodas Jl. Talaga Bodas No.35" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kelas+Cekatan%2C+Puskesmas+Talaga+Bodas+Jl.+Talaga+Bodas+No.35%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0284" ;
     schema:name "Bank Sampah Kelas Cekatan" .
 
 ex:BankSampah_BANDUNG23-0285 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "Jl.Melong RW.02 Kelurahan Cikawao" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Gober+Kelurahan+Cikawao%2C+Jl.Melong+RW.02+Kelurahan+Cikawao%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0285" ;
     schema:name "Bank Sampah Gober Kelurahan Cikawao" .
 
 ex:BankSampah_BANDUNG23-0286 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "JL.LODAYA NO.18" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kelurahan+Burangrang%2C+JL.LODAYA+NO.18%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0286" ;
     schema:name "Bank Sampah Kelurahan Burangrang" .
 
 ex:BankSampah_BANDUNG23-0287 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "Jl. Mujaer Kelurahan Burangrang" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+RW+09%2C+Jl.+Mujaer+Kelurahan+Burangrang%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0287" ;
     schema:name "BANK SAMPAH RW 09" .
 
 ex:BankSampah_BANDUNG23-0288 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "JL. KARAPITAN NO.86E" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+KELURAHAN+PALEDANG%2C+JL.+KARAPITAN+NO.86E%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0288" ;
     schema:name "BANK SAMPAH KELURAHAN PALEDANG" .
 
 ex:BankSampah_BANDUNG23-0289 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "JL. CIJAGRA I GG I" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+KELURAHAN+CIJAGRA%2C+JL.+CIJAGRA+I+GG+I%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0289" ;
     schema:name "BANK SAMPAH KELURAHAN CIJAGRA" .
 
 ex:BankSampah_BANDUNG23-0290 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "JL. KAMANDILAN NO.10" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+01+Kel.+Lingkar+Selatan%2C+JL.+KAMANDILAN+NO.10%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0290" ;
     schema:name "Bank Sampah RW 01 Kel. Lingkar Selatan" .
 
 ex:BankSampah_BANDUNG23-0291 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "JL.TRS.GALUNGGUNG NO.01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+05+Kel.+Lingkar+Selatan%2C+JL.TRS.GALUNGGUNG+NO.01%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0291" ;
     schema:name "Bank Sampah RW 05 Kel. Lingkar Selatan" .
 
 ex:BankSampah_BANDUNG23-0292 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "JL.TERUSAN HALIMUN I" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+04+Kel.+Lingkar+Selatan%2C+JL.TERUSAN+HALIMUN+I%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0292" ;
     schema:name "Bank Sampah RW 04 Kel. Lingkar Selatan" .
 
 ex:BankSampah_BANDUNG23-0293 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "JL.JOTANG NO.1" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+KEL.LINGKAR+SELATAN%2C+JL.JOTANG+NO.1%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0293" ;
     schema:name "BANK SAMPAH KEL.LINGKAR SELATAN" .
 
 ex:BankSampah_BANDUNG23-0294 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "Jl. Batu Bara I No. 13" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+BATU+BARARW+011%2C+Jl.+Batu+Bara+I+No.+13%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0294" ;
     schema:name "Bank Sampah BATU BARARW 011" .
 
 ex:BankSampah_BANDUNG23-0295 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "JL. Sekar Arum No. 11 A" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+006%2C+JL.+Sekar+Arum+No.+11+A%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0295" ;
     schema:name "Bank Sampah RW 006" .
 
 ex:BankSampah_BANDUNG23-0296 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "JL. Kliningan No.4" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+SMKN+4+KOTA+BANDUNG%2C+JL.+Kliningan+No.4%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0296" ;
     schema:name "Bank Sampah SMKN 4 KOTA BANDUNG" .
 
 ex:BankSampah_BANDUNG23-0297 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "Jl. SITU BATU Kelurahan Cijagra" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+GRANIT+RW+07%2C+Jl.+SITU+BATU+Kelurahan+Cijagra%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0297" ;
     schema:name "BANK SAMPAH GRANIT RW 07" .
 
 ex:BankSampah_BANDUNG23-0298 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "Jl. Karawitan No. 83" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+Turangga+Bestari%2C+Jl.+Karawitan+No.+83%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0298" ;
     schema:name "BSU Turangga Bestari" .
 
 ex:BankSampah_BANDUNG23-0299 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Lengkong ;
     schema:address "Jl. CIBALONG MONTOK" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+RW.+04%2C+Jl.+CIBALONG+MONTOK%2C+Kecamatan+Lengkong%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0299" ;
     schema:name "BANK SAMPAH RW. 04" .
 
 ex:BankSampah_BANDUNG23-0300 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Mandalajati ;
     schema:address "Kel. Jatihandap" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BS+SOLID+RW+04%2C+Kel.+Jatihandap%2C+Kecamatan+Mandalajati%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0300" ;
     schema:name "BS SOLID RW 04" .
 
 ex:BankSampah_BANDUNG23-0301 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Mandalajati ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sumber+Rezeki%2C+Kecamatan+Mandalajati%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0301" ;
     schema:name "Bank Sampah Sumber Rezeki" .
 
 ex:BankSampah_BANDUNG23-0302 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Mandalajati ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RW+05%2C+Kecamatan+Mandalajati%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0302" ;
     schema:name "Bank Sampah RW 05" .
 
 ex:BankSampah_BANDUNG23-0303 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Mandalajati ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Chabita%2C+Kecamatan+Mandalajati%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0303" ;
     schema:name "Bank Sampah Chabita" .
 
 ex:BankSampah_BANDUNG23-0304 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Mandalajati ;
     schema:address "Jl.jatihandap RW 15 Kelurahan Jatihandap" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Iktiar%2C+Jl.jatihandap+RW+15+Kelurahan+Jatihandap%2C+Kecamatan+Mandalajati%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0304" ;
     schema:name "Bank Sampah Iktiar" .
 
 ex:BankSampah_BANDUNG23-0305 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Mandalajati ;
     schema:address "Kampung Mande Rw 05" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Mande%2C+Kampung+Mande+Rw+05%2C+Kecamatan+Mandalajati%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0305" ;
     schema:name "Bank Sampah Mande" .
 
 ex:BankSampah_BANDUNG23-0306 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Mandalajati ;
     schema:address "BCV 1 Rw 13" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+sampah+mandiri+BCV+1%2C+BCV+1+Rw+13%2C+Kecamatan+Mandalajati%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0306" ;
     schema:name "Bank sampah mandiri BCV 1" .
 
 ex:BankSampah_BANDUNG23-0307 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Mandalajati ;
     schema:address "Jl.Pasir Impun no.39 A" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Pamulang%2C+Jl.Pasir+Impun+no.39+A%2C+Kecamatan+Mandalajati%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0307" ;
     schema:name "Bank Sampah Pamulang" .
 
 ex:BankSampah_BANDUNG23-0308 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Mandalajati ;
     schema:address "Jl. Desa RW 03 Kelurahan Sindangjaya" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+NURI+SINDANGJAYA+RW+03%2C+Jl.+Desa+RW+03+Kelurahan+Sindangjaya%2C+Kecamatan+Mandalajati%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0308" ;
     schema:name "BANK SAMPAH NURI SINDANGJAYA RW 03" .
 
 ex:BankSampah_BANDUNG23-0309 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Mandalajati ;
     schema:address "Jl. Cicabe RT. 07 RW. 04" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MANDIRI+RW+04%2C+Jl.+Cicabe+RT.+07+RW.+04%2C+Kecamatan+Mandalajati%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0309" ;
     schema:name "BANK SAMPAH MANDIRI RW 04" .
 
 ex:BankSampah_BANDUNG23-0310 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Mandalajati ;
     schema:address "Komp. Green City View" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+RW+13%2C+Komp.+Green+City+View%2C+Kecamatan+Mandalajati%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0310" ;
     schema:name "BANK SAMPAH RW 13" .
 
 ex:BankSampah_BANDUNG23-0311 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Panyileukan ;
     schema:address "Bumi Panyileukan Blok P9, RT 04 RW 09 Kel. Cipadung Kidul" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+SEHATI%2C+Bumi+Panyileukan+Blok+P9%2C+RT+04+RW+09+Kel.+Cipadung+Kidul%2C+Kecamatan+Panyileukan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0311" ;
     schema:name "Bank Sampah SEHATI" .
 
 ex:BankSampah_BANDUNG23-0312 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Panyileukan ;
     schema:address "Jl. Soekarno Hatta KM 12,5" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+PANBERS%2C+Jl.+Soekarno+Hatta+KM+12%2C5%2C+Kecamatan+Panyileukan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0312" ;
     schema:name "Bank Sampah PANBERS" .
 
 ex:BankSampah_BANDUNG23-0313 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Panyileukan ;
     schema:address "Jl. Gempol RW 06 Kel. Cipadung Wetan" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+KASEP+GEULIS%2C+Jl.+Gempol+RW+06+Kel.+Cipadung+Wetan%2C+Kecamatan+Panyileukan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0313" ;
     schema:name "Bank Sampah KASEP GEULIS" .
 
 ex:BankSampah_BANDUNG23-0314 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Panyileukan ;
     schema:address "RW 09 Kel. Cipadung Kulon" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+KAMIRUN%2C+RW+09+Kel.+Cipadung+Kulon%2C+Kecamatan+Panyileukan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0314" ;
     schema:name "Bank Sampah KAMIRUN" .
 
 ex:BankSampah_BANDUNG23-0315 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Panyileukan ;
     schema:address "Jl. Pamekar Barat XIV RT 02 RW 04 Kel. Mekarmulya" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+SABILULUNGAN%2C+Jl.+Pamekar+Barat+XIV+RT+02+RW+04+Kel.+Mekarmulya%2C+Kecamatan+Panyileukan%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0315" ;
     schema:name "Bank Sampah SABILULUNGAN" .
 
 ex:BankSampah_BANDUNG23-0316 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "JL. CIPAMOKOLAN NO. 26" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+UNIT+KEL.+CIPAMOKOLAN%2C+JL.+CIPAMOKOLAN+NO.+26%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0316" ;
     schema:name "BANK SAMPAH UNIT KEL. CIPAMOKOLAN" .
 
 ex:BankSampah_BANDUNG23-0317 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 01 KEL. CIPAMOKOLAN" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MAWAR+01%2C+RW+01+KEL.+CIPAMOKOLAN%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0317" ;
     schema:name "BANK SAMPAH MAWAR 01" .
 
 ex:BankSampah_BANDUNG23-0318 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 02 KEL. CIPAMOKOLAN" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MAWAR+02%2C+RW+02+KEL.+CIPAMOKOLAN%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0318" ;
     schema:name "BANK SAMPAH MAWAR 02" .
 
 ex:BankSampah_BANDUNG23-0319 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 03 KEL. CIPAMOKOLAN" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MAWAR+03%2C+RW+03+KEL.+CIPAMOKOLAN%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0319" ;
     schema:name "BANK SAMPAH MAWAR 03" .
 
 ex:BankSampah_BANDUNG23-0320 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 04 KEL. CIPAMOKOLAN" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MAWAR+04%2C+RW+04+KEL.+CIPAMOKOLAN%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0320" ;
     schema:name "BANK SAMPAH MAWAR 04" .
 
 ex:BankSampah_BANDUNG23-0321 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 05 KEL. CIPAMOKOLAN" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+SANTOSA+RESIK%2C+RW+05+KEL.+CIPAMOKOLAN%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0321" ;
     schema:name "BANK SAMPAH SANTOSA RESIK" .
 
 ex:BankSampah_BANDUNG23-0322 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 06 KEL. CIPAMOKOLAN" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+RW+06%2C+RW+06+KEL.+CIPAMOKOLAN%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0322" ;
     schema:name "BANK SAMPAH RW 06" .
 
 ex:BankSampah_BANDUNG23-0323 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 07 KEL. CIPAMOKOLAN" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MITRA+SEJAHTERA%2C+RW+07+KEL.+CIPAMOKOLAN%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0323" ;
     schema:name "BANK SAMPAH MITRA SEJAHTERA" .
 
 ex:BankSampah_BANDUNG23-0324 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 08 KEL. CIPAMOKOLAN" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MAWAR+08%2C+RW+08+KEL.+CIPAMOKOLAN%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0324" ;
     schema:name "BANK SAMPAH MAWAR 08" .
 
 ex:BankSampah_BANDUNG23-0325 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 09 KEL. CIPAMOKOLAN" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MAWAR+09%2C+RW+09+KEL.+CIPAMOKOLAN%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0325" ;
     schema:name "BANK SAMPAH MAWAR 09" .
 
 ex:BankSampah_BANDUNG23-0326 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 10 KEL. CIPAMOKOLAN" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+RW+10%2C+RW+10+KEL.+CIPAMOKOLAN%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0326" ;
     schema:name "BANK SAMPAH RW 10" .
 
 ex:BankSampah_BANDUNG23-0327 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 11 KEL. CIPAMOKOLAN" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+HEJO+SALAMINA%2C+RW+11+KEL.+CIPAMOKOLAN%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0327" ;
     schema:name "BANK SAMPAH HEJO SALAMINA" .
 
 ex:BankSampah_BANDUNG23-0328 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 12 KEL. CIPAMOKOLAN" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MAWAR+12%2C+RW+12+KEL.+CIPAMOKOLAN%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0328" ;
     schema:name "BANK SAMPAH MAWAR 12" .
 
 ex:BankSampah_BANDUNG23-0329 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 01 KEL. DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+HARAPAN%2C+RW+01+KEL.+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0329" ;
     schema:name "BANK SAMPAH HARAPAN" .
 
 ex:BankSampah_BANDUNG23-0330 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 02 KEL. DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=TERATAI+PUTIH+B+RUSUNAWA%2C+RW+02+KEL.+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0330" ;
     schema:name "TERATAI PUTIH B RUSUNAWA" .
 
 ex:BankSampah_BANDUNG23-0331 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 03 KEL. DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MERPATI%2C+RW+03+KEL.+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0331" ;
     schema:name "BANK SAMPAH MERPATI" .
 
 ex:BankSampah_BANDUNG23-0332 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 04 KEL. DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+BURUNG+PIPIT%2C+RW+04+KEL.+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0332" ;
     schema:name "BANK SAMPAH BURUNG PIPIT" .
 
 ex:BankSampah_BANDUNG23-0333 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 05 KEL. DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+PERTIWI%2C+RW+05+KEL.+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0333" ;
     schema:name "BANK SAMPAH PERTIWI" .
 
 ex:BankSampah_BANDUNG23-0334 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 06 KEL. DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+DADALI%2C+RW+06+KEL.+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0334" ;
     schema:name "BANK SAMPAH DADALI" .
 
 ex:BankSampah_BANDUNG23-0335 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 07 KEL. DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+FLAMBOYAN%2C+RW+07+KEL.+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0335" ;
     schema:name "BANK SAMPAH FLAMBOYAN" .
 
 ex:BankSampah_BANDUNG23-0336 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 08 KEL. DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+GELATIK%2C+RW+08+KEL.+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0336" ;
     schema:name "BANK SAMPAH GELATIK" .
 
 ex:BankSampah_BANDUNG23-0337 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 09 KEL. DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=PURNAWATI+B%2C+RW+09+KEL.+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0337" ;
     schema:name "PURNAWATI B" .
 
 ex:BankSampah_BANDUNG23-0338 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 10 KEL. DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+BINCARUNG%2C+RW+10+KEL.+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0338" ;
     schema:name "BANK SAMPAH BINCARUNG" .
 
 ex:BankSampah_BANDUNG23-0339 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 11 KEL. DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+RW+11%2C+RW+11+KEL.+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0339" ;
     schema:name "BANK SAMPAH RW 11" .
 
 ex:BankSampah_BANDUNG23-0340 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 12 KEL. DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+INTEN%2C+RW+12+KEL.+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0340" ;
     schema:name "BANK SAMPAH INTEN" .
 
 ex:BankSampah_BANDUNG23-0341 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 13 KEL. DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MELATI%2C+RW+13+KEL.+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0341" ;
     schema:name "BANK SAMPAH MELATI" .
 
 ex:BankSampah_BANDUNG23-0342 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "KANTOR KELURAHAN DERWATI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+UNIT+KEL.+DERWATI%2C+KANTOR+KELURAHAN+DERWATI%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0342" ;
     schema:name "BANK SAMPAH UNIT KEL. DERWATI" .
 
 ex:BankSampah_BANDUNG23-0343 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 01 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=ANGGREK%2C+RW+01+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0343" ;
     schema:name "ANGGREK" .
 
 ex:BankSampah_BANDUNG23-0344 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 02 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BAKTI+PUSPITA%2C+RW+02+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0344" ;
     schema:name "BAKTI PUSPITA" .
 
 ex:BankSampah_BANDUNG23-0345 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 03 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=SEJAHTERA%2C+RW+03+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0345" ;
     schema:name "SEJAHTERA" .
 
 ex:BankSampah_BANDUNG23-0346 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 04 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BAROKAH%2C+RW+04+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0346" ;
     schema:name "BAROKAH" .
 
 ex:BankSampah_BANDUNG23-0347 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 05 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=HARAPAN+KITA%2C+RW+05+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0347" ;
     schema:name "HARAPAN KITA" .
 
 ex:BankSampah_BANDUNG23-0348 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 06 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=JATI+KENCANA%2C+RW+06+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0348" ;
     schema:name "JATI KENCANA" .
 
 ex:BankSampah_BANDUNG23-0349 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 07 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=WIDURI%2C+RW+07+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0349" ;
     schema:name "WIDURI" .
 
 ex:BankSampah_BANDUNG23-0350 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 08 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BUNGA+MATAHARI%2C+RW+08+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0350" ;
     schema:name "BUNGA MATAHARI" .
 
 ex:BankSampah_BANDUNG23-0351 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 09 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=PRIMA%2C+RW+09+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0351" ;
     schema:name "PRIMA" .
 
 ex:BankSampah_BANDUNG23-0352 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 10 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=CATTLEYA%2C+RW+10+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0352" ;
     schema:name "CATTLEYA" .
 
 ex:BankSampah_BANDUNG23-0353 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 11 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=WIJAYA+KUSUMA%2C+RW+11+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0353" ;
     schema:name "WIJAYA KUSUMA" .
 
 ex:BankSampah_BANDUNG23-0354 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 12 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=MEKARJAYA%2C+RW+12+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0354" ;
     schema:name "MEKARJAYA" .
 
 ex:BankSampah_BANDUNG23-0355 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 13 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=MARGANING+RAHAYU%2C+RW+13+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0355" ;
     schema:name "MARGANING RAHAYU" .
 
 ex:BankSampah_BANDUNG23-0356 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 14 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=PERMATA+BUNDA%2C+RW+14+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0356" ;
     schema:name "PERMATA BUNDA" .
 
 ex:BankSampah_BANDUNG23-0357 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 15 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=CEMPAKA+WANGI%2C+RW+15+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0357" ;
     schema:name "CEMPAKA WANGI" .
 
 ex:BankSampah_BANDUNG23-0358 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 16 KEL. MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=VIDYA%2C+RW+16+KEL.+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0358" ;
     schema:name "VIDYA" .
 
 ex:BankSampah_BANDUNG23-0359 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "KANTOR KELURAHAN MANJAHLEGA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kelurahan+Manjahlega%2C+KANTOR+KELURAHAN+MANJAHLEGA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0359" ;
     schema:name "Bank Sampah Kelurahan Manjahlega" .
 
 ex:BankSampah_BANDUNG23-0360 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 01 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=SRIKANDI+MANDIRI%2C+RW+01+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0360" ;
     schema:name "SRIKANDI MANDIRI" .
 
 ex:BankSampah_BANDUNG23-0361 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 01 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BARAYA%2C+RW+01+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0361" ;
     schema:name "BARAYA" .
 
 ex:BankSampah_BANDUNG23-0362 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 01 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=HIJAU+LESTARI%2C+RW+01+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0362" ;
     schema:name "HIJAU LESTARI" .
 
 ex:BankSampah_BANDUNG23-0363 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 02 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+RW+02%2C+RW+02+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0363" ;
     schema:name "BANK SAMPAH RW 02" .
 
 ex:BankSampah_BANDUNG23-0364 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 03 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MELATI+3%2C+RW+03+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0364" ;
     schema:name "BANK SAMPAH MELATI 3" .
 
 ex:BankSampah_BANDUNG23-0365 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 04 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MELATI+4%2C+RW+04+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0365" ;
     schema:name "BANK SAMPAH MELATI 4" .
 
 ex:BankSampah_BANDUNG23-0366 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 05 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MELATI+5%2C+RW+05+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0366" ;
     schema:name "BANK SAMPAH MELATI 5" .
 
 ex:BankSampah_BANDUNG23-0367 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 06 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MELATI+6%2C+RW+06+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0367" ;
     schema:name "BANK SAMPAH MELATI 6" .
 
 ex:BankSampah_BANDUNG23-0368 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 07 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+RW+07%2C+RW+07+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0368" ;
     schema:name "BANK SAMPAH RW 07" .
 
 ex:BankSampah_BANDUNG23-0369 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 08 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Srikandi+Bersinar%2C+RW+08+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0369" ;
     schema:name "Srikandi Bersinar" .
 
 ex:BankSampah_BANDUNG23-0370 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 09 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=CANTIK+BERSERI%2C+RW+09+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0370" ;
     schema:name "CANTIK BERSERI" .
 
 ex:BankSampah_BANDUNG23-0371 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 10 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=KERTARAHARJA%2C+RW+10+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0371" ;
     schema:name "KERTARAHARJA" .
 
 ex:BankSampah_BANDUNG23-0372 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 10 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=MAWAR+10%2C+RW+10+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0372" ;
     schema:name "MAWAR 10" .
 
 ex:BankSampah_BANDUNG23-0373 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "RW 11 KEL. MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANG+SAMPAH+MELATI+11%2C+RW+11+KEL.+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0373" ;
     schema:name "BANG SAMPAH MELATI 11" .
 
 ex:BankSampah_BANDUNG23-0374 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Rancasari ;
     schema:address "KANTOR KELURAHAN MEKARJAYA" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=MEKARJAYA+BERSINAR%2C+KANTOR+KELURAHAN+MEKARJAYA%2C+Kecamatan+Rancasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0374" ;
     schema:name "MEKARJAYA BERSINAR" .
 
 ex:BankSampah_BANDUNG23-0375 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Regol ;
     schema:address "Kantor Kelurahan Pungkur" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+%22Gopur%22%2C+Kantor+Kelurahan+Pungkur%2C+Kecamatan+Regol%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0375" ;
     schema:name "Bank Sampah \"Gopur\"" .
 
 ex:BankSampah_BANDUNG23-0376 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Regol ;
     schema:address "RW 01 Kelurahan Ciseureuh" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Kelompok+Usaha+Sauyunan+Mandiri%2C+RW+01+Kelurahan+Ciseureuh%2C+Kecamatan+Regol%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0376" ;
     schema:name "Bank Sampah Kelompok Usaha Sauyunan Mandiri" .
 
 ex:BankSampah_BANDUNG23-0377 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Regol ;
     schema:address "Jl. Denki No. 54 (Halaman Kantor Kecamatan Regol) Kelurahan Cisereuh" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Marema%2C+Jl.+Denki+No.+54+%28Halaman+Kantor+Kecamatan+Regol%29+Kelurahan+Cisereuh%2C+Kecamatan+Regol%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0377" ;
     schema:name "Bank Sampah Marema" .
 
 ex:BankSampah_BANDUNG23-0378 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Regol ;
     schema:address "Jl. Kembarsari Indah RT 05 RW 08 Kelurahan Cigereleng" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Denki+Balarea%2C+Jl.+Kembarsari+Indah+RT+05+RW+08+Kelurahan+Cigereleng%2C+Kecamatan+Regol%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0378" ;
     schema:name "Bank Sampah Denki Balarea" .
 
 ex:BankSampah_BANDUNG23-0379 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Regol ;
     schema:address "Jl. Mengger Girang III No. 2 (Halaman Kantor Kel. Pasirluyu)" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sauyunan%2C+Jl.+Mengger+Girang+III+No.+2+%28Halaman+Kantor+Kel.+Pasirluyu%29%2C+Kecamatan+Regol%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0379" ;
     schema:name "Bank Sampah Sauyunan" .
 
 ex:BankSampah_BANDUNG23-0380 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Regol ;
     schema:address "Jl. Srikania No. 20 (Halaman Kantor Kelurahan Ancol)" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Sukaguna%2C+Jl.+Srikania+No.+20+%28Halaman+Kantor+Kelurahan+Ancol%29%2C+Kecamatan+Regol%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0380" ;
     schema:name "Bank Sampah Sukaguna" .
 
 ex:BankSampah_BANDUNG23-0381 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Regol ;
     schema:address "Jl. Balonggede No.31 Kelurahan Balonggede" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Al-Fitrah%2C+Jl.+Balonggede+No.31+Kelurahan+Balonggede%2C+Kecamatan+Regol%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0381" ;
     schema:name "Bank Sampah Al-Fitrah" .
 
 ex:BankSampah_BANDUNG23-0382 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Regol ;
     schema:address "Jl. Moch. Ramdhan No. 78 (Halaman Kantor Kelurahan Ciateul)" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Ciateul+Enjoy%2C+Jl.+Moch.+Ramdhan+No.+78+%28Halaman+Kantor+Kelurahan+Ciateul%29%2C+Kecamatan+Regol%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0382" ;
     schema:name "Bank Sampah Ciateul Enjoy" .
 
 ex:BankSampah_BANDUNG23-0383 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Regol ;
     schema:address "RW 05 Kelurahan Ciseureuh" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Berkah+Bersih+Merenah%2C+RW+05+Kelurahan+Ciseureuh%2C+Kecamatan+Regol%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0383" ;
     schema:name "Bank Sampah Berkah Bersih Merenah" .
 
 ex:BankSampah_BANDUNG23-0384 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukajadi ;
     schema:address "JL. SUKAMULYA NO.4 Kel. Sukagalih" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=SUKAJADI+MAJU%2C+JL.+SUKAMULYA+NO.4+Kel.+Sukagalih%2C+Kecamatan+Sukajadi%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0384" ;
     schema:name "SUKAJADI MAJU" .
 
 ex:BankSampah_BANDUNG23-0385 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukajadi ;
     schema:address "JL LEMAH NEUNDEUT NO. 10 Kel. Sukawarna" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+SUKAWARNA%2C+JL+LEMAH+NEUNDEUT+NO.+10+Kel.+Sukawarna%2C+Kecamatan+Sukajadi%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0385" ;
     schema:name "BANK SAMPAH SUKAWARNA" .
 
 ex:BankSampah_BANDUNG23-0386 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukajadi ;
     schema:address "JL. KARANG TINEUNG RT. 005 RW. 005 Kel. Cipedes" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+KARIMBI%2C+JL.+KARANG+TINEUNG+RT.+005+RW.+005+Kel.+Cipedes%2C+Kecamatan+Sukajadi%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0386" ;
     schema:name "BANK SAMPAH KARIMBI" .
 
 ex:BankSampah_BANDUNG23-0387 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukajadi ;
     schema:address "JL JURANG GG AL FURQON RW. 05 Kel. Pasteur" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+HIJAU+LESTARI+RW+05%2C+JL+JURANG+GG+AL+FURQON+RW.+05+Kel.+Pasteur%2C+Kecamatan+Sukajadi%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0387" ;
     schema:name "BANK SAMPAH HIJAU LESTARI RW 05" .
 
 ex:BankSampah_BANDUNG23-0388 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukajadi ;
     schema:address "JL. CIBARENGKOK RW. 09/JL BANGUN RESIK RT. 04 RW. 09 Kel. Sukabungah" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+RW.+09%2C+JL.+CIBARENGKOK+RW.+09%2FJL+BANGUN+RESIK+RT.+04+RW.+09+Kel.+Sukabungah%2C+Kecamatan+Sukajadi%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0388" ;
     schema:name "BANK SAMPAH RW. 09" .
 
 ex:BankSampah_BANDUNG23-0389 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukajadi ;
     schema:address "JL. SUKAMULYA RW. 5" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+LANSIA+SIBULAN%2C+JL.+SUKAMULYA+RW.+5%2C+Kecamatan+Sukajadi%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0389" ;
     schema:name "BANK SAMPAH LANSIA SIBULAN" .
 
 ex:BankSampah_BANDUNG23-0390 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukajadi ;
     schema:address "GG AKINARI PAUD PELANGI Kel. Pasteur" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+HIJAU+LESTARI+RW+06%2C+GG+AKINARI+PAUD+PELANGI+Kel.+Pasteur%2C+Kecamatan+Sukajadi%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0390" ;
     schema:name "BANK SAMPAH HIJAU LESTARI RW 06" .
 
 ex:BankSampah_BANDUNG23-0391 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukajadi ;
     schema:address "JL.KENDAL GEDE RT. 02 RW. 02" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+MOTEKAR+RW+2%2C+JL.KENDAL+GEDE+RT.+02+RW.+02%2C+Kecamatan+Sukajadi%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0391" ;
     schema:name "BANK SAMPAH MOTEKAR RW 2" .
 
 ex:BankSampah_BANDUNG23-0392 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukajadi ;
     schema:address "Jl. Bijaksana II Rt. 3 Rw. 10" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+HIJAU+LESTARI+RW+10%2C+Jl.+Bijaksana+II+Rt.+3+Rw.+10%2C+Kecamatan+Sukajadi%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0392" ;
     schema:name "BANK SAMPAH HIJAU LESTARI RW 10" .
 
 ex:BankSampah_BANDUNG23-0393 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukajadi ;
     schema:address "JL. SUKAATI NO. 16 RT. 03 RW. 12" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+CITRA+LOGAM+KATYA+MANDIRI%2C+JL.+SUKAATI+NO.+16+RT.+03+RW.+12%2C+Kecamatan+Sukajadi%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0393" ;
     schema:name "BANK SAMPAH CITRA LOGAM KATYA MANDIRI" .
 
 ex:BankSampah_BANDUNG23-0394 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukajadi ;
     schema:address "JL. SUKAGALIH NO. 104" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BANK+SAMPAH+SAUYUNAN+RW+05%2C+JL.+SUKAGALIH+NO.+104%2C+Kecamatan+Sukajadi%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0394" ;
     schema:name "BANK SAMPAH SAUYUNAN RW 05" .
 
 ex:BankSampah_BANDUNG23-0395 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "Jl. Sari Endah No. 2 RT 01 RW 06 Kel. Sukarasa" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=CERIA%2C+Jl.+Sari+Endah+No.+2+RT+01+RW+06+Kel.+Sukarasa%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0395" ;
     schema:name "CERIA" .
 
 ex:BankSampah_BANDUNG23-0396 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "Gg. Gegersoni Gegerkalong Girang RW 03 Kel. Gegerkalong" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=GERSOEN%2C+Gg.+Gegersoni+Gegerkalong+Girang+RW+03+Kel.+Gegerkalong%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0396" ;
     schema:name "GERSOEN" .
 
 ex:BankSampah_BANDUNG23-0397 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "Jl. Pak Gatot VI" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=SADULUR%2C+Jl.+Pak+Gatot+VI%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0397" ;
     schema:name "SADULUR" .
 
 ex:BankSampah_BANDUNG23-0398 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "Sarijadi Flat Blok L RT 06 RW 11 Kel. Sarijadi" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=FLAT+SARIJADI%2FDARLING+11+BS+SARIJADI%2C+Sarijadi+Flat+Blok+L+RT+06+RW+11+Kel.+Sarijadi%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0398" ;
     schema:name "FLAT SARIJADI/DARLING 11 BS SARIJADI" .
 
 ex:BankSampah_BANDUNG23-0399 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "RT 05 RW 03 Kel. Gegerkalong" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BAHAGIA%2C+RT+05+RW+03+Kel.+Gegerkalong%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0399" ;
     schema:name "BAHAGIA" .
 
 ex:BankSampah_BANDUNG23-0400 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "Jl. Gegerkalong Girang No. 2" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=BSU+Nyalurr%2C+Jl.+Gegerkalong+Girang+No.+2%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0400" ;
     schema:name "BSU Nyalurr" .
 
 ex:BankSampah_BANDUNG23-0401 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "Sarijadi Blok 5 RT 04 RW 03 Kel. Sarijadi" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=MELATI%2C+Sarijadi+Blok+5+RT+04+RW+03+Kel.+Sarijadi%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0401" ;
     schema:name "MELATI" .
 
 ex:BankSampah_BANDUNG23-0402 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "Jl. Sariasih II No. 21 C RT 06 RW 10 Kel. Sarijadi" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+10%2C+Jl.+Sariasih+II+No.+21+C+RT+06+RW+10+Kel.+Sarijadi%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0402" ;
     schema:name "RW 10" .
 
 ex:BankSampah_BANDUNG23-0403 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "RW 06 Kel. Sarijadi" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=FLAMBOYANT%2C+RW+06+Kel.+Sarijadi%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0403" ;
     schema:name "FLAMBOYANT" .
 
 ex:BankSampah_BANDUNG23-0404 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "RSG RW 09 Jl. Sarijadi Blok 7" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=MATAHARI%2C+RSG+RW+09+Jl.+Sarijadi+Blok+7%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0404" ;
     schema:name "MATAHARI" .
 
 ex:BankSampah_BANDUNG23-0405 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "RW 08 Kel. Gegerkalong" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=GERLONG+TONGGOH%2C+RW+08+Kel.+Gegerkalong%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0405" ;
     schema:name "GERLONG TONGGOH" .
 
 ex:BankSampah_BANDUNG23-0406 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "RT 03 RW 05 Kel. Gegerkalong" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW+05%2C+RT+03+RW+05+Kel.+Gegerkalong%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0406" ;
     schema:name "RW 05" .
 
 ex:BankSampah_BANDUNG23-0407 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "RW 05 Kel. Isola" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=NYALURR%2C+RW+05+Kel.+Isola%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0407" ;
     schema:name "NYALURR" .
 
 ex:BankSampah_BANDUNG23-0408 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "`" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=ASIIK%2C+%60%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0408" ;
     schema:name "ASIIK" .
 
 ex:BankSampah_BANDUNG23-0409 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "RW 03 Kel. Sukarasa" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=SUKAHAJI%2C+RW+03+Kel.+Sukarasa%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0409" ;
     schema:name "SUKAHAJI" .
 
 ex:BankSampah_BANDUNG23-0410 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "Jl. Sarijadi RT 01 RW 01" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=MAWAR%2C+Jl.+Sarijadi+RT+01+RW+01%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0410" ;
     schema:name "MAWAR" .
 
 ex:BankSampah_BANDUNG23-0411 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_Sukasari ;
     schema:address "Jl. Sarimanis RW 07 Sarijadi" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Merah+Putih%2C+Jl.+Sarimanis+RW+07+Sarijadi%2C+Kecamatan+Sukasari%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0411" ;
     schema:name "Merah Putih" .
 
 ex:BankSampah_BANDUNG23-0412 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_SumurBandung ;
     schema:address "Jalan Lombok No. 6 (Kantor Kecamatan Sumur Bandung)" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Induk+Ceria%2C+Jalan+Lombok+No.+6+%28Kantor+Kecamatan+Sumur+Bandung%29%2C+Kecamatan+Sumur+Bandung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0412" ;
     schema:name "Bank Sampah Induk Ceria" .
 
 ex:BankSampah_BANDUNG23-0413 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_SumurBandung ;
     schema:address "Gg. Cibunut RW 07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+OH+DARLING+Kelurahan+Kebon+Pisang%2C+Gg.+Cibunut+RW+07%2C+Kecamatan+Sumur+Bandung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0413" ;
     schema:name "Bank Sampah OH DARLING Kelurahan Kebon Pisang" .
 
 ex:BankSampah_BANDUNG23-0414 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_SumurBandung ;
     schema:address "Jalan Babakan Ciamis, RT. 04 / RW. 07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Unit+BBC+18%2C+RW+07+BABAKAN+CIAMIS%2C+Jalan+Babakan+Ciamis%2C+RT.+04+%2F+RW.+07%2C+Kecamatan+Sumur+Bandung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0414" ;
     schema:name "Bank Sampah Unit BBC 18, RW 07 BABAKAN CIAMIS" .
 
 ex:BankSampah_BANDUNG23-0415 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_SumurBandung ;
     schema:address "Jalan Babakan Ciamis, RT. 02 / RW. 03" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+RSB%2C+RW+03+BABAKAN+CIAMIS%2C+Jalan+Babakan+Ciamis%2C+RT.+02+%2F+RW.+03%2C+Kecamatan+Sumur+Bandung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0415" ;
     schema:name "Bank Sampah RSB, RW 03 BABAKAN CIAMIS" .
 
 ex:BankSampah_BANDUNG23-0416 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_SumurBandung ;
     schema:address "Jl. Patrakomala No. 36a RW 06 Kelurahan Merdeka" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Semut+Merah%2C+Jl.+Patrakomala+No.+36a+RW+06+Kelurahan+Merdeka%2C+Kecamatan+Sumur+Bandung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0416" ;
     schema:name "Bank Sampah Semut Merah" .
 
 ex:BankSampah_BANDUNG23-0417 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "Jl. Alun - Alun Utara No. 211" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Ubersih%2C+Jl.+Alun+-+Alun+Utara+No.+211%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0417" ;
     schema:name "Ubersih" .
 
 ex:BankSampah_BANDUNG23-0418 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "Jl. Simpay Asih RT.05 RW.05" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Makmur+Mandiri%2C+Jl.+Simpay+Asih+RT.05+RW.05%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0418" ;
     schema:name "Makmur Mandiri" .
 
 ex:BankSampah_BANDUNG23-0419 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "RW.09 Cigending" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Mandiri%2C+RW.09+Cigending%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0419" ;
     schema:name "Mandiri" .
 
 ex:BankSampah_BANDUNG23-0420 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "RW.09 Cigending" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Mandiri+Cilik%2C+RW.09+Cigending%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0420" ;
     schema:name "Mandiri Cilik" .
 
 ex:BankSampah_BANDUNG23-0421 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "RW.03 Cigending" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Sampah+Sauyunan%2C+RW.03+Cigending%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0421" ;
     schema:name "Sampah Sauyunan" .
 
 ex:BankSampah_BANDUNG23-0422 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "RW,02" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Andir+Asri%2C+RW%2C02%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0422" ;
     schema:name "Andir Asri" .
 
 ex:BankSampah_BANDUNG23-0423 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "Komp. Griya Winaya RT.05 RW.12" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Winaya+Maju%2C+Komp.+Griya+Winaya+RT.05+RW.12%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0423" ;
     schema:name "Winaya Maju" .
 
 ex:BankSampah_BANDUNG23-0424 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "Buka Tanah RT.01 RW.07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bagja+Mandiri%2C+Buka+Tanah+RT.01+RW.07%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0424" ;
     schema:name "Bagja Mandiri" .
 
 ex:BankSampah_BANDUNG23-0425 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "Pesona Regency RT.06 RW.07" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Sugema%2C+Pesona+Regency+RT.06+RW.07%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0425" ;
     schema:name "Sugema" .
 
 ex:BankSampah_BANDUNG23-0426 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "Cinangka RT.02 RW.05" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Harja+Mandiri%2C+Cinangka+RT.02+RW.05%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0426" ;
     schema:name "Harja Mandiri" .
 
 ex:BankSampah_BANDUNG23-0427 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "Nagrog III Rt 05 Rw 08" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Barokah%2C+Nagrog+III+Rt+05+Rw+08%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0427" ;
     schema:name "Barokah" .
 
 ex:BankSampah_BANDUNG23-0428 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "Babakan Teureup RT 02" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bakteur+10%2FSaluyu+Bakteur%2C+Babakan+Teureup+RT+02%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0428" ;
     schema:name "Bakteur 10/Saluyu Bakteur" .
 
 ex:BankSampah_BANDUNG23-0429 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "RW 10" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Walagri+Resik+Asri%2C+RW+10%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0429" ;
     schema:name "Walagri Resik Asri" .
 
 ex:BankSampah_BANDUNG23-0430 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "Komp. Bukit Indah Pasanggrahan RT 02 RW 13" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Hijau+Lestari%2C+Komp.+Bukit+Indah+Pasanggrahan+RT+02+RW+13%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0430" ;
     schema:name "Hijau Lestari" .
 
 ex:BankSampah_BANDUNG23-0431 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "Kantor Kelurahan Pasanggrahan Jl.AH.Nasution RT 01 RW 03" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Hidayah%2C+Kantor+Kelurahan+Pasanggrahan+Jl.AH.Nasution+RT+01+RW+03%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0431" ;
     schema:name "Hidayah" .
 
 ex:BankSampah_BANDUNG23-0432 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "Paledang rt 03 rw 15" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Mutiara+warga%2C+Paledang+rt+03+rw+15%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0432" ;
     schema:name "Mutiara warga" .
 
 ex:BankSampah_BANDUNG23-0433 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "JL.SIMPAY ASIH RW.04 Pasir Endah" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=RW.04+MANDIRI%2C+JL.SIMPAY+ASIH+RW.04+Pasir+Endah%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0433" ;
     schema:name "RW.04 MANDIRI" .
 
 ex:BankSampah_BANDUNG23-0434 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "RW 04 Cigending" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Hore%2C+RW+04+Cigending%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0434" ;
     schema:name "Hore" .
 
 ex:BankSampah_BANDUNG23-0435 a ex:BankSampah ;
     ex:beradaDiKecamatan ex:Kecamatan_UjungBerung ;
     schema:address "RW 01 Cigending" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Harapan%2C+RW+01+Cigending%2C+Kecamatan+Ujung+Berung%2C+Kota+Bandung"^^xsd:anyURI ;
     schema:identifier "BANDUNG23-0435" ;
     schema:name "Harapan" .
 

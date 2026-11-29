@@ -22,6 +22,7 @@ from __future__ import annotations
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlencode
 
 import pandas as pd
 from rdflib import Graph, Literal, Namespace, URIRef
@@ -79,6 +80,25 @@ def pecah(teks: str | None, pemisah: str) -> list[str]:
     if not teks:
         return []
     return [b for b in (p.strip() for p in re.split(pemisah, teks)) if b and b != "-"]
+
+
+def buat_url_maps(nama: str | None, alamat: str | None, kec: str | None) -> str:
+    """
+    Bentuk URL pencarian Google Maps otomatis dari nama, alamat (jika ada),
+    kecamatan, dan Kota Bandung. Catatan: tautan pencarian otomatis, bukan
+    tautan lokasi terverifikasi.
+    """
+    bagian = [
+        b
+        for b in (
+            nama,
+            alamat,
+            f"Kecamatan {kec}" if kec else None,
+            f"Kota {NAMA_KOTA}",
+        )
+        if b
+    ]
+    return "https://www.google.com/maps/search/?" + urlencode({"api": "1", "query": ", ".join(bagian)})
 
 
 # ---------------------------------------------------------------------------
@@ -141,8 +161,9 @@ def konversi_bank_sampah(g: Graph) -> None:
             else:
                 print(f"  [WARN] {id_ref}: jenis plastik '{kode}' tidak dikenali, dilewati.")
 
-        if url := bersih(row["google_maps_url"]):
-            g.add((bank, SCHEMA.hasMap, Literal(url, datatype=XSD.anyURI)))
+        # Pertahankan URL di CSV jika sudah tersedia; jika kosong, buat URL pencarian Google Maps otomatis
+        url = bersih(row["google_maps_url"]) or buat_url_maps(nama, alamat, kec)
+        g.add((bank, SCHEMA.hasMap, Literal(url, datatype=XSD.anyURI)))
 
 
 def _label_kelas(kelas: URIRef) -> str:
@@ -301,7 +322,7 @@ def main() -> int:
         return len(set(abox.subjects(RDF.type, kelas)))
 
     print("\nRingkasan individu:")
-    print(f"  BankSampah      : {hitung(EX.BankSampah)}")
+    print(f"  BankSampah      : {hitung(EX.BankSampah)} (schema:hasMap: {len(set(abox.subjects(SCHEMA.hasMap, None)))})")
     print(f"  Kecamatan       : {hitung(EX.Kecamatan)}")
     print(f"  Kota            : {hitung(EX.Kota)}")
     print(f"  JenisPlastik    : {sum(hitung(k) for k in RESIN_KE_KELAS.values())}")

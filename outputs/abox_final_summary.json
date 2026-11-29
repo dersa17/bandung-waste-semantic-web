@@ -1,11 +1,11 @@
 {
   "triples": {
     "tbox": 124,
-    "abox_structured": 2365,
+    "abox_structured": 2800,
     "abox_text": 98,
-    "abox_final": 2461,
+    "abox_final": 2896,
     "net_added_triples": 96,
-    "union_tbox_abox_final": 2585
+    "union_tbox_abox_final": 3020
   },
   "individuals_before": {
     "BankSampah": 435,
