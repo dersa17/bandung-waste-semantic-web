@@ -1,0 +1,152 @@
+{
+  "_keterangan": "Gold standard evaluasi Entity Resolution (ER) untuk seluruh 102 mention hasil NER pada datasets/artikel.csv. expected_mode: LINK (tautan pasti ke URI A-Box), CATEGORY_MEMBER (anggota kategori Kode 7 / Other), CANDIDATE_REVIEW (kandidat teratas perlu verifikasi), NO_LINK (ambigu/sub-jenis/di luar cakupan T-Box -> uri=None), NEW_ENTITY (entitas baru / hasil deduplikasi lintas-artikel).",
+  "ART001|teks_kutipan": [
+    {"text": "Kode 7", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_Other"},
+    {"text": "OTHER", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_Other"},
+    {"text": "styrene acrylonitrile", "expected_mode": "CATEGORY_MEMBER", "expected_uri": "ex:JenisPlastik_Other"},
+    {"text": "SAN", "expected_mode": "CATEGORY_MEMBER", "expected_uri": "ex:JenisPlastik_Other"},
+    {"text": "acrylonitrile butadiene styrene", "expected_mode": "CATEGORY_MEMBER", "expected_uri": "ex:JenisPlastik_Other"},
+    {"text": "ABS", "expected_mode": "CATEGORY_MEMBER", "expected_uri": "ex:JenisPlastik_Other"},
+    {"text": "polycarbonate", "expected_mode": "CATEGORY_MEMBER", "expected_uri": "ex:JenisPlastik_Other"},
+    {"text": "PC", "expected_mode": "CATEGORY_MEMBER", "expected_uri": "ex:JenisPlastik_Other"},
+    {"text": "nylon", "expected_mode": "CATEGORY_MEMBER", "expected_uri": "ex:JenisPlastik_Other"}
+  ],
+  "ART001|teks_parafrasa": [
+    {"text": "PET", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PET"},
+    {"text": "PETE", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PET"},
+    {"text": "polyethylene terephthalate", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PET"},
+    {"text": "HDPE", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_HDPE"},
+    {"text": "PE-HD", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_HDPE"},
+    {"text": "PVC", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PVC"},
+    {"text": "V", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PVC"},
+    {"text": "LDPE", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_LDPE"},
+    {"text": "PE-LD", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_LDPE"},
+    {"text": "Kode resin 5", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PP"},
+    {"text": "PP", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PP"},
+    {"text": "kode 6", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PS"},
+    {"text": "PS", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PS"},
+    {"text": "Other", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_Other"},
+    {"text": "PC", "expected_mode": "CATEGORY_MEMBER", "expected_uri": "ex:JenisPlastik_Other"},
+    {"text": "SAN", "expected_mode": "CATEGORY_MEMBER", "expected_uri": "ex:JenisPlastik_Other"},
+    {"text": "ABS", "expected_mode": "CATEGORY_MEMBER", "expected_uri": "ex:JenisPlastik_Other"},
+    {"text": "nilon", "expected_mode": "CATEGORY_MEMBER", "expected_uri": "ex:JenisPlastik_Other"}
+  ],
+  "ART002|teks_kutipan": [
+    {"text": "PET", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PET"},
+    {"text": "LDPE", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_LDPE"}
+  ],
+  "ART002|teks_parafrasa": [
+    {"text": "Kota Bandung", "expected_mode": "LINK", "expected_uri": "ex:Kota_Bandung"},
+    {"text": "PP", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PP"},
+    {"text": "peralatan makan", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_PeralatanMakan"},
+    {"text": "furnitur", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_Furnitur"},
+    {"text": "ember", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_Ember"},
+    {"text": "tutup botol", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_TutupBotol"},
+    {"text": "PET", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PET"},
+    {"text": "LDPE", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_LDPE"}
+  ],
+  "ART003|teks_kutipan": [
+    {"text": "Kecamatan Buahbatu", "expected_mode": "LINK", "expected_uri": "ex:Kecamatan_BuahBatu"},
+    {"text": "Bank Sampah Pinter", "expected_mode": "LINK", "expected_uri": "ex:BankSampah_BANDUNG23-0143"}
+  ],
+  "ART003|teks_parafrasa": [
+    {"text": "Bank Sampah Pinter", "expected_mode": "LINK", "expected_uri": "ex:BankSampah_BANDUNG23-0143"},
+    {"text": "Kecamatan Buahbatu", "expected_mode": "LINK", "expected_uri": "ex:Kecamatan_BuahBatu"},
+    {"text": "Kota Bandung", "expected_mode": "LINK", "expected_uri": "ex:Kota_Bandung"},
+    {"text": "ember campur", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_EmberCampur"}
+  ],
+  "ART004|teks_kutipan": [
+    {"text": "Bank Sampah Resik", "expected_mode": "CANDIDATE_REVIEW", "expected_uri": "ex:BankSampah_BANDUNG23-0059"},
+    {"text": "PET", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PET"},
+    {"text": "Botol plastik", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_BotolPlastik"},
+    {"text": "gelas minuman", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_GelasMinuman"},
+    {"text": "kresek", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_Kresek"}
+  ],
+  "ART004|teks_parafrasa": [
+    {"text": "Bank Sampah Resik", "expected_mode": "CANDIDATE_REVIEW", "expected_uri": "ex:BankSampah_BANDUNG23-0059"},
+    {"text": "Kota Bandung", "expected_mode": "LINK", "expected_uri": "ex:Kota_Bandung"},
+    {"text": "botol PET", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_BotolPET"},
+    {"text": "PET", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PET"}
+  ],
+  "ART005|teks_kutipan": [
+    {"text": "daur ulang dengan mekanis", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Proses_DaurUlangMekanis"}
+  ],
+  "ART005|teks_parafrasa": [
+    {"text": "botol PET", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_BotolPET"},
+    {"text": "PET", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PET"},
+    {"text": "daur ulang mekanis", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Proses_DaurUlangMekanis"},
+    {"text": "pengecilan ukuran", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Proses_PengecilanUkuran"},
+    {"text": "pencucian", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Proses_Pencucian"},
+    {"text": "pengondisian serpihan", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Proses_PengondisianSerpihan"},
+    {"text": "ekstrusi", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Proses_Ekstrusi"},
+    {"text": "granulat PET", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_GranulatPET"},
+    {"text": "PET", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PET"}
+  ],
+  "ART006|teks_kutipan": [
+    {"text": "klem pemegang pipa paralon", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_KlemPemegangPipaParalon"},
+    {"text": "compression molding", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Proses_CompressionMolding"}
+  ],
+  "ART006|teks_parafrasa": [
+    {"text": "PET", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PET"},
+    {"text": "kemasan air mineral", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_KemasanAirMineral"},
+    {"text": "PP", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PP"},
+    {"text": "peralatan rumah tangga", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_PeralatanRumahTangga"},
+    {"text": "klem pipa paralon", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_KlemPemegangPipaParalon"},
+    {"text": "compression molding", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Proses_CompressionMolding"}
+  ],
+  "ART007|teks_kutipan": [
+    {"text": "pipa", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_Pipa"},
+    {"text": "PVC", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PVC"}
+  ],
+  "ART007|teks_parafrasa": [
+    {"text": "pipa", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_Pipa"},
+    {"text": "PVC", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PVC"},
+    {"text": "campuran aspal AC-WC", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_CampuranAspalACWC"},
+    {"text": "metode kering", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Proses_MetodeKering"}
+  ],
+  "ART008|teks_kutipan": [
+    {"text": "HDPE", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_HDPE"},
+    {"text": "High Density Polythylene", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_HDPE"}
+  ],
+  "ART008|teks_parafrasa": [
+    {"text": "HDPE", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_HDPE"},
+    {"text": "paving block", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_PavingBlock"}
+  ],
+  "ART009|teks_kutipan": [
+    {"text": "LDPE", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_LDPE"},
+    {"text": "paving blok beton", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_PavingBlokBeton"}
+  ],
+  "ART009|teks_parafrasa": [
+    {"text": "low-density polyethylene", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_LDPE"},
+    {"text": "LDPE", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_LDPE"},
+    {"text": "paving blok beton", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_PavingBlokBeton"}
+  ],
+  "ART010|teks_kutipan": [
+    {"text": "styrofoam", "expected_mode": "NO_LINK", "expected_uri": null}
+  ],
+  "ART010|teks_parafrasa": [
+    {"text": "styrofoam", "expected_mode": "NO_LINK", "expected_uri": null},
+    {"text": "ekstrusi", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Proses_Ekstrusi"}
+  ],
+  "ART011|teks_kutipan": [],
+  "ART011|teks_parafrasa": [
+    {"text": "poliester staple fiber", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_PoliesterStapleFiber"},
+    {"text": "botol PET", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_BotolPET"},
+    {"text": "PET", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PET"},
+    {"text": "serat", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_Serat"}
+  ],
+  "ART012|teks_kutipan": [
+    {"text": "polietilen", "expected_mode": "NO_LINK", "expected_uri": null},
+    {"text": "polipropilen", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PP"},
+    {"text": "polivinilklorida", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PVC"},
+    {"text": "polisterina", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PS"}
+  ],
+  "ART012|teks_parafrasa": [
+    {"text": "BPOM", "expected_mode": "NO_LINK", "expected_uri": null},
+    {"text": "kemasan pangan", "expected_mode": "NEW_ENTITY", "expected_uri": "ex:Benda_KemasanPangan"},
+    {"text": "polietilen", "expected_mode": "NO_LINK", "expected_uri": null},
+    {"text": "polipropilen", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PP"},
+    {"text": "polivinilklorida", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PVC"},
+    {"text": "polisterina", "expected_mode": "LINK", "expected_uri": "ex:JenisPlastik_PS"}
+  ]
+}

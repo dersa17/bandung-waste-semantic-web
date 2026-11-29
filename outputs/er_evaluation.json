@@ -1,0 +1,522 @@
+{
+  "catatan_metodologis": "Akurasi in-domain diukur pada 102 mention dari 12 artikel rujukan (artikel.csv) dan bukan jaminan generalisasi; uji generalisasi diukur terpisah pada unseen_holdout.",
+  "in_domain": {
+    "baseline_pure_sbert": {
+      "correct": 75,
+      "total": 102,
+      "by_label": {
+        "KODE_RESIN": {
+          "correct": 1,
+          "total": 3,
+          "accuracy": 0.3333
+        },
+        "JENIS_PLASTIK": {
+          "correct": 38,
+          "total": 54,
+          "accuracy": 0.7037
+        },
+        "KOTA": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "BENDA_PLASTIK": {
+          "correct": 21,
+          "total": 25,
+          "accuracy": 0.84
+        },
+        "KECAMATAN": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "BANK_SAMPAH": {
+          "correct": 0,
+          "total": 4,
+          "accuracy": 0.0
+        },
+        "PROSES_DAUR_ULANG": {
+          "correct": 9,
+          "total": 10,
+          "accuracy": 0.9
+        },
+        "ORGANISASI": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        }
+      },
+      "errors": [
+        {
+          "segmen": "ART001|teks_kutipan",
+          "text": "Kode 7",
+          "label": "KODE_RESIN",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:JenisPlastik_Other",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.7809
+        },
+        {
+          "segmen": "ART001|teks_kutipan",
+          "text": "styrene acrylonitrile",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "CATEGORY_MEMBER",
+          "expected_uri": "ex:JenisPlastik_Other",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.4969
+        },
+        {
+          "segmen": "ART001|teks_kutipan",
+          "text": "SAN",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "CATEGORY_MEMBER",
+          "expected_uri": "ex:JenisPlastik_Other",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.5614
+        },
+        {
+          "segmen": "ART001|teks_kutipan",
+          "text": "acrylonitrile butadiene styrene",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "CATEGORY_MEMBER",
+          "expected_uri": "ex:JenisPlastik_Other",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.2582
+        },
+        {
+          "segmen": "ART001|teks_kutipan",
+          "text": "ABS",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "CATEGORY_MEMBER",
+          "expected_uri": "ex:JenisPlastik_Other",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.4841
+        },
+        {
+          "segmen": "ART001|teks_kutipan",
+          "text": "polycarbonate",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "CATEGORY_MEMBER",
+          "expected_uri": "ex:JenisPlastik_Other",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.7665
+        },
+        {
+          "segmen": "ART001|teks_kutipan",
+          "text": "PC",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "CATEGORY_MEMBER",
+          "expected_uri": "ex:JenisPlastik_Other",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.5136
+        },
+        {
+          "segmen": "ART001|teks_kutipan",
+          "text": "nylon",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "CATEGORY_MEMBER",
+          "expected_uri": "ex:JenisPlastik_Other",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.5751
+        },
+        {
+          "segmen": "ART001|teks_parafrasa",
+          "text": "PE-HD",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:JenisPlastik_HDPE",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.6262
+        },
+        {
+          "segmen": "ART001|teks_parafrasa",
+          "text": "V",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:JenisPlastik_PVC",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.7649
+        },
+        {
+          "segmen": "ART001|teks_parafrasa",
+          "text": "PE-LD",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:JenisPlastik_LDPE",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.7131
+        },
+        {
+          "segmen": "ART001|teks_parafrasa",
+          "text": "Kode resin 5",
+          "label": "KODE_RESIN",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:JenisPlastik_PP",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.7533
+        },
+        {
+          "segmen": "ART001|teks_parafrasa",
+          "text": "PC",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "CATEGORY_MEMBER",
+          "expected_uri": "ex:JenisPlastik_Other",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.5136
+        },
+        {
+          "segmen": "ART001|teks_parafrasa",
+          "text": "SAN",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "CATEGORY_MEMBER",
+          "expected_uri": "ex:JenisPlastik_Other",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.5614
+        },
+        {
+          "segmen": "ART001|teks_parafrasa",
+          "text": "ABS",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "CATEGORY_MEMBER",
+          "expected_uri": "ex:JenisPlastik_Other",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.4841
+        },
+        {
+          "segmen": "ART001|teks_parafrasa",
+          "text": "nilon",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "CATEGORY_MEMBER",
+          "expected_uri": "ex:JenisPlastik_Other",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.4897
+        },
+        {
+          "segmen": "ART003|teks_kutipan",
+          "text": "Bank Sampah Pinter",
+          "label": "BANK_SAMPAH",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:BankSampah_BANDUNG23-0143",
+          "pred_status": "RESOLVED_SBERT",
+          "pred_uri": "ex:BankSampah_BANDUNG23-0304",
+          "score": 0.9249
+        },
+        {
+          "segmen": "ART003|teks_parafrasa",
+          "text": "Bank Sampah Pinter",
+          "label": "BANK_SAMPAH",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:BankSampah_BANDUNG23-0143",
+          "pred_status": "RESOLVED_SBERT",
+          "pred_uri": "ex:BankSampah_BANDUNG23-0304",
+          "score": 0.9249
+        },
+        {
+          "segmen": "ART004|teks_kutipan",
+          "text": "Bank Sampah Resik",
+          "label": "BANK_SAMPAH",
+          "expected_mode": "CANDIDATE_REVIEW",
+          "expected_uri": "ex:BankSampah_BANDUNG23-0059",
+          "pred_status": "RESOLVED_SBERT",
+          "pred_uri": "ex:BankSampah_BANDUNG23-0059",
+          "score": 0.918
+        },
+        {
+          "segmen": "ART004|teks_kutipan",
+          "text": "Botol plastik",
+          "label": "BENDA_PLASTIK",
+          "expected_mode": "NEW_ENTITY",
+          "expected_uri": "ex:Benda_BotolPlastik",
+          "pred_status": "RESOLVED_SBERT",
+          "pred_uri": "ex:Produk_BotolDeterjen",
+          "score": 0.9022
+        },
+        {
+          "segmen": "ART004|teks_kutipan",
+          "text": "kresek",
+          "label": "BENDA_PLASTIK",
+          "expected_mode": "NEW_ENTITY",
+          "expected_uri": "ex:Benda_Kresek",
+          "pred_status": "RESOLVED_SBERT",
+          "pred_uri": "ex:Produk_Karpet",
+          "score": 0.8697
+        },
+        {
+          "segmen": "ART004|teks_parafrasa",
+          "text": "Bank Sampah Resik",
+          "label": "BANK_SAMPAH",
+          "expected_mode": "CANDIDATE_REVIEW",
+          "expected_uri": "ex:BankSampah_BANDUNG23-0059",
+          "pred_status": "RESOLVED_SBERT",
+          "pred_uri": "ex:BankSampah_BANDUNG23-0059",
+          "score": 0.918
+        },
+        {
+          "segmen": "ART005|teks_kutipan",
+          "text": "daur ulang dengan mekanis",
+          "label": "PROSES_DAUR_ULANG",
+          "expected_mode": "NEW_ENTITY",
+          "expected_uri": "ex:Proses_DaurUlangMekanis",
+          "pred_status": "NEW_ENTITY",
+          "pred_uri": "ex:Proses_DaurUlangDenganMekanis",
+          "score": 0.0
+        },
+        {
+          "segmen": "ART006|teks_parafrasa",
+          "text": "klem pipa paralon",
+          "label": "BENDA_PLASTIK",
+          "expected_mode": "NEW_ENTITY",
+          "expected_uri": "ex:Benda_KlemPemegangPipaParalon",
+          "pred_status": "NEW_ENTITY",
+          "pred_uri": "ex:Benda_KlemPipaParalon",
+          "score": 0.6725
+        },
+        {
+          "segmen": "ART011|teks_parafrasa",
+          "text": "serat",
+          "label": "BENDA_PLASTIK",
+          "expected_mode": "NEW_ENTITY",
+          "expected_uri": "ex:Benda_Serat",
+          "pred_status": "RESOLVED_SBERT",
+          "pred_uri": "ex:Produk_Sapu",
+          "score": 0.8941
+        },
+        {
+          "segmen": "ART012|teks_kutipan",
+          "text": "polisterina",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:JenisPlastik_PS",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.538
+        },
+        {
+          "segmen": "ART012|teks_parafrasa",
+          "text": "polisterina",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:JenisPlastik_PS",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.538
+        }
+      ],
+      "accuracy": 0.7353
+    },
+    "hybrid_er": {
+      "correct": 102,
+      "total": 102,
+      "by_label": {
+        "KODE_RESIN": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "JENIS_PLASTIK": {
+          "correct": 54,
+          "total": 54,
+          "accuracy": 1.0
+        },
+        "KOTA": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "BENDA_PLASTIK": {
+          "correct": 25,
+          "total": 25,
+          "accuracy": 1.0
+        },
+        "KECAMATAN": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "BANK_SAMPAH": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "PROSES_DAUR_ULANG": {
+          "correct": 10,
+          "total": 10,
+          "accuracy": 1.0
+        },
+        "ORGANISASI": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        }
+      },
+      "errors": [],
+      "accuracy": 1.0
+    }
+  },
+  "unseen_holdout": {
+    "baseline_pure_sbert": {
+      "correct": 9,
+      "total": 14,
+      "by_label": {
+        "BANK_SAMPAH": {
+          "correct": 0,
+          "total": 3,
+          "accuracy": 0.0
+        },
+        "KECAMATAN": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6667
+        },
+        "BENDA_PLASTIK": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "KOTA": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "JENIS_PLASTIK": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75
+        },
+        "KODE_RESIN": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        }
+      },
+      "errors": [
+        {
+          "segmen": "ER_U01|unseen",
+          "text": "Bank Sampah Anggrek",
+          "label": "BANK_SAMPAH",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:BankSampah_BANDUNG23-0024",
+          "pred_status": "RESOLVED_SBERT",
+          "pred_uri": "ex:BankSampah_BANDUNG23-0315",
+          "score": 0.9766
+        },
+        {
+          "segmen": "ER_U01|unseen",
+          "text": "Kecamatan Astanaanyar",
+          "label": "KECAMATAN",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:Kecamatan_AstanaAnyar",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.7726
+        },
+        {
+          "segmen": "ER_U02|unseen",
+          "text": "Bank Sampah Anggrek",
+          "label": "BANK_SAMPAH",
+          "expected_mode": "CANDIDATE_REVIEW",
+          "expected_uri": "ex:BankSampah_BANDUNG23-0024",
+          "pred_status": "RESOLVED_SBERT",
+          "pred_uri": "ex:BankSampah_BANDUNG23-0315",
+          "score": 0.9766
+        },
+        {
+          "segmen": "ER_U03|unseen",
+          "text": "polistirena",
+          "label": "JENIS_PLASTIK",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:JenisPlastik_PS",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.6775
+        },
+        {
+          "segmen": "ER_U04|unseen",
+          "text": "Bank Sampah Maleber Juara",
+          "label": "BANK_SAMPAH",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:BankSampah_BANDUNG23-0002",
+          "pred_status": "UNRESOLVED",
+          "pred_uri": null,
+          "score": 0.8466
+        }
+      ],
+      "accuracy": 0.6429
+    },
+    "hybrid_er": {
+      "correct": 12,
+      "total": 14,
+      "by_label": {
+        "BANK_SAMPAH": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6667
+        },
+        "KECAMATAN": {
+          "correct": 2,
+          "total": 3,
+          "accuracy": 0.6667
+        },
+        "BENDA_PLASTIK": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "KOTA": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "JENIS_PLASTIK": {
+          "correct": 4,
+          "total": 4,
+          "accuracy": 1.0
+        },
+        "KODE_RESIN": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        }
+      },
+      "errors": [
+        {
+          "segmen": "ER_U01|unseen",
+          "text": "Bank Sampah Anggrek",
+          "label": "BANK_SAMPAH",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:BankSampah_BANDUNG23-0024",
+          "pred_status": "CANDIDATE_REVIEW",
+          "pred_uri": "ex:BankSampah_BANDUNG23-0343",
+          "score": 1.0
+        },
+        {
+          "segmen": "ER_U01|unseen",
+          "text": "Kecamatan Astanaanyar",
+          "label": "KECAMATAN",
+          "expected_mode": "LINK",
+          "expected_uri": "ex:Kecamatan_AstanaAnyar",
+          "pred_status": "UNRESOLVED_AMBIGUOUS",
+          "pred_uri": null,
+          "score": 0.7726
+        }
+      ],
+      "accuracy": 0.8571
+    }
+  }
+}
