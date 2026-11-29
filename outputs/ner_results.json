@@ -17,7 +17,18 @@
       "ORGANISASI"
     ],
     "total_artikel": 12,
-    "total_segmen": 24
+    "total_segmen": 24,
+    "total_entitas": 102,
+    "distribusi_label": {
+      "KODE_RESIN": 3,
+      "JENIS_PLASTIK": 54,
+      "KOTA": 3,
+      "BENDA_PLASTIK": 25,
+      "KECAMATAN": 2,
+      "BANK_SAMPAH": 4,
+      "PROSES_DAUR_ULANG": 10,
+      "ORGANISASI": 1
+    }
   },
   "artikel": [
     {
@@ -37,7 +48,7 @@
             "Ada empat jenis plastik yang termasuk dalam kategori ini, yaitu styrene acrylonitrile (SAN), acrylonitrile butadiene styrene (ABS), polycarbonate (PC) dan nylon)."
           ],
           "token_count": 37,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "Kode 7",
               "word": "kode 7",
@@ -127,63 +138,7 @@
               "end": 180
             }
           ],
-          "entities_primary": [
-            {
-              "text": "Kode 7",
-              "label": "KODE_RESIN",
-              "start_char": 0,
-              "end_char": 6
-            },
-            {
-              "text": "OTHER",
-              "label": "JENIS_PLASTIK",
-              "start_char": 13,
-              "end_char": 18
-            },
-            {
-              "text": "styrene acrylonitrile",
-              "label": "JENIS_PLASTIK",
-              "start_char": 84,
-              "end_char": 105
-            },
-            {
-              "text": "SAN",
-              "label": "JENIS_PLASTIK",
-              "start_char": 107,
-              "end_char": 110
-            },
-            {
-              "text": "acrylonitrile butadiene styrene",
-              "label": "JENIS_PLASTIK",
-              "start_char": 113,
-              "end_char": 144
-            },
-            {
-              "text": "ABS",
-              "label": "JENIS_PLASTIK",
-              "start_char": 146,
-              "end_char": 149
-            },
-            {
-              "text": "polycarbonate",
-              "label": "JENIS_PLASTIK",
-              "start_char": 152,
-              "end_char": 165
-            },
-            {
-              "text": "PC",
-              "label": "JENIS_PLASTIK",
-              "start_char": 167,
-              "end_char": 169
-            },
-            {
-              "text": "nylon",
-              "label": "JENIS_PLASTIK",
-              "start_char": 175,
-              "end_char": 180
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "Kode 7",
               "label": "KODE_RESIN",
@@ -307,7 +262,7 @@
             "Kategori Other mencakup antara lain PC, SAN, ABS, dan nilon."
           ],
           "token_count": 54,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "PET",
               "word": "pet",
@@ -445,117 +400,7 @@
               "end": 258
             }
           ],
-          "entities_primary": [
-            {
-              "text": "PET",
-              "label": "JENIS_PLASTIK",
-              "start_char": 0,
-              "end_char": 3
-            },
-            {
-              "text": "PETE",
-              "label": "JENIS_PLASTIK",
-              "start_char": 25,
-              "end_char": 29
-            },
-            {
-              "text": "polyethylene terephthalate",
-              "label": "JENIS_PLASTIK",
-              "start_char": 35,
-              "end_char": 61
-            },
-            {
-              "text": "HDPE",
-              "label": "JENIS_PLASTIK",
-              "start_char": 63,
-              "end_char": 67
-            },
-            {
-              "text": "PE-HD",
-              "label": "JENIS_PLASTIK",
-              "start_char": 85,
-              "end_char": 90
-            },
-            {
-              "text": "PVC",
-              "label": "JENIS_PLASTIK",
-              "start_char": 92,
-              "end_char": 95
-            },
-            {
-              "text": "V",
-              "label": "JENIS_PLASTIK",
-              "start_char": 110,
-              "end_char": 111
-            },
-            {
-              "text": "LDPE",
-              "label": "JENIS_PLASTIK",
-              "start_char": 123,
-              "end_char": 127
-            },
-            {
-              "text": "PE-LD",
-              "label": "JENIS_PLASTIK",
-              "start_char": 141,
-              "end_char": 146
-            },
-            {
-              "text": "Kode resin 5",
-              "label": "KODE_RESIN",
-              "start_char": 148,
-              "end_char": 160
-            },
-            {
-              "text": "PP",
-              "label": "JENIS_PLASTIK",
-              "start_char": 171,
-              "end_char": 173
-            },
-            {
-              "text": "kode 6",
-              "label": "KODE_RESIN",
-              "start_char": 178,
-              "end_char": 184
-            },
-            {
-              "text": "PS",
-              "label": "JENIS_PLASTIK",
-              "start_char": 195,
-              "end_char": 197
-            },
-            {
-              "text": "Other",
-              "label": "JENIS_PLASTIK",
-              "start_char": 208,
-              "end_char": 213
-            },
-            {
-              "text": "PC",
-              "label": "JENIS_PLASTIK",
-              "start_char": 235,
-              "end_char": 237
-            },
-            {
-              "text": "SAN",
-              "label": "JENIS_PLASTIK",
-              "start_char": 239,
-              "end_char": 242
-            },
-            {
-              "text": "ABS",
-              "label": "JENIS_PLASTIK",
-              "start_char": 244,
-              "end_char": 247
-            },
-            {
-              "text": "nilon",
-              "label": "JENIS_PLASTIK",
-              "start_char": 253,
-              "end_char": 258
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "PET",
               "label": "JENIS_PLASTIK",
@@ -793,7 +638,7 @@
             "Produk lainnya yang banyak ditemukan memiliki resin kode PET dan LDPE."
           ],
           "token_count": 12,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "resin kode PET",
               "word": "resin kode pet",
@@ -811,21 +656,7 @@
               "end": 69
             }
           ],
-          "entities_primary": [
-            {
-              "text": "PET",
-              "label": "JENIS_PLASTIK",
-              "start_char": 57,
-              "end_char": 60
-            },
-            {
-              "text": "LDPE",
-              "label": "JENIS_PLASTIK",
-              "start_char": 65,
-              "end_char": 69
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "PET",
               "label": "JENIS_PLASTIK",
@@ -859,7 +690,7 @@
             "PET serta LDPE juga banyak ditemukan."
           ],
           "token_count": 32,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "bank sampah",
               "word": "bank sampah",
@@ -917,57 +748,7 @@
               "end": 166
             }
           ],
-          "entities_primary": [
-            {
-              "text": "Kota Bandung",
-              "label": "KOTA",
-              "start_char": 40,
-              "end_char": 52
-            },
-            {
-              "text": "PP",
-              "label": "JENIS_PLASTIK",
-              "start_char": 78,
-              "end_char": 80
-            },
-            {
-              "text": "peralatan makan",
-              "label": "BENDA_PLASTIK",
-              "start_char": 102,
-              "end_char": 117
-            },
-            {
-              "text": "furnitur",
-              "label": "BENDA_PLASTIK",
-              "start_char": 119,
-              "end_char": 127
-            },
-            {
-              "text": "ember",
-              "label": "BENDA_PLASTIK",
-              "start_char": 129,
-              "end_char": 134
-            },
-            {
-              "text": "tutup botol",
-              "label": "BENDA_PLASTIK",
-              "start_char": 139,
-              "end_char": 150
-            },
-            {
-              "text": "PET",
-              "label": "JENIS_PLASTIK",
-              "start_char": 152,
-              "end_char": 155
-            },
-            {
-              "text": "LDPE",
-              "label": "JENIS_PLASTIK",
-              "start_char": 162,
-              "end_char": 166
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "Kota Bandung",
               "label": "KOTA",
@@ -1085,7 +866,7 @@
             "Kecamatan Buahbatu mengelola Bank Sampah Pinter"
           ],
           "token_count": 6,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "Kecamatan Buahbatu",
               "word": "kecamatan buahbatu",
@@ -1111,21 +892,7 @@
               "end": 40
             }
           ],
-          "entities_primary": [
-            {
-              "text": "Kecamatan Buahbatu",
-              "label": "KECAMATAN",
-              "start_char": 0,
-              "end_char": 18
-            },
-            {
-              "text": "Bank Sampah Pinter",
-              "label": "BANK_SAMPAH",
-              "start_char": 29,
-              "end_char": 47
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "Kecamatan Buahbatu",
               "label": "KECAMATAN",
@@ -1160,7 +927,7 @@
             "Jenis sampah dalam kegiatan penimbangan mencakup plastik, ember campur, logam, kertas dan botol kaca."
           ],
           "token_count": 29,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "Bank Sampah Pinter",
               "word": "bank sampah pinter",
@@ -1218,33 +985,7 @@
               "end": 165
             }
           ],
-          "entities_primary": [
-            {
-              "text": "Bank Sampah Pinter",
-              "label": "BANK_SAMPAH",
-              "start_char": 0,
-              "end_char": 18
-            },
-            {
-              "text": "Kecamatan Buahbatu",
-              "label": "KECAMATAN",
-              "start_char": 31,
-              "end_char": 49
-            },
-            {
-              "text": "Kota Bandung",
-              "label": "KOTA",
-              "start_char": 51,
-              "end_char": 63
-            },
-            {
-              "text": "ember campur",
-              "label": "BENDA_PLASTIK",
-              "start_char": 123,
-              "end_char": 135
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "Bank Sampah Pinter",
               "label": "BANK_SAMPAH",
@@ -1316,7 +1057,7 @@
             "Bank Sampah Resik menerima dus, PET (Botol plastik) bersih dan kotor, gelas minuman, macam-macam plastik, kresek, botol kaca hingga arsip."
           ],
           "token_count": 28,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "Bank Sampah Resik",
               "word": "bank sampah resik",
@@ -1382,39 +1123,7 @@
               "end": 124
             }
           ],
-          "entities_primary": [
-            {
-              "text": "Bank Sampah Resik",
-              "label": "BANK_SAMPAH",
-              "start_char": 0,
-              "end_char": 17
-            },
-            {
-              "text": "PET",
-              "label": "JENIS_PLASTIK",
-              "start_char": 32,
-              "end_char": 35
-            },
-            {
-              "text": "Botol plastik",
-              "label": "BENDA_PLASTIK",
-              "start_char": 37,
-              "end_char": 50
-            },
-            {
-              "text": "gelas minuman",
-              "label": "BENDA_PLASTIK",
-              "start_char": 70,
-              "end_char": 83
-            },
-            {
-              "text": "kresek",
-              "label": "BENDA_PLASTIK",
-              "start_char": 106,
-              "end_char": 112
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "Bank Sampah Resik",
               "label": "BANK_SAMPAH",
@@ -1485,7 +1194,7 @@
             "Bank sampah tersebut juga menerima beberapa jenis sampah nonplastik."
           ],
           "token_count": 31,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "2021",
               "word": "2021",
@@ -1527,27 +1236,7 @@
               "end": 139
             }
           ],
-          "entities_primary": [
-            {
-              "text": "Bank Sampah Resik",
-              "label": "BANK_SAMPAH",
-              "start_char": 29,
-              "end_char": 46
-            },
-            {
-              "text": "Kota Bandung",
-              "label": "KOTA",
-              "start_char": 50,
-              "end_char": 62
-            },
-            {
-              "text": "botol PET",
-              "label": "BENDA_PLASTIK",
-              "start_char": 83,
-              "end_char": 92
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "Bank Sampah Resik",
               "label": "BANK_SAMPAH",
@@ -1618,16 +1307,8 @@
             "Proses yang digunakan dalam pendauran ulang yang akan dilakukan ini adalah proses daur ulang dengan mekanis."
           ],
           "token_count": 17,
-          "bert_baseline_ents": [],
-          "entities_primary": [
-            {
-              "text": "daur ulang dengan mekanis",
-              "label": "PROSES_DAUR_ULANG",
-              "start_char": 82,
-              "end_char": 107
-            }
-          ],
-          "entities_all": [
+          "indobert_raw": [],
+          "entities": [
             {
               "text": "daur ulang dengan mekanis",
               "label": "PROSES_DAUR_ULANG",
@@ -1649,7 +1330,7 @@
             "Pada rancangan tersebut, ekstrusi menghasilkan granulat PET."
           ],
           "token_count": 26,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "botol PET",
               "word": "botol pet",
@@ -1667,51 +1348,7 @@
               "end": 184
             }
           ],
-          "entities_primary": [
-            {
-              "text": "botol PET",
-              "label": "BENDA_PLASTIK",
-              "start_char": 21,
-              "end_char": 30
-            },
-            {
-              "text": "daur ulang mekanis",
-              "label": "PROSES_DAUR_ULANG",
-              "start_char": 43,
-              "end_char": 61
-            },
-            {
-              "text": "pengecilan ukuran",
-              "label": "PROSES_DAUR_ULANG",
-              "start_char": 69,
-              "end_char": 86
-            },
-            {
-              "text": "pencucian",
-              "label": "PROSES_DAUR_ULANG",
-              "start_char": 88,
-              "end_char": 97
-            },
-            {
-              "text": "pengondisian serpihan",
-              "label": "PROSES_DAUR_ULANG",
-              "start_char": 102,
-              "end_char": 123
-            },
-            {
-              "text": "ekstrusi",
-              "label": "PROSES_DAUR_ULANG",
-              "start_char": 150,
-              "end_char": 158
-            },
-            {
-              "text": "granulat PET",
-              "label": "BENDA_PLASTIK",
-              "start_char": 172,
-              "end_char": 184
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "botol PET",
               "label": "BENDA_PLASTIK",
@@ -1841,7 +1478,7 @@
             "menaikkan nilai tambah sampah plastik menjadi produk klem pemegang pipa paralon dengan proses compression molding"
           ],
           "token_count": 15,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "sampah plastik",
               "word": "sampah plastik",
@@ -1859,21 +1496,7 @@
               "end": 79
             }
           ],
-          "entities_primary": [
-            {
-              "text": "klem pemegang pipa paralon",
-              "label": "BENDA_PLASTIK",
-              "start_char": 53,
-              "end_char": 79
-            },
-            {
-              "text": "compression molding",
-              "label": "PROSES_DAUR_ULANG",
-              "start_char": 94,
-              "end_char": 113
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "klem pemegang pipa paralon",
               "label": "BENDA_PLASTIK",
@@ -1907,7 +1530,7 @@
             "Metode pembentukan produk dalam penelitian tersebut adalah compression molding."
           ],
           "token_count": 32,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "PET",
               "word": "pet",
@@ -1941,45 +1564,7 @@
               "end": 197
             }
           ],
-          "entities_primary": [
-            {
-              "text": "PET",
-              "label": "JENIS_PLASTIK",
-              "start_char": 7,
-              "end_char": 10
-            },
-            {
-              "text": "kemasan air mineral",
-              "label": "BENDA_PLASTIK",
-              "start_char": 16,
-              "end_char": 35
-            },
-            {
-              "text": "PP",
-              "label": "JENIS_PLASTIK",
-              "start_char": 47,
-              "end_char": 49
-            },
-            {
-              "text": "peralatan rumah tangga",
-              "label": "BENDA_PLASTIK",
-              "start_char": 55,
-              "end_char": 77
-            },
-            {
-              "text": "klem pipa paralon",
-              "label": "BENDA_PLASTIK",
-              "start_char": 115,
-              "end_char": 132
-            },
-            {
-              "text": "compression molding",
-              "label": "PROSES_DAUR_ULANG",
-              "start_char": 193,
-              "end_char": 212
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "PET",
               "label": "JENIS_PLASTIK",
@@ -2072,7 +1657,7 @@
             "Limbah pipa yang terbuat dari plastik PVC menjadi bahan yang digunakan."
           ],
           "token_count": 12,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "plastik PVC",
               "word": "plastik pvc",
@@ -2082,21 +1667,7 @@
               "end": 41
             }
           ],
-          "entities_primary": [
-            {
-              "text": "pipa",
-              "label": "BENDA_PLASTIK",
-              "start_char": 7,
-              "end_char": 11
-            },
-            {
-              "text": "PVC",
-              "label": "JENIS_PLASTIK",
-              "start_char": 38,
-              "end_char": 41
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "pipa",
               "label": "BENDA_PLASTIK",
@@ -2130,7 +1701,7 @@
             "Plastik tersebut dimasukkan melalui metode kering dan karakteristik campurannya diuji."
           ],
           "token_count": 26,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "PVC",
               "word": "pvc",
@@ -2148,33 +1719,7 @@
               "end": 90
             }
           ],
-          "entities_primary": [
-            {
-              "text": "pipa",
-              "label": "BENDA_PLASTIK",
-              "start_char": 29,
-              "end_char": 33
-            },
-            {
-              "text": "PVC",
-              "label": "JENIS_PLASTIK",
-              "start_char": 43,
-              "end_char": 46
-            },
-            {
-              "text": "campuran aspal AC-WC",
-              "label": "BENDA_PLASTIK",
-              "start_char": 70,
-              "end_char": 90
-            },
-            {
-              "text": "metode kering",
-              "label": "PROSES_DAUR_ULANG",
-              "start_char": 128,
-              "end_char": 141
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "pipa",
               "label": "BENDA_PLASTIK",
@@ -2243,7 +1788,7 @@
             "Sampah plastik yang bisa digunakan untuk menggantikan semen merupakan jenis sampah HDPE (High Density Polythylene)"
           ],
           "token_count": 17,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "Sampah plastik",
               "word": "sampah plastik",
@@ -2277,21 +1822,7 @@
               "end": 113
             }
           ],
-          "entities_primary": [
-            {
-              "text": "HDPE",
-              "label": "JENIS_PLASTIK",
-              "start_char": 83,
-              "end_char": 87
-            },
-            {
-              "text": "High Density Polythylene",
-              "label": "JENIS_PLASTIK",
-              "start_char": 89,
-              "end_char": 113
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "HDPE",
               "label": "JENIS_PLASTIK",
@@ -2325,7 +1856,7 @@
             "Kuat tekan serta daya serap air produk diuji dengan variasi komposisi bahan."
           ],
           "token_count": 26,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "HDPE",
               "word": "hdpe",
@@ -2359,21 +1890,7 @@
               "end": 99
             }
           ],
-          "entities_primary": [
-            {
-              "text": "HDPE",
-              "label": "JENIS_PLASTIK",
-              "start_char": 42,
-              "end_char": 46
-            },
-            {
-              "text": "paving block",
-              "label": "BENDA_PLASTIK",
-              "start_char": 87,
-              "end_char": 99
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "HDPE",
               "label": "JENIS_PLASTIK",
@@ -2418,7 +1935,7 @@
             "Pada penelitian ini limbah plastik jenis LDPE digunakan untuk pembuatan paving blok beton digunakan sebagai pengganti agregat beton."
           ],
           "token_count": 19,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "LDPE",
               "word": "ldpe",
@@ -2444,21 +1961,7 @@
               "end": 89
             }
           ],
-          "entities_primary": [
-            {
-              "text": "LDPE",
-              "label": "JENIS_PLASTIK",
-              "start_char": 41,
-              "end_char": 45
-            },
-            {
-              "text": "paving blok beton",
-              "label": "BENDA_PLASTIK",
-              "start_char": 72,
-              "end_char": 89
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "LDPE",
               "label": "JENIS_PLASTIK",
@@ -2492,7 +1995,7 @@
             "Sampel produk kemudian diuji densitas dan kuat tekannya."
           ],
           "token_count": 28,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "low-density polyethylene",
               "word": "low - density polyethylene",
@@ -2518,27 +2021,7 @@
               "end": 139
             }
           ],
-          "entities_primary": [
-            {
-              "text": "low-density polyethylene",
-              "label": "JENIS_PLASTIK",
-              "start_char": 27,
-              "end_char": 51
-            },
-            {
-              "text": "LDPE",
-              "label": "JENIS_PLASTIK",
-              "start_char": 57,
-              "end_char": 61
-            },
-            {
-              "text": "paving blok beton",
-              "label": "BENDA_PLASTIK",
-              "start_char": 122,
-              "end_char": 139
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "low-density polyethylene",
               "label": "JENIS_PLASTIK",
@@ -2596,7 +2079,7 @@
             "Mesin ini dapat mengolah limbah styrofoam menjadi bahan baku produk berbahan plastik."
           ],
           "token_count": 13,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "styrofoam",
               "word": "styrofoam",
@@ -2606,15 +2089,7 @@
               "end": 41
             }
           ],
-          "entities_primary": [
-            {
-              "text": "styrofoam",
-              "label": "JENIS_PLASTIK",
-              "start_char": 32,
-              "end_char": 41
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "styrofoam",
               "label": "JENIS_PLASTIK",
@@ -2637,7 +2112,7 @@
             "Pengujian proses diarahkan untuk memperoleh keluaran plastik padat yang dapat digunakan sebagai bahan baku."
           ],
           "token_count": 25,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "styrofoam",
               "word": "styrofoam",
@@ -2647,21 +2122,7 @@
               "end": 58
             }
           ],
-          "entities_primary": [
-            {
-              "text": "styrofoam",
-              "label": "JENIS_PLASTIK",
-              "start_char": 49,
-              "end_char": 58
-            },
-            {
-              "text": "ekstrusi",
-              "label": "PROSES_DAUR_ULANG",
-              "start_char": 76,
-              "end_char": 84
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "styrofoam",
               "label": "JENIS_PLASTIK",
@@ -2707,9 +2168,8 @@
             "Material yang digunakan dalam pembuatan produk harus lolos uji laboratorium dan memenuhi standar produksi."
           ],
           "token_count": 15,
-          "bert_baseline_ents": [],
-          "entities_primary": [],
-          "entities_all": []
+          "indobert_raw": [],
+          "entities": []
         },
         "teks_parafrasa": {
           "text": "Kajian pembuatan poliester staple fiber dari botol PET daur ulang menelaah cacat produk serat. Kualitas serpihan daur ulang dan kondisi pendinginan menjadi faktor yang diperiksa dalam pengendalian mutu produk.",
@@ -2718,7 +2178,7 @@
             "Kualitas serpihan daur ulang dan kondisi pendinginan menjadi faktor yang diperiksa dalam pengendalian mutu produk."
           ],
           "token_count": 31,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "poliester staple fiber",
               "word": "poliester staple fiber",
@@ -2736,27 +2196,7 @@
               "end": 54
             }
           ],
-          "entities_primary": [
-            {
-              "text": "poliester staple fiber",
-              "label": "BENDA_PLASTIK",
-              "start_char": 17,
-              "end_char": 39
-            },
-            {
-              "text": "botol PET",
-              "label": "BENDA_PLASTIK",
-              "start_char": 45,
-              "end_char": 54
-            },
-            {
-              "text": "serat",
-              "label": "BENDA_PLASTIK",
-              "start_char": 88,
-              "end_char": 93
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "poliester staple fiber",
               "label": "BENDA_PLASTIK",
@@ -2825,7 +2265,7 @@
             "Jenis polimer yang banyak digunakan adalah polietilen, polipropilen, polivinilklorida dan polisterina."
           ],
           "token_count": 14,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "polietilen",
               "word": "polietilen",
@@ -2859,33 +2299,7 @@
               "end": 101
             }
           ],
-          "entities_primary": [
-            {
-              "text": "polietilen",
-              "label": "JENIS_PLASTIK",
-              "start_char": 43,
-              "end_char": 53
-            },
-            {
-              "text": "polipropilen",
-              "label": "JENIS_PLASTIK",
-              "start_char": 55,
-              "end_char": 67
-            },
-            {
-              "text": "polivinilklorida",
-              "label": "JENIS_PLASTIK",
-              "start_char": 69,
-              "end_char": 85
-            },
-            {
-              "text": "polisterina",
-              "label": "JENIS_PLASTIK",
-              "start_char": 90,
-              "end_char": 101
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "polietilen",
               "label": "JENIS_PLASTIK",
@@ -2947,7 +2361,7 @@
             "Istilah polietilen, polipropilen, polivinilklorida dan polisterina muncul sebagai nama polimer dalam pembahasan tersebut."
           ],
           "token_count": 27,
-          "bert_baseline_ents": [
+          "indobert_raw": [
             {
               "text": "BP",
               "word": "bp",
@@ -3005,45 +2419,7 @@
               "end": 137
             }
           ],
-          "entities_primary": [
-            {
-              "text": "BPOM",
-              "label": "ORGANISASI",
-              "start_char": 0,
-              "end_char": 4
-            },
-            {
-              "text": "kemasan pangan",
-              "label": "BENDA_PLASTIK",
-              "start_char": 34,
-              "end_char": 48
-            },
-            {
-              "text": "polietilen",
-              "label": "JENIS_PLASTIK",
-              "start_char": 79,
-              "end_char": 89
-            },
-            {
-              "text": "polipropilen",
-              "label": "JENIS_PLASTIK",
-              "start_char": 91,
-              "end_char": 103
-            },
-            {
-              "text": "polivinilklorida",
-              "label": "JENIS_PLASTIK",
-              "start_char": 105,
-              "end_char": 121
-            },
-            {
-              "text": "polisterina",
-              "label": "JENIS_PLASTIK",
-              "start_char": 126,
-              "end_char": 137
-            }
-          ],
-          "entities_all": [
+          "entities": [
             {
               "text": "BPOM",
               "label": "ORGANISASI",

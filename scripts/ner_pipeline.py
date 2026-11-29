@@ -1,30 +1,51 @@
 """
-Tahap 2 (Bagian 2) - Modul Pipeline NER Hybrid (spaCy + IndoBERT Transformer + Custom Domain NER).
+===============================================================================
+TAHAP 2 (BAGIAN 2) — MODUL PIPELINE NER
+(spaCy + IndoBERT Transformer + Kamus & Pola Domain)
+===============================================================================
 
-Arsitektur pipeline pada spaCy (`spacy.blank("id")`):
-  1. Tokenizer + Sentencizer   : pemecahan kalimat dan token Bahasa Indonesia.
-  2. Komponen `indobert_ner`   : model Transformer Bahasa Indonesia
-                                 (`cahya/bert-base-indonesian-NER`) untuk deteksi
-                                 entitas kontekstual (ORG, GPE, LOC, PRD, dll.)
-                                 beserta skor kepercayaan.
-  3. Komponen `domain_ner`     : pengenalan entitas khusus domain daur ulang plastik
-                                 menggunakan:
-                                 - Gazetteer dinamis dari `data_abox_structured.ttl` (RDFLib)
-                                 - Kamus standar polimer/proses/benda (`resources/domain_lexicon.json`)
-                                 - Pola gramatikal/kontekstual (spaCy `Matcher`)
-                                 - Pemetaan & penyaringan kandidat dari IndoBERT
-  4. Penggabungan hasil:
-     - `doc._.bert_raw_ents`   : output mentah IndoBERT (untuk komparasi baseline di BAB III).
-     - `doc.spans["domain"]`   : seluruh entitas domain (mendukung entitas bersarang/nested,
-                                 mis. "botol PET" [BENDA_PLASTIK] & "PET" [JENIS_PLASTIK]).
-     - `doc._.domain_ents_meta`: metadata sumber & skor tiap entitas di `doc.spans["domain"]`.
-     - `doc.ents`              : entitas primer non-overlapping (standar API spaCy).
+Tujuan Modul:
+  Mengekstrak entitas domain daur ulang plastik dan bank sampah dari teks
+  mentah berbahasa Indonesia agar dapat dipetakan ke URI A-Box pada tahap
+  Entity Resolution (ER) dan diekstrak relasinya pada tahap Relation
+  Extraction (RE).
+
+Alur Eksekusi Pipeline di dalam `spacy.blank("id")`:
+  Teks Mentah (str)
+      │
+      ▼
+  [0] Tokenizer + Sentencizer (bawaan spaCy Bahasa Indonesia)
+      │  Memecah paragraf menjadi token kata dan segmen kalimat.
+      │  (Catatan: spaCy 3.8 tidak memiliki model dependency parser resmi
+      │   Bahasa Indonesia; analisis hubungan antar-entitas ditangani pada
+      │   tahap RE memakai segmentasi kalimat + SBERT Serialization terhadap
+      │   Object Property T-Box sesuai materi perkuliahan.)
+      ▼
+  [1] Komponen `indobert_ner` (IndoBertNerComponent)
+      │  Menjalankan model Transformer `cahya/bert-base-indonesian-NER`
+      │  untuk deteksi entitas kontekstual (ORG, GPE, LOC, PRD, dll.) beserta
+      │  skor kepercayaannya, lalu menyimpannya di `doc._.bert_raw_ents`.
+      ▼
+  [2] Komponen `domain_ner` (DomainNerComponent)
+      │  Melengkapi dan menyelaraskan hasil IndoBERT ke skema label ontologi
+      │  menggunakan:
+      │    (a) Gazetteer dinamis dari `data_abox_structured.ttl` (via RDFLib)
+      │    (b) Kamus domain standar (`resources/domain_lexicon.json`)
+      │    (c) Pola token kontekstual spaCy (`Matcher`)
+      ▼
+  [3] Output pada Objek `doc` spaCy:
+      - `doc._.bert_raw_ents`   : prediksi mentah IndoBERT (untuk log NER).
+      - `doc.spans["domain"]`   : seluruh entitas domain, mendukung entitas
+                                  bersarang (nested), mis. "botol PET"
+                                  [BENDA_PLASTIK] & "PET" [JENIS_PLASTIK].
+      - `doc._.domain_ents_meta`: metadata lengkap tiap entitas (teks, label,
+                                  offset, sumber deteksi, dan skor IndoBERT).
+      - `doc.ents`              : versi non-overlapping (standar API spaCy).
 """
 
 from __future__ import annotations
 
 import json
-import re
 from pathlib import Path
 from typing import Any
 
@@ -37,6 +58,9 @@ from spacy.tokens import Doc, Span
 from spacy.util import filter_spans
 from transformers import pipeline as hf_pipeline
 
+# ---------------------------------------------------------------------------
+# Konfigurasi Path, Namespace RDF, Model IndoBERT, dan Skema Label Domain
+# ---------------------------------------------------------------------------
 ROOT = Path(__file__).resolve().parents[1]
 ABOX_STRUCTURED_PATH = ROOT / "data_abox_structured.ttl"
 LEXICON_PATH = ROOT / "resources" / "domain_lexicon.json"
@@ -46,29 +70,32 @@ SCHEMA = Namespace("https://schema.org/")
 
 MODEL_BERT_ID = "cahya/bert-base-indonesian-NER"
 
-# Skema label entitas domain (selaras dengan kelas/properti di ontology_tbox.ttl)
+# Skema 8 label entitas domain (selaras dengan kelas & properti di ontology_tbox.ttl)
 DOMAIN_LABELS = (
     "BANK_SAMPAH",       # -> ex:BankSampah
     "KECAMATAN",         # -> ex:Kecamatan
     "KOTA",              # -> ex:Kota
-    "JENIS_PLASTIK",     # -> ex:JenisPlastik (PET..Other)
-    "KODE_RESIN",        # -> ex:kodeResin (1..7, di-resolve ke JenisPlastik pada ER)
+    "JENIS_PLASTIK",     # -> subkelas ex:JenisPlastik (PET, HDPE, PVC, LDPE, PP, PS, Other)
+    "KODE_RESIN",        # -> ex:kodeResin (1..7; ditautkan ke JenisPlastik pada ER)
     "PROSES_DAUR_ULANG", # -> ex:ProsesDaurUlang
-    "BENDA_PLASTIK",     # -> ex:ContohSampahPlastik / ex:ProdukDaurUlang (dipisah pada RE)
-    "ORGANISASI",        # -> entitas lembaga non-bank-sampah (konteks sumber, mis. BPOM)
+    "BENDA_PLASTIK",     # -> dipisah saat RE menjadi ex:ContohSampahPlastik vs ex:ProdukDaurUlang
+    "ORGANISASI",        # -> lembaga non-bank-sampah (mis. BPOM; mencegah salah kelas BankSampah)
 )
 
-# Registrasi atribut ekstensi spaCy Doc (idempoten)
+# Registrasi atribut ekstensi kustom pada spaCy `Doc` (idempoten agar aman di-import ulang)
 if not Doc.has_extension("bert_raw_ents"):
     Doc.set_extension("bert_raw_ents", default=[])
 if not Doc.has_extension("domain_ents_meta"):
     Doc.set_extension("domain_ents_meta", default=[])
 
 
+# ---------------------------------------------------------------------------
+# Utilitas Pemuatan Pengetahuan Domain (Gazetteer A-Box & Domain Lexicon)
+# ---------------------------------------------------------------------------
 def muat_gazetteer_abox(abox_path: Path = ABOX_STRUCTURED_PATH) -> dict[str, set[str]]:
     """
-    Muat daftar nama entitas terstruktur secara dinamis dari `data_abox_structured.ttl`
-    menggunakan RDFLib agar kamus NER selalu sinkron dengan A-Box terstruktur.
+    Muat daftar nama entitas secara dinamis dari `data_abox_structured.ttl` via RDFLib
+    agar kamus NER selalu sinkron dengan A-Box terstruktur (tanpa hardcode nama bank/kecamatan).
     """
     g = Graph().parse(abox_path, format="turtle")
     hasil: dict[str, set[str]] = {
@@ -79,34 +106,32 @@ def muat_gazetteer_abox(abox_path: Path = ABOX_STRUCTURED_PATH) -> dict[str, set
         "BENDA_PLASTIK": set(),
     }
 
-    # 1. Daftar kota (diberi awalan 'Kota ' agar sesuai penyebutan dalam berita/artikel)
+    # 1. Kota (diberi awalan "Kota " agar sesuai penyebutan di artikel, mis. "Kota Bandung")
     for s in g.subjects(RDF.type, EX.Kota):
         for nama in g.objects(s, SCHEMA.name):
             t = str(nama).strip()
             if t:
                 hasil["KOTA"].add(f"Kota {t}")
 
-    # 2. Daftar 29 kecamatan Bandung (beserta varian tanpa spasi untuk penulisan berita)
+    # 2. Kecamatan (29 kecamatan Bandung + varian tanpa spasi, mis. "Buah Batu" -> "Buahbatu")
     for s in g.subjects(RDF.type, EX.Kecamatan):
         for nama in g.objects(s, SCHEMA.name):
             t = str(nama).strip()
             if t:
                 hasil["KECAMATAN"].add(f"Kecamatan {t}")
-                # Varian gabungan tanpa spasi untuk penulisan berita/artikel
-                # (mis. "Buah Batu" di PDF direktori vs "Buahbatu" di portal Open Data)
                 if " " in t:
                     tanpa_spasi = t[0].upper() + t[1:].replace(" ", "").lower()
                     hasil["KECAMATAN"].add(f"Kecamatan {tanpa_spasi}")
 
-    # 3. Daftar bank sampah resmi yang memiliki nama spesifik (bukan sekadar 'Bank Sampah')
+    # 3. Bank Sampah resmi yang memiliki nama spesifik (bukan sekadar "Bank Sampah" generik)
     for s in g.subjects(RDF.type, EX.BankSampah):
         for nama in g.objects(s, SCHEMA.name):
             t = str(nama).strip().strip('"')
-            # Hanya masukkan nama spesifik yang jelas memuat "bank sampah"
             if len(t) > 13 and "bank sampah" in t.lower():
                 hasil["BANK_SAMPAH"].add(t)
 
-    # 4. Istilah jenis plastik dari search_terms, schema:name, dan alternateName
+    # 4. Istilah jenis plastik dari `ex:search_terms`, `schema:name`, dan `schema:alternateName`.
+    #    Dicek melalui `ex:kodeResin` karena individu plastik bertipe subkelas spesifik (`ex:PET`..`ex:Other`).
     for prop in (EX.search_terms, SCHEMA.name, SCHEMA.alternateName):
         for s, o in g.subject_objects(prop):
             if (s, EX.kodeResin, None) in g:
@@ -114,7 +139,7 @@ def muat_gazetteer_abox(abox_path: Path = ABOX_STRUCTURED_PATH) -> dict[str, set
                 if t and t != "-":
                     hasil["JENIS_PLASTIK"].add(t)
 
-    # 5. Daftar 18 produk daur ulang dari katalog plastik
+    # 5. Produk daur ulang dari katalog plastik (`ex:ProdukDaurUlang`)
     for s in g.subjects(RDF.type, EX.ProdukDaurUlang):
         for nama in g.objects(s, SCHEMA.name):
             t = str(nama).strip()
@@ -125,7 +150,7 @@ def muat_gazetteer_abox(abox_path: Path = ABOX_STRUCTURED_PATH) -> dict[str, set
 
 
 def _muat_lexicon(lexicon_path: Path = LEXICON_PATH) -> dict[str, Any]:
-    """Muat kamus domain standar (polimer SPI/IUPAC, proses daur ulang, benda, organisasi)."""
+    """Muat kamus domain standar (`resources/domain_lexicon.json`)."""
     return json.loads(lexicon_path.read_text(encoding="utf-8"))
 
 
@@ -139,11 +164,11 @@ def buat_indobert_ner(nlp: Language, name: str, model_name: str):
 
 
 class IndoBertNerComponent:
-    """Membungkus model HuggingFace BERT NER Bahasa Indonesia ke dalam pipeline spaCy."""
+    """Membungkus model HuggingFace IndoBERT NER (`cahya/bert-base-indonesian-NER`) ke spaCy."""
 
     def __init__(self, model_name: str = MODEL_BERT_ID) -> None:
         self.model_name = model_name
-        # aggregation_strategy="simple" menggabungkan token B-*/I-* yang berurutan menjadi satu entitas
+        # `aggregation_strategy="simple"` menggabungkan token B-*/I-* berurutan menjadi satu entitas utuh
         self.hf_ner = hf_pipeline(
             "token-classification",
             model=model_name,
@@ -151,7 +176,7 @@ class IndoBertNerComponent:
         )
 
     def __call__(self, doc: Doc) -> Doc:
-        """Jalankan inferensi IndoBERT dan simpan hasil mentahnya di `doc._.bert_raw_ents`."""
+        """Jalankan inferensi IndoBERT pada teks dan simpan hasil mentahnya di `doc._.bert_raw_ents`."""
         if not doc.text.strip():
             doc._.bert_raw_ents = []
             return doc
@@ -162,6 +187,7 @@ class IndoBertNerComponent:
             start, end = int(e["start"]), int(e["end"])
             cleaned.append(
                 {
+                    # Slicing langsung dari `doc.text` agar kapitalisasi & ejaan sesuai teks asli
                     "text": doc.text[start:end],
                     "word": e["word"],
                     "label": e["entity_group"],
@@ -175,7 +201,7 @@ class IndoBertNerComponent:
 
 
 # ---------------------------------------------------------------------------
-# Komponen 2: Custom Domain NER (Gazetteer A-Box + Lexicon + Matcher + BERT Fusion)
+# Komponen 2: Custom Domain NER (Penyelarasan IndoBERT + Kamus + Pola Token)
 # ---------------------------------------------------------------------------
 @Language.factory("domain_ner")
 def buat_domain_ner(nlp: Language, name: str):
@@ -184,12 +210,12 @@ def buat_domain_ner(nlp: Language, name: str):
 
 
 class DomainNerComponent:
-    """Menggabungkan sinyal IndoBERT Transformer dengan aturan & kamus domain."""
+    """Menggabungkan sinyal IndoBERT Transformer dengan gazetteer A-Box, kamus domain, dan pola spaCy."""
 
-    # Kata umum yang tidak boleh ikut tertangkap sebagai bagian dari nama proper Bank Sampah
+    # Kata umum yang tidak boleh terseret sebagai bagian dari nama proper Bank Sampah
     _STOP_NAMA_BANK = {
         "di", "yang", "tersebut", "ini", "itu", "dikelola", "menerima",
-        "kota", "kecamatan", "kelurahan", "di", "dan", "atau", "dalam",
+        "kota", "kecamatan", "kelurahan", "dan", "atau", "dalam",
     }
 
     def __init__(self, nlp: Language) -> None:
@@ -198,25 +224,25 @@ class DomainNerComponent:
         self.lexicon = _muat_lexicon()
         self.morfo_polimer: list[str] = self.lexicon["kata_kunci_polimer_morfo"]
 
-        # PhraseMatcher case-insensitive (istilah panjang / multi-kata)
+        # 3 pencocok spaCy:
+        # - `pm_lower` : case-insensitive untuk frasa panjang/multi-kata
+        # - `pm_exact` : case-sensitive untuk singkatan pendek (PET, PP, PS, PVC, BPOM, Other)
+        # - `matcher`  : pola berbasis atribut token untuk pola dinamis (kode resin, nama bank baru, dll.)
         self.pm_lower = PhraseMatcher(nlp.vocab, attr="LOWER")
-        # PhraseMatcher case-sensitive (singkatan pendek agar tidak ambigu)
         self.pm_exact = PhraseMatcher(nlp.vocab, attr="ORTH")
-        # Token Matcher (pola struktural & kontekstual)
         self.matcher = Matcher(nlp.vocab)
 
         self._daftar_pola_phrase()
         self._daftar_pola_token()
 
     def _tambah_frasa(self, label: str, istilah: set[str] | list[str]) -> None:
-        """Daftarkan daftar frasa ke PhraseMatcher (exact-case untuk akronim pendek, lowercase untuk frasa panjang)."""
+        """Pilah frasa ke `pm_exact` (akronim pendek) atau `pm_lower` (frasa panjang)."""
         exact_docs = []
         lower_docs = []
         for t in sorted(set(istilah)):
             t = t.strip()
             if not t:
                 continue
-            # Singkatan pendek <= 4 huruf atau "Other"/"OTHER" dicocokkan exact-case
             if (len(t) <= 4 and t.replace("-", "").isalpha()) or t.lower() == "other":
                 exact_docs.append(self.nlp.make_doc(t))
             else:
@@ -227,29 +253,24 @@ class DomainNerComponent:
             self.pm_lower.add(label, lower_docs)
 
     def _daftar_pola_phrase(self) -> None:
-        """Gabungkan istilah dari gazetteer A-Box dan domain_lexicon.json ke PhraseMatcher."""
-        # 1. Wilayah & bank sampah dari A-Box terstruktur
+        """Daftarkan istilah dari Gazetteer A-Box dan `domain_lexicon.json` ke PhraseMatcher."""
         self._tambah_frasa("KOTA", self.gazetteer["KOTA"])
         self._tambah_frasa("KECAMATAN", self.gazetteer["KECAMATAN"])
         self._tambah_frasa("BANK_SAMPAH", self.gazetteer["BANK_SAMPAH"])
 
-        # 2. Jenis plastik: gabungan A-Box + standar SPI/BPOM/IUPAC
         semua_plastik = self.gazetteer["JENIS_PLASTIK"] | set(self.lexicon["jenis_plastik_standar"])
-        # "Other / bahan lain-lain" bukan istilah tunggal dalam artikel; pisahkan hanya "Other"
         semua_plastik = {p for p in semua_plastik if "/" not in p}
         self._tambah_frasa("JENIS_PLASTIK", semua_plastik)
 
-        # 3. Proses daur ulang dari kamus teknik polimer
         self._tambah_frasa("PROSES_DAUR_ULANG", self.lexicon["proses_daur_ulang"])
 
-        # 4. Benda plastik: gabungan produk A-Box + kamus benda umum
         semua_benda = self.gazetteer["BENDA_PLASTIK"] | set(self.lexicon["benda_plastik_umum"])
         self._tambah_frasa("BENDA_PLASTIK", semua_benda)
 
-        # 5. Organisasi domain (mengatasi pemecahan subword BERT seperti BP + ##om)
         self._tambah_frasa("ORGANISASI", self.lexicon["organisasi_domain"])
 
     def _daftar_pola_token(self) -> None:
+        """Daftarkan 5 pola gramatikal & kontekstual pada spaCy `Matcher`."""
         # Pola 1: KODE_RESIN -> "Kode 7", "Kode resin 5", "kode 6"
         self.matcher.add(
             "KODE_RESIN",
@@ -262,7 +283,7 @@ class DomainNerComponent:
             ],
         )
 
-        # Pola 2: Varian simbol tunggal "V" untuk PVC hanya dalam konteks eksplisit
+        # Pola 2: Simbol tunggal "V" (PVC) hanya dalam konteks eksplisit ("ditulis V", "kode V")
         self.matcher.add(
             "JENIS_PLASTIK_V_KONTEKSTUAL",
             [
@@ -286,7 +307,7 @@ class DomainNerComponent:
             ],
         )
 
-        # Pola 4: Nama bank sampah berpola "Bank Sampah <Nama Kapital 1-3 kata>"
+        # Pola 4: Nama bank sampah baru berpola "Bank Sampah <Nama Kapital>"
         self.matcher.add(
             "BANK_SAMPAH",
             [
@@ -302,7 +323,7 @@ class DomainNerComponent:
             ],
         )
 
-        # Pola 5: Benda plastik komposisional -> "(botol|granulat|...) + <singkatan resin>"
+        # Pola 5: Benda plastik komposisional -> "<awalan benda> + <singkatan resin>" (mis. "botol PET")
         singkatan_resin = ["PET", "PETE", "HDPE", "PVC", "LDPE", "PP", "PS"]
         self.matcher.add(
             "BENDA_PLASTIK",
@@ -315,11 +336,12 @@ class DomainNerComponent:
         )
 
     def _petakan_kandidat_bert(self, doc: Doc) -> list[tuple[Span, str, str, float]]:
-        """Petakan kandidat mentah IndoBERT yang relevan ke skema label domain."""
+        """Petakan kandidat mentah IndoBERT (GPE, LOC, ORG, PRD) yang relevan ke skema label domain."""
         kandidat: list[tuple[Span, str, str, float]] = []
         for ent in doc._.bert_raw_ents:
             if ent["word"].startswith("##"):
-                continue  # abaikan fragmen subword WordPiece yang terputus
+                continue  # abaikan potongan subword WordPiece yang tidak utuh
+
             span = doc.char_span(ent["start"], ent["end"], alignment_mode="expand")
             if span is None:
                 continue
@@ -336,17 +358,14 @@ class DomainNerComponent:
                     kandidat.append((span, "KECAMATAN", f"BERT({lbl_bert})", skor))
 
             elif lbl_bert == "ORG":
-                # Nama bank sampah spesifik (minimal 3 token, mis. "Bank Sampah Resik")
                 if teks_low.startswith("bank sampah ") and len(span) >= 3:
                     kandidat.append((span, "BANK_SAMPAH", "BERT(ORG)", skor))
                 elif "bank sampah" not in teks_low and skor >= 0.75 and len(teks) >= 3:
                     kandidat.append((span, "ORGANISASI", "BERT(ORG)", skor))
 
             elif lbl_bert == "PRD" and skor >= 0.70:
-                # Tangkap variasi/typo nama polimer yang terdeteksi konteks BERT
-                # (mis. "High Density Polythylene" pada kutipan ART008)
+                # Tangkap variasi/typo nama polimer dari konteks IndoBERT (mis. "High Density Polythylene")
                 if any(akar in teks_low for akar in self.morfo_polimer):
-                    # Jangan menimpa frasa benda (mis. "poliester staple fiber" atau "botol PET")
                     if not any(
                         teks_low.startswith(aw + " ")
                         for aw in self.lexicon["awalan_benda_komposisional"] + ["plastik", "sampah", "resin"]
@@ -356,19 +375,17 @@ class DomainNerComponent:
         return kandidat
 
     def _sumber_frasa(self, label: str, teks: str) -> str:
-        """Tandai asal kecocokan frasa (dari A-Box terstruktur atau kamus domain) untuk log audit."""
+        """Tandai asal kecocokan frasa (`GAZETTEER_ABOX` atau `LEXICON_DOMAIN`) untuk keterlacakan log."""
         t_low = teks.lower()
         if label in self.gazetteer and any(g.lower() == t_low for g in self.gazetteer[label]):
             return "GAZETTEER_ABOX"
         return "LEXICON_DOMAIN"
 
     def __call__(self, doc: Doc) -> Doc:
-        """Gabungkan kandidat dari IndoBERT, PhraseMatcher, dan Token Matcher ke doc.spans & doc.ents."""
-        # Kumpulkan semua kandidat: (start_tok, end_tok, label) -> info sumber & skor
+        """Gabungkan kandidat dari IndoBERT, PhraseMatcher, dan Token Matcher ke `doc.spans` & `doc.ents`."""
         kandidat_map: dict[tuple[int, int, str], dict[str, Any]] = {}
 
         def tambah(span: Span, label: str, sumber: str, skor: float | None = None) -> None:
-            # Jika entitas sama terdeteksi lebih dari satu komponen, catat koroborasi sumbernya
             kunci = (span.start, span.end, label)
             if kunci not in kandidat_map:
                 kandidat_map[kunci] = {
@@ -387,7 +404,7 @@ class DomainNerComponent:
         for span, label, sumber, skor in self._petakan_kandidat_bert(doc):
             tambah(span, label, sumber, skor)
 
-        # 2. Kandidat dari PhraseMatcher (A-Box Gazetteer + Domain Lexicon)
+        # 2. Kandidat dari PhraseMatcher (Gazetteer A-Box + Kamus Domain)
         for pm in (self.pm_exact, self.pm_lower):
             for match_id, start, end in pm(doc):
                 label = self.nlp.vocab.strings[match_id]
@@ -398,30 +415,28 @@ class DomainNerComponent:
         for match_id, start, end in self.matcher(doc):
             nama_pola = self.nlp.vocab.strings[match_id]
             if nama_pola == "JENIS_PLASTIK_V_KONTEKSTUAL":
-                # Ambil hanya token "V" (token terakhir)
-                span = doc[end - 1 : end]
+                span = doc[end - 1 : end]  # ambil hanya token "V"
                 tambah(span, "JENIS_PLASTIK", "PATTERN_RULE")
             else:
                 span = doc[start:end]
                 tambah(span, nama_pola, "PATTERN_RULE")
 
-        # 4. Resolusi tumpang tindih PER-LABEL (simpan span terpanjang untuk label yang sama,
-        #    tetapi pertahankan entitas bersarang lintas-label seperti "botol PET" + "PET")
+        # 4. Resolusi tumpang tindih per-label:
+        #    - Overlap dalam label sama -> ambil span terpanjang (`filter_spans`).
+        #    - Entitas bersarang lintas-label (mis. "botol PET" [BENDA_PLASTIK] + "PET" [JENIS_PLASTIK])
+        #      tetap dipertahankan pada `doc.spans["domain"]` untuk kebutuhan RE.
         per_label: dict[str, list[Span]] = {}
         for (_, _, lbl), info in kandidat_map.items():
             per_label.setdefault(lbl, []).append(info["span"])
 
         final_spans: list[Span] = []
-        for lbl, spans in per_label.items():
+        for spans in per_label.values():
             final_spans.extend(filter_spans(spans))
 
-        # Urutkan sesuai posisi kemunculan (start naik, lalu span lebih panjang dulu)
         final_spans.sort(key=lambda sp: (sp.start, -sp.end, sp.label_))
-
-        # Simpan ke doc.spans["domain"] (mendukung nested entities)
         doc.spans["domain"] = final_spans
 
-        # Simpan metadata lengkap untuk log BAB III & tahap ER/RE
+        # Simpan metadata lengkap untuk log NER serta input tahap ER & RE
         meta: list[dict[str, Any]] = []
         for sp in final_spans:
             info = kandidat_map[(sp.start, sp.end, sp.label_)]
@@ -439,16 +454,18 @@ class DomainNerComponent:
             )
         doc._.domain_ents_meta = meta
 
-        # Simpan versi non-overlapping ke doc.ents (kompatibel standar spaCy)
+        # Versi non-overlapping agar tetap kompatibel dengan standar API `doc.ents` spaCy
         doc.ents = filter_spans(final_spans)
         return doc
 
 
-def buat_pipeline_ner(pakai_bert: bool = True) -> Language:
-    """Bangun pipeline spaCy Bahasa Indonesia: sentencizer + indobert_ner + domain_ner."""
+# ---------------------------------------------------------------------------
+# Builder Utama Pipeline NER
+# ---------------------------------------------------------------------------
+def buat_pipeline_ner() -> Language:
+    """Bangun pipeline spaCy Bahasa Indonesia: sentencizer -> indobert_ner -> domain_ner."""
     nlp = spacy.blank("id")
     nlp.add_pipe("sentencizer")
-    if pakai_bert:
-        nlp.add_pipe("indobert_ner", config={"model_name": MODEL_BERT_ID})
+    nlp.add_pipe("indobert_ner", config={"model_name": MODEL_BERT_ID})
     nlp.add_pipe("domain_ner")
     return nlp
