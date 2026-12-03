@@ -9,13 +9,13 @@ Dokumen ini merangkum konversi hasil ekstraksi pengetahuan (`outputs/re_results.
 ```mermaid
 flowchart LR
     T["ontology_tbox.ttl<br/>(124 triples)"] --> V
-    S["data_abox_structured.ttl<br/>(2.800 triples)"] --> U["RDFLib Graph Union<br/>(g_structured + g_text)"]
-    RE["outputs/re_results.json<br/>(27 relasi tervalidasi)"] --> B["bangun_abox_text()"]
-    ER["outputs/er_results.json<br/>(9 sinonim terverifikasi)"] --> B
-    B --> TX["data_abox_text.ttl<br/>(98 triples)"]
+    S["data_abox_structured.ttl<br/>(2.812 triples)"] --> U["RDFLib Graph Union<br/>(g_structured + g_text)"]
+    RE["outputs/re_results.json<br/>(51 relasi tervalidasi)"] --> B["bangun_abox_text()"]
+    ER["outputs/er_results.json<br/>(10 sinonim terverifikasi)"] --> B
+    B --> TX["data_abox_text.ttl<br/>(147 triples)"]
     TX --> U
     U --> V["validasi_khusus_final()<br/>(Validasi T-Box & Kualitas)"]
-    V -->|LOLOS| F["data_abox.ttl<br/>(2.896 triples)"]
+    V -->|LOLOS| F["data_abox.ttl<br/>(2.953 triples)"]
 ```
 
 Jalankan:
@@ -30,22 +30,22 @@ Jalankan:
 | Berkas / Tahap | Jumlah Triples | Keterangan |
 |---|---:|---|
 | `ontology_tbox.ttl` | 124 | Skema kelas, properti, domain/range, disjointness |
-| `data_abox_structured.ttl` | 2.800 | Dari direktori bank sampah (435, termasuk `schema:hasMap` pencarian otomatis) & katalog plastik (7) |
-| `data_abox_text.ttl` | 98 | Dari ekstraksi `artikel.csv` (termasuk 2 triple lokasi terkonfirmasi) |
-| **`data_abox.ttl` (Final)** | **2.896** | **+96 triple baru netto** (2 triple identik otomatis dideduplikasi union) |
-| Union `T-Box + A-Box Final` | **3.020** | Siap diunggah ke Apache Jena Fuseki (Tahap 3) |
+| `data_abox_structured.ttl` | 2.812 | Dari direktori bank sampah 2023 (435) + 2 Bank Sampah Induk resmi DLH Bandung (437 `schema:hasMap`) & katalog plastik (7) |
+| `data_abox_text.ttl` | 147 | Dari ekstraksi `artikel.csv` (17 artikel; termasuk 6 triple lokasi terkonfirmasi & 6 `ex:menerimaJenisPlastik`) |
+| **`data_abox.ttl` (Final)** | **2.953** | **+141 triple baru netto** (6 triple identik otomatis dideduplikasi union) |
+| Union `T-Box + A-Box Final` | **3.077** | Siap diunggah ke Apache Jena Fuseki (Tahap 3) |
 
 | Kelas Ontologi | Sebelum (`structured`) | Setelah (`data_abox.ttl`) | Perubahan |
 |---|---:|---:|---:|
-| `ex:BankSampah` | 435 | 435 | 0 |
+| `ex:BankSampah` | 437 | 437 | 0 |
 | `ex:Kecamatan` | 29 | 29 | 0 |
 | `ex:Kota` | 1 | 1 | 0 |
 | `ex:JenisPlastik` *(via subkelas `ex:PET`..`ex:Other`)* | 7 | 7 | 0 |
 | `ex:JenisPlastik` *(tipe eksplisit umum)* | 0 | 0 | 0 *(untuk Reasoning Tahap 4)* |
-| `ex:ContohSampahPlastik` | 0 | **7** | **+7** |
-| `ex:ProsesDaurUlang` | 0 | **7** | **+7** |
-| `ex:ProdukDaurUlang` | 18 | **24** | **+6** |
-| **Total Individu Unik** | **490** | **510** | **+20 individu baru** |
+| `ex:ContohSampahPlastik` | 0 | **11** | **+11** |
+| `ex:ProsesDaurUlang` | 0 | **9** | **+9** |
+| `ex:ProdukDaurUlang` | 18 | **26** | **+8** |
+| **Total Individu Unik** | **492** | **520** | **+28 individu baru** |
 
 Seluruh validasi otomatis lolos (**0 error**): kepatuhan T-Box (`rdf:type`, `domain`/`range`, `AllDisjointClasses`, `disjointWith`), 0 relasi terblokir masuk A-Box, 0 URI generik `ex:Benda_*`, 0 triple eksplisit `ex:beradaDiKota`/`ex:beradaDiWilayah`, dan uji parse ulang gabungan `T-Box + A-Box`.
 

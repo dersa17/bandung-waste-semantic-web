@@ -13,7 +13,7 @@ Seluruh individu referensi dimuat secara dinamis dari `data_abox_structured.ttl`
 | `ex:JenisPlastik` (`ex:PET`..`ex:Other`) | 7 | `ex:search_terms`, `schema:name`, `schema:alternateName`, `ex:kodeResin` |
 | `ex:Kota` | 1 | `schema:name` (`Kota Bandung`) |
 | `ex:Kecamatan` | 29 | `schema:name` (`Kecamatan <nama>`) |
-| `ex:BankSampah` | 435 | `schema:name`, `ex:beradaDiKecamatan` |
+| `ex:BankSampah` | 437 | `schema:name`, `ex:beradaDiKecamatan` |
 | `ex:ProdukDaurUlang` | 18 | `schema:name` |
 
 ---
@@ -57,4 +57,4 @@ Jalankan dari root proyek:
 .\.venv\Scripts\python.exe scripts\run_er.py
 ```
 
-Skrip menjalankan ER pada seluruh 12 artikel (102 mention), mencetak tabel perbandingan skor Cosine Similarity antaristilah, menjalankan **16 verifikasi fungsional pemetaan & guardrail**, serta menyimpan luaran ke `outputs/er_results.json`.
+Skrip menjalankan ER pada seluruh 17 artikel (154 mention), mencetak tabel perbandingan skor Cosine Similarity antaristilah, menjalankan **16 verifikasi fungsional pemetaan & guardrail**, serta menyimpan luaran ke `outputs/er_results.json`.

@@ -58,6 +58,11 @@ flowchart TD
 | ART009 | `ex:JenisPlastik_LDPE` — `ex:memilikiContohProduk` → `ex:Produk_PavingBlokBeton` | `LDPE memiliki contoh produk daur ulang paving blok beton.` | **0.8869** | Valid |
 | ART010 | *(`styrofoam` — `ex:dapatDiolahDengan` → `ekstrusi`)* | `styrofoam dapat diolah dengan ekstrusi.` | 0.6742 | **DIBLOKIR** (`UNRESOLVED_SUBTYPE`) |
 | ART011 | `ex:JenisPlastik_PET` — `ex:memilikiContohProduk` → `ex:Produk_PoliesterStapleFiber` | `PET memiliki contoh produk daur ulang poliester staple fiber.` | **0.9243** | Valid |
+| ART013 | `ex:JenisPlastik_HDPE` — `ex:dapatDiolahDengan` → `ex:Proses_Ekstrusi` | `HDPE dapat diolah dengan ekstrusi.` | **0.7483** | Valid |
+| ART014 | `ex:JenisPlastik_HDPE` — `ex:dapatDiolahDengan` → `ex:Proses_InjectionMolding` | `HDPE dapat diolah dengan injection molding.` | **0.6379** | Valid |
+| ART015 | `ex:JenisPlastik_LDPE` — `ex:dapatDiolahDengan` → `ex:Proses_Pirolisis` | `LDPE dapat diolah dengan pirolisis.` | **0.6441** | Valid |
+| ART016 | `ex:Proses_Pirolisis` — `ex:menghasilkanProduk` → `ex:Produk_MinyakPirolisis` | `pirolisis menghasilkan produk minyak pirolisis.` | **0.9170** | Valid |
+| ART017 | `ex:BankSampah_BSI-BDG-01` — `ex:menerimaJenisPlastik` → `ex:JenisPlastik_PET` | `Bank Sampah Induk Babakan Sari menerima jenis plastik PET.` | **0.8201** | Valid |
 
 ---
 
@@ -68,4 +73,4 @@ Jalankan dari root proyek:
 .\.venv\Scripts\python.exe scripts\run_re.py
 ```
 
-Skrip mengekstrak **27 relasi unik tervalidasi** (25 baru + 2 terkonfirmasi dari A-Box terstruktur), mencatat **5 kandidat terblokir** secara transparan, memverifikasi kepatuhan domain/range T-Box dan anti-kebocoran, serta menyimpan luaran ke `outputs/re_results.json`.
+Skrip mengekstrak **51 relasi unik tervalidasi** (45 baru + 6 terkonfirmasi dari A-Box terstruktur, termasuk 6 relasi `ex:menerimaJenisPlastik` pada Bank Sampah Induk resmi DLH Kota Bandung), mencatat **5 kandidat terblokir** secara transparan, memverifikasi kepatuhan domain/range T-Box dan anti-kebocoran, serta menyimpan luaran ke `outputs/re_results.json`.

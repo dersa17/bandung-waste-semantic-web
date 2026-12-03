@@ -1,6 +1,6 @@
 # Tahap 2 (Bagian 2) — Implementasi Named Entity Recognition (NER)
 
-Dokumen ini menjelaskan implementasi pipeline **Named Entity Recognition (NER)** berbasis **spaCy + IndoBERT Transformer + Kamus & Pola Domain** untuk mengekstrak entitas dari `datasets/artikel.csv` (12 artikel / 24 segmen teks).
+Dokumen ini menjelaskan implementasi pipeline **Named Entity Recognition (NER)** berbasis **spaCy + IndoBERT Transformer + Kamus & Pola Domain** untuk mengekstrak entitas dari `datasets/artikel.csv` (17 artikel / 34 segmen teks).
 
 ---
 
@@ -47,8 +47,8 @@ flowchart LR
 | `KOTA` | `ex:Kota` | `Kota Bandung` |
 | `JENIS_PLASTIK` | Subkelas `ex:JenisPlastik` (`ex:PET`..`ex:Other`) | `PET`, `PETE`, `PE-HD`, `V`, `polipropilen`, `High Density Polythylene` |
 | `KODE_RESIN` | `ex:kodeResin` (1–7) | `Kode 7`, `Kode resin 5`, `kode 6` |
-| `PROSES_DAUR_ULANG` | `ex:ProsesDaurUlang` | `daur ulang mekanis`, `compression molding`, `ekstrusi`, `metode kering` |
-| `BENDA_PLASTIK` | `ex:ContohSampahPlastik` / `ex:ProdukDaurUlang` *(dipisah pada RE)* | `botol PET`, `pipa`, `paving blok beton`, `granulat PET` |
+| `PROSES_DAUR_ULANG` | `ex:ProsesDaurUlang` | `daur ulang mekanis`, `compression molding`, `injection molding`, `ekstrusi`, `pirolisis`, `metode kering` |
+| `BENDA_PLASTIK` | `ex:ContohSampahPlastik` / `ex:ProdukDaurUlang` *(dipisah pada RE)* | `botol PET`, `botol HDPE`, `kantong plastik`, `pipa`, `granulat PET`, `pellet HDPE`, `minyak pirolisis` |
 | `ORGANISASI` | *(Konteks sumber, bukan `ex:BankSampah`)* | `BPOM` |
 
 Entitas bersarang (*nested*), seperti `"botol PET"` (`BENDA_PLASTIK`) yang memuat `"PET"` (`JENIS_PLASTIK`), dipertahankan pada `doc.spans["domain"]`, sementara `doc.ents` menyimpan versi non-overlapping agar tetap kompatibel dengan standar API spaCy.
@@ -62,4 +62,4 @@ Jalankan dari root proyek:
 .\.venv\Scripts\python.exe scripts\run_ner.py
 ```
 
-Skrip memproses 12 artikel (24 segmen), menampilkan log pengujian NER per segmen (jumlah token, jumlah kalimat, daftar entitas, label, sumber deteksi, dan skor IndoBERT), menjalankan **11 verifikasi fungsional kunci**, serta menyimpan hasil ke `outputs/ner_results.json`.
+Skrip memproses 17 artikel (34 segmen, 154 entitas), menampilkan log pengujian NER per segmen (jumlah token, jumlah kalimat, daftar entitas, label, sumber deteksi, dan skor IndoBERT), menjalankan **11 verifikasi fungsional kunci**, serta menyimpan hasil ke `outputs/ner_results.json`.
