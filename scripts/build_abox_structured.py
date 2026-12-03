@@ -34,6 +34,7 @@ from rdflib.namespace import OWL, RDF, RDFS, XSD
 ROOT = Path(__file__).resolve().parents[1]
 TBOX_PATH = ROOT / "ontology_tbox.ttl"
 BANK_CSV = ROOT / "datasets" / "direktori_bank_sampah_bandung_2023.csv"
+BANK_INDUK_CSV = ROOT / "datasets" / "bank_sampah_induk_bandung.csv"
 PLASTIK_CSV = ROOT / "datasets" / "katalog_jenis_plastik.csv"
 OUTPUT_PATH = ROOT / "data_abox_structured.ttl"
 
@@ -117,8 +118,11 @@ def buat_graph() -> Graph:
 
 def konversi_bank_sampah(g: Graph) -> None:
     """Konversi CSV direktori bank sampah menjadi triple BankSampah, Kecamatan, dan Kota."""
-    # Baca semua kolom sebagai string agar tidak terjadi konversi angka/NaN otomatis
-    df = pd.read_csv(BANK_CSV, dtype=str, keep_default_na=False, encoding="utf-8")
+    # Baca direktori utama (435 bank sampah 2023) + suplemen Bank Sampah Induk resmi DLH Kota Bandung
+    frames = [pd.read_csv(BANK_CSV, dtype=str, keep_default_na=False, encoding="utf-8")]
+    if BANK_INDUK_CSV.exists():
+        frames.append(pd.read_csv(BANK_INDUK_CSV, dtype=str, keep_default_na=False, encoding="utf-8"))
+    df = pd.concat(frames, ignore_index=True)
 
     # Deklarasikan satu individu Kota Bandung yang dirujuk seluruh kecamatan
     kota_uri = EX[f"Kota_{slug(NAMA_KOTA)}"]
