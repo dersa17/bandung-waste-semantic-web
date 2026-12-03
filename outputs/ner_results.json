@@ -16,17 +16,17 @@
       "BENDA_PLASTIK",
       "ORGANISASI"
     ],
-    "total_artikel": 12,
-    "total_segmen": 24,
-    "total_entitas": 102,
+    "total_artikel": 17,
+    "total_segmen": 34,
+    "total_entitas": 154,
     "distribusi_label": {
       "KODE_RESIN": 3,
-      "JENIS_PLASTIK": 54,
-      "KOTA": 3,
-      "BENDA_PLASTIK": 25,
-      "KECAMATAN": 2,
-      "BANK_SAMPAH": 4,
-      "PROSES_DAUR_ULANG": 10,
+      "JENIS_PLASTIK": 78,
+      "KOTA": 4,
+      "BENDA_PLASTIK": 36,
+      "KECAMATAN": 6,
+      "BANK_SAMPAH": 6,
+      "PROSES_DAUR_ULANG": 20,
       "ORGANISASI": 1
     }
   },
@@ -2492,6 +2492,1223 @@
               "end_tok": 19,
               "sources": [
                 "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART013",
+      "judul": "Pengaruh Temperatur Ekstrusi dan Kecepatan Screw Terhadap Karakteristik Pellet HDPE Daur Ulang",
+      "sumber": "Prosiding SNTI — Politeknik ATI Makassar",
+      "tanggal_publikasi": "2025-12-31",
+      "url": "https://journal.atim.ac.id/index.php/prosiding/article/view/1274",
+      "topik": "Ekstrusi dan pellet HDPE",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; pengujian skala laboratorium dengan single-screw extruder pada suhu 200-240 derajat Celsius.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Upaya daur ulang HDPE menjadi pellet merupakan solusi untuk mengurangi dampak lingkungan sekaligus mendukung penerapan ekonomi sirkular.",
+          "sentences": [
+            "Upaya daur ulang HDPE menjadi pellet merupakan solusi untuk mengurangi dampak lingkungan sekaligus mendukung penerapan ekonomi sirkular."
+          ],
+          "token_count": 18,
+          "indobert_raw": [
+            {
+              "text": "HDPE",
+              "word": "hdpe",
+              "label": "PRD",
+              "score": 0.8756,
+              "start": 17,
+              "end": 21
+            }
+          ],
+          "entities": [
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 17,
+              "end_char": 21,
+              "start_tok": 3,
+              "end_tok": 4,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Limbah kemasan HDPE dapat diolah menggunakan proses ekstrusi dengan variasi temperatur dan kecepatan screw. Pada penelitian tersebut, ekstrusi menghasilkan pellet HDPE dengan struktur kimia yang stabil.",
+          "sentences": [
+            "Limbah kemasan HDPE dapat diolah menggunakan proses ekstrusi dengan variasi temperatur dan kecepatan screw.",
+            "Pada penelitian tersebut, ekstrusi menghasilkan pellet HDPE dengan struktur kimia yang stabil."
+          ],
+          "token_count": 29,
+          "indobert_raw": [
+            {
+              "text": "HDPE",
+              "word": "hdpe",
+              "label": "PRD",
+              "score": 0.7331,
+              "start": 15,
+              "end": 19
+            },
+            {
+              "text": "pel",
+              "word": "pel",
+              "label": "PRD",
+              "score": 0.8892,
+              "start": 156,
+              "end": 159
+            },
+            {
+              "text": "HDPE",
+              "word": "hdpe",
+              "label": "PRD",
+              "score": 0.7875,
+              "start": 163,
+              "end": 167
+            }
+          ],
+          "entities": [
+            {
+              "text": "kemasan HDPE",
+              "label": "BENDA_PLASTIK",
+              "start_char": 7,
+              "end_char": 19,
+              "start_tok": 1,
+              "end_tok": 3,
+              "sources": [
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 15,
+              "end_char": 19,
+              "start_tok": 2,
+              "end_tok": 3,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "ekstrusi",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 52,
+              "end_char": 60,
+              "start_tok": 7,
+              "end_tok": 8,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "ekstrusi",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 134,
+              "end_char": 142,
+              "start_tok": 19,
+              "end_tok": 20,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "pellet HDPE",
+              "label": "BENDA_PLASTIK",
+              "start_char": 156,
+              "end_char": 167,
+              "start_tok": 21,
+              "end_tok": 23,
+              "sources": [
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 163,
+              "end_char": 167,
+              "start_tok": 22,
+              "end_tok": 23,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART014",
+      "judul": "Analisis Konsumsi Daya dan Laju Aliran Massa pada Proses Daur Ulang Limbah Sampah Plastik Menggunakan Mesin Injection Molding",
+      "sumber": "ELEMEN: Jurnal Teknik Mesin — Politeknik Negeri Tanah Laut",
+      "tanggal_publikasi": "2023-12-28",
+      "url": "https://je.politala.ac.id/index.php/JE/article/view/269",
+      "topik": "Injection molding HDPE dan PP",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; pengujian mesin injection molding vertikal untuk sampah botol HDPE dan PP.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "The temperature required for HDPE plastic waste is 300°C and requires 1035 Watts of power, while PP plastic waste uses a temperature of 164°C with a power of 957 watts.",
+          "sentences": [
+            "The temperature required for HDPE plastic waste is 300°C and requires 1035 Watts of power, while PP plastic waste uses a temperature of 164°C with a power of 957 watts."
+          ],
+          "token_count": 36,
+          "indobert_raw": [
+            {
+              "text": "HDPE plastic",
+              "word": "hdpe plastic",
+              "label": "PRD",
+              "score": 0.8822,
+              "start": 29,
+              "end": 41
+            },
+            {
+              "text": "1035 Watt",
+              "word": "1035 watt",
+              "label": "QTY",
+              "score": 0.939,
+              "start": 70,
+              "end": 79
+            },
+            {
+              "text": "PP plastic",
+              "word": "pp plastic",
+              "label": "PRD",
+              "score": 0.7524,
+              "start": 97,
+              "end": 107
+            },
+            {
+              "text": "957 watts",
+              "word": "957 watts",
+              "label": "QTY",
+              "score": 0.8507,
+              "start": 158,
+              "end": 167
+            }
+          ],
+          "entities": [
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 29,
+              "end_char": 33,
+              "start_tok": 4,
+              "end_tok": 5,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PP",
+              "label": "JENIS_PLASTIK",
+              "start_char": 97,
+              "end_char": 99,
+              "start_tok": 19,
+              "end_tok": 20,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Penelitian mengolah cacahan sampah botol HDPE dan limbah PP menggunakan proses injection molding vertikal. Suhu operasi dan laju aliran massa diuji untuk daur ulang plastik HDPE serta PP melalui injection molding.",
+          "sentences": [
+            "Penelitian mengolah cacahan sampah botol HDPE dan limbah PP menggunakan proses injection molding vertikal.",
+            "Suhu operasi dan laju aliran massa diuji untuk daur ulang plastik HDPE serta PP melalui injection molding."
+          ],
+          "token_count": 33,
+          "indobert_raw": [
+            {
+              "text": "sampah botol HDPE",
+              "word": "sampah botol hdpe",
+              "label": "PRD",
+              "score": 0.6919,
+              "start": 28,
+              "end": 45
+            },
+            {
+              "text": "PP",
+              "word": "pp",
+              "label": "PRD",
+              "score": 0.5457,
+              "start": 57,
+              "end": 59
+            },
+            {
+              "text": "ection molding vertikal",
+              "word": "##ection molding vertikal",
+              "label": "PRD",
+              "score": 0.6827,
+              "start": 82,
+              "end": 105
+            },
+            {
+              "text": "plastik HDPE",
+              "word": "plastik hdpe",
+              "label": "PRD",
+              "score": 0.7914,
+              "start": 165,
+              "end": 177
+            },
+            {
+              "text": "PP",
+              "word": "pp",
+              "label": "PRD",
+              "score": 0.9211,
+              "start": 184,
+              "end": 186
+            },
+            {
+              "text": "injection molding",
+              "word": "injection molding",
+              "label": "PRD",
+              "score": 0.7036,
+              "start": 195,
+              "end": 212
+            }
+          ],
+          "entities": [
+            {
+              "text": "botol HDPE",
+              "label": "BENDA_PLASTIK",
+              "start_char": 35,
+              "end_char": 45,
+              "start_tok": 4,
+              "end_tok": 6,
+              "sources": [
+                "PATTERN_RULE"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 41,
+              "end_char": 45,
+              "start_tok": 5,
+              "end_tok": 6,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PP",
+              "label": "JENIS_PLASTIK",
+              "start_char": 57,
+              "end_char": 59,
+              "start_tok": 8,
+              "end_tok": 9,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "injection molding",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 79,
+              "end_char": 96,
+              "start_tok": 11,
+              "end_tok": 13,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 173,
+              "end_char": 177,
+              "start_tok": 26,
+              "end_tok": 27,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PP",
+              "label": "JENIS_PLASTIK",
+              "start_char": 184,
+              "end_char": 186,
+              "start_tok": 28,
+              "end_tok": 29,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "injection molding",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 195,
+              "end_char": 212,
+              "start_tok": 30,
+              "end_tok": 32,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART015",
+      "judul": "Analisis Karakteristik Pirolisis Limbah Plastik Low Density Polyetylene (LDPE) Sebagai Bahan Bakar Alternatif",
+      "sumber": "TURBO: Jurnal Program Studi Teknik Mesin — Universitas Muhammadiyah Metro",
+      "tanggal_publikasi": "2020-07-02",
+      "url": "https://ojs.ummetro.ac.id/index.php/turbo/article/view/1158",
+      "topik": "Pirolisis kantong plastik LDPE",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; hasil penelitian konversi termal kantong plastik LDPE skala laboratorium, bukan rekomendasi pengolahan rumah tangga.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "This research was conducted by utilizing waste plastic bags Low-Density Polyethylene (LDPE) to be converted into fuel oil by the pyrolysis process.",
+          "sentences": [
+            "This research was conducted by utilizing waste plastic bags Low-Density Polyethylene (LDPE) to be converted into fuel oil by the pyrolysis process."
+          ],
+          "token_count": 25,
+          "indobert_raw": [
+            {
+              "text": "was",
+              "word": "was",
+              "label": "PRD",
+              "score": 0.4597,
+              "start": 41,
+              "end": 44
+            },
+            {
+              "text": "plastic bags Low-Density Polyethylene",
+              "word": "plastic bags low - density polyethylene",
+              "label": "PRD",
+              "score": 0.9067,
+              "start": 47,
+              "end": 84
+            },
+            {
+              "text": "LDPE",
+              "word": "ldpe",
+              "label": "PRD",
+              "score": 0.9613,
+              "start": 86,
+              "end": 90
+            },
+            {
+              "text": "fuel oil",
+              "word": "fuel oil",
+              "label": "PRD",
+              "score": 0.7421,
+              "start": 113,
+              "end": 121
+            },
+            {
+              "text": "pyrolysis process",
+              "word": "pyrolysis process",
+              "label": "PRD",
+              "score": 0.566,
+              "start": 129,
+              "end": 146
+            }
+          ],
+          "entities": [
+            {
+              "text": "plastic bags Low-Density Polyethylene",
+              "label": "JENIS_PLASTIK",
+              "start_char": 47,
+              "end_char": 84,
+              "start_tok": 7,
+              "end_tok": 11,
+              "sources": [
+                "BERT(PRD)+MORFO"
+              ],
+              "bert_score": 0.9067
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 86,
+              "end_char": 90,
+              "start_tok": 12,
+              "end_tok": 13,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Limbah kantong plastik yang terbuat dari LDPE diolah menggunakan proses pirolisis pada variasi suhu pemanasan. Pada penelitian tersebut, pirolisis mengolah LDPE menjadi minyak pirolisis sebagai bahan bakar alternatif.",
+          "sentences": [
+            "Limbah kantong plastik yang terbuat dari LDPE diolah menggunakan proses pirolisis pada variasi suhu pemanasan.",
+            "Pada penelitian tersebut, pirolisis mengolah LDPE menjadi minyak pirolisis sebagai bahan bakar alternatif."
+          ],
+          "token_count": 31,
+          "indobert_raw": [
+            {
+              "text": "plastik",
+              "word": "plastik",
+              "label": "PRD",
+              "score": 0.5659,
+              "start": 15,
+              "end": 22
+            },
+            {
+              "text": "LDPE",
+              "word": "ldpe",
+              "label": "PRD",
+              "score": 0.9717,
+              "start": 41,
+              "end": 45
+            },
+            {
+              "text": "LDPE",
+              "word": "ldpe",
+              "label": "PRD",
+              "score": 0.9845,
+              "start": 156,
+              "end": 160
+            },
+            {
+              "text": "minyak pirolisis",
+              "word": "minyak pirolisis",
+              "label": "PRD",
+              "score": 0.9716,
+              "start": 169,
+              "end": 185
+            }
+          ],
+          "entities": [
+            {
+              "text": "kantong plastik",
+              "label": "BENDA_PLASTIK",
+              "start_char": 7,
+              "end_char": 22,
+              "start_tok": 1,
+              "end_tok": 3,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 41,
+              "end_char": 45,
+              "start_tok": 6,
+              "end_tok": 7,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "pirolisis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 72,
+              "end_char": 81,
+              "start_tok": 10,
+              "end_tok": 11,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "pirolisis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 137,
+              "end_char": 146,
+              "start_tok": 20,
+              "end_tok": 21,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 156,
+              "end_char": 160,
+              "start_tok": 22,
+              "end_tok": 23,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "minyak pirolisis",
+              "label": "BENDA_PLASTIK",
+              "start_char": 169,
+              "end_char": 185,
+              "start_tok": 24,
+              "end_tok": 26,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "pirolisis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 176,
+              "end_char": 185,
+              "start_tok": 25,
+              "end_tok": 26,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "bahan bakar alternatif",
+              "label": "BENDA_PLASTIK",
+              "start_char": 194,
+              "end_char": 216,
+              "start_tok": 27,
+              "end_tok": 30,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART016",
+      "judul": "Pirolisis Limbah Plastik Polistirena dengan Menggunakan Katalis Zeolit Alam dan Bentonit",
+      "sumber": "ETD Repository — Universitas Gadjah Mada",
+      "tanggal_publikasi": "2020",
+      "url": "https://etd.repository.ugm.ac.id/penelitian/detail/185500",
+      "topik": "Pirolisis polistirena (PS)",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak tesis; pengujian pirolisis katalitik polistirena skala laboratorium dengan zeolit alam dan bentonit.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Penggunaan polistirena seperti untuk dekorasi, kemasan makanan, dan kemasan elektronik. Metode pirolisis dapat dianggap sebagai salah satu metode ramah lingkungan untuk mendaur ulang sampah polistirena.",
+          "sentences": [
+            "Penggunaan polistirena seperti untuk dekorasi, kemasan makanan, dan kemasan elektronik.",
+            "Metode pirolisis dapat dianggap sebagai salah satu metode ramah lingkungan untuk mendaur ulang sampah polistirena."
+          ],
+          "token_count": 29,
+          "indobert_raw": [
+            {
+              "text": "polis",
+              "word": "polis",
+              "label": "PRD",
+              "score": 0.5843,
+              "start": 11,
+              "end": 16
+            },
+            {
+              "text": "polis",
+              "word": "polis",
+              "label": "PRD",
+              "score": 0.4536,
+              "start": 190,
+              "end": 195
+            }
+          ],
+          "entities": [
+            {
+              "text": "polistirena",
+              "label": "JENIS_PLASTIK",
+              "start_char": 11,
+              "end_char": 22,
+              "start_tok": 1,
+              "end_tok": 2,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "kemasan makanan",
+              "label": "BENDA_PLASTIK",
+              "start_char": 47,
+              "end_char": 62,
+              "start_tok": 6,
+              "end_tok": 8,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "kemasan elektronik",
+              "label": "BENDA_PLASTIK",
+              "start_char": 68,
+              "end_char": 86,
+              "start_tok": 10,
+              "end_tok": 12,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "pirolisis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 95,
+              "end_char": 104,
+              "start_tok": 14,
+              "end_tok": 15,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "polistirena",
+              "label": "JENIS_PLASTIK",
+              "start_char": 190,
+              "end_char": 201,
+              "start_tok": 27,
+              "end_tok": 28,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Sampah kemasan makanan dan kemasan elektronik yang berbahan polistirena atau PS sulit terurai secara alami. Limbah PS dapat diolah menggunakan proses pirolisis berkatalis yang menghasilkan minyak pirolisis.",
+          "sentences": [
+            "Sampah kemasan makanan dan kemasan elektronik yang berbahan polistirena atau PS sulit terurai secara alami.",
+            "Limbah PS dapat diolah menggunakan proses pirolisis berkatalis yang menghasilkan minyak pirolisis."
+          ],
+          "token_count": 29,
+          "indobert_raw": [
+            {
+              "text": "Sampah",
+              "word": "sampah",
+              "label": "PRD",
+              "score": 0.5001,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "text": "polis",
+              "word": "polis",
+              "label": "PRD",
+              "score": 0.6019,
+              "start": 60,
+              "end": 65
+            },
+            {
+              "text": "PS",
+              "word": "ps",
+              "label": "PRD",
+              "score": 0.8229,
+              "start": 77,
+              "end": 79
+            },
+            {
+              "text": "minyak pir",
+              "word": "minyak pir",
+              "label": "PRD",
+              "score": 0.8145,
+              "start": 189,
+              "end": 199
+            }
+          ],
+          "entities": [
+            {
+              "text": "kemasan makanan",
+              "label": "BENDA_PLASTIK",
+              "start_char": 7,
+              "end_char": 22,
+              "start_tok": 1,
+              "end_tok": 3,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "kemasan elektronik",
+              "label": "BENDA_PLASTIK",
+              "start_char": 27,
+              "end_char": 45,
+              "start_tok": 4,
+              "end_tok": 6,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "polistirena",
+              "label": "JENIS_PLASTIK",
+              "start_char": 60,
+              "end_char": 71,
+              "start_tok": 8,
+              "end_tok": 9,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 77,
+              "end_char": 79,
+              "start_tok": 10,
+              "end_tok": 11,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 115,
+              "end_char": 117,
+              "start_tok": 17,
+              "end_tok": 18,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "pirolisis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 150,
+              "end_char": 159,
+              "start_tok": 22,
+              "end_tok": 23,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "minyak pirolisis",
+              "label": "BENDA_PLASTIK",
+              "start_char": 189,
+              "end_char": 205,
+              "start_tok": 26,
+              "end_tok": 28,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "pirolisis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 196,
+              "end_char": 205,
+              "start_tok": 27,
+              "end_tok": 28,
+              "sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "bert_score": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART017",
+      "judul": "Apa saja yang Bisa Ditabung di Bank Sampah Kota Bandung?",
+      "sumber": "BandungBergerak.id (kutipan resmi Pemkot Bandung) & Portal Kota Bandung",
+      "tanggal_publikasi": "2022-02-22",
+      "url": "https://bandungbergerak.id/article/detail/2226/apa-saja-yang-bisa-ditabung-di-bank-sampah-kota-bandung",
+      "topik": "Penerimaan plastik Bank Sampah Induk Kota Bandung",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Teks merujuk keterangan resmi Pemkot Bandung (terkonfirmasi di bandung.go.id 2024): Pet bersih/pet warna (PET), LD tutup galon/kresek (LDPE), dan PS bening (PS).",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Lokasi bank sampah induk di Kota Bandung ada tiga, yaitu Jalan Babakan Sari I No 64 Kecamatan Kiaracondong (081210635356), Jalan Sadang Tengah No 4 Kecamatan Coblong (081398125221), Jalan Hollis Bandung Barat (081223781970).",
+          "sentences": [
+            "Lokasi bank sampah induk di Kota Bandung ada tiga, yaitu Jalan Babakan Sari I No 64 Kecamatan Kiaracondong (081210635356), Jalan Sadang Tengah No 4 Kecamatan Coblong (081398125221), Jalan Hollis Bandung Barat (081223781970)."
+          ],
+          "token_count": 42,
+          "indobert_raw": [
+            {
+              "text": "bank sampah",
+              "word": "bank sampah",
+              "label": "ORG",
+              "score": 0.7265,
+              "start": 7,
+              "end": 18
+            },
+            {
+              "text": "Kota Bandung",
+              "word": "kota bandung",
+              "label": "GPE",
+              "score": 0.8944,
+              "start": 28,
+              "end": 40
+            },
+            {
+              "text": "tiga",
+              "word": "tiga",
+              "label": "CRD",
+              "score": 0.8768,
+              "start": 45,
+              "end": 49
+            },
+            {
+              "text": "Jalan Babakan Sari I No 64",
+              "word": "jalan babakan sari i no 64",
+              "label": "LOC",
+              "score": 0.9852,
+              "start": 57,
+              "end": 83
+            },
+            {
+              "text": "Kecamatan Kiaracondong",
+              "word": "kecamatan kiaracondong",
+              "label": "GPE",
+              "score": 0.8739,
+              "start": 84,
+              "end": 106
+            },
+            {
+              "text": "081210635356",
+              "word": "081210635356",
+              "label": "DAT",
+              "score": 0.5525,
+              "start": 108,
+              "end": 120
+            },
+            {
+              "text": "Jalan Sadang Tengah No 4",
+              "word": "jalan sadang tengah no 4",
+              "label": "LOC",
+              "score": 0.9879,
+              "start": 123,
+              "end": 147
+            },
+            {
+              "text": "Kecamatan Coblong",
+              "word": "kecamatan coblong",
+              "label": "GPE",
+              "score": 0.7488,
+              "start": 148,
+              "end": 165
+            },
+            {
+              "text": "081398125221",
+              "word": "081398125221",
+              "label": "DAT",
+              "score": 0.5454,
+              "start": 167,
+              "end": 179
+            },
+            {
+              "text": "Jalan Hollis Bandung Barat",
+              "word": "jalan hollis bandung barat",
+              "label": "LOC",
+              "score": 0.9718,
+              "start": 182,
+              "end": 208
+            },
+            {
+              "text": "08",
+              "word": "08",
+              "label": "TIM",
+              "score": 0.6167,
+              "start": 210,
+              "end": 212
+            },
+            {
+              "text": "1223781970",
+              "word": "##1223781970",
+              "label": "DAT",
+              "score": 0.6201,
+              "start": 212,
+              "end": 222
+            }
+          ],
+          "entities": [
+            {
+              "text": "Kota Bandung",
+              "label": "KOTA",
+              "start_char": 28,
+              "end_char": 40,
+              "start_tok": 5,
+              "end_tok": 7,
+              "sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": 0.8944
+            },
+            {
+              "text": "Kecamatan Kiaracondong",
+              "label": "KECAMATAN",
+              "start_char": 84,
+              "end_char": 106,
+              "start_tok": 17,
+              "end_tok": 19,
+              "sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": 0.8739
+            },
+            {
+              "text": "Kecamatan Coblong",
+              "label": "KECAMATAN",
+              "start_char": 148,
+              "end_char": 165,
+              "start_tok": 28,
+              "end_tok": 30,
+              "sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": 0.7488
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Bank Sampah Induk Babakan Sari berada di Kecamatan Kiaracondong dan menerima plastik PET, LDPE, serta PS. Bank Sampah Induk Sadang Serang berada di Kecamatan Coblong dan menerima plastik PET, LDPE, serta PS.",
+          "sentences": [
+            "Bank Sampah Induk Babakan Sari berada di Kecamatan Kiaracondong dan menerima plastik PET, LDPE, serta PS.",
+            "Bank Sampah Induk Sadang Serang berada di Kecamatan Coblong dan menerima plastik PET, LDPE, serta PS."
+          ],
+          "token_count": 38,
+          "indobert_raw": [
+            {
+              "text": "Bank Sampah Induk Babakan Sari",
+              "word": "bank sampah induk babakan sari",
+              "label": "ORG",
+              "score": 0.9812,
+              "start": 0,
+              "end": 30
+            },
+            {
+              "text": "Kecamatan Kiaracondong",
+              "word": "kecamatan kiaracondong",
+              "label": "GPE",
+              "score": 0.9757,
+              "start": 41,
+              "end": 63
+            },
+            {
+              "text": "plastik PET",
+              "word": "plastik pet",
+              "label": "PRD",
+              "score": 0.9612,
+              "start": 77,
+              "end": 88
+            },
+            {
+              "text": "LDPE",
+              "word": "ldpe",
+              "label": "PRD",
+              "score": 0.9369,
+              "start": 90,
+              "end": 94
+            },
+            {
+              "text": "PS",
+              "word": "ps",
+              "label": "PRD",
+              "score": 0.7353,
+              "start": 102,
+              "end": 104
+            },
+            {
+              "text": "Bank Sampah Induk Sadang Serang",
+              "word": "bank sampah induk sadang serang",
+              "label": "ORG",
+              "score": 0.9771,
+              "start": 106,
+              "end": 137
+            },
+            {
+              "text": "Kecamatan Coblong",
+              "word": "kecamatan coblong",
+              "label": "GPE",
+              "score": 0.9766,
+              "start": 148,
+              "end": 165
+            },
+            {
+              "text": "plastik PET",
+              "word": "plastik pet",
+              "label": "PRD",
+              "score": 0.9552,
+              "start": 179,
+              "end": 190
+            },
+            {
+              "text": "LDPE",
+              "word": "ldpe",
+              "label": "PRD",
+              "score": 0.9241,
+              "start": 192,
+              "end": 196
+            },
+            {
+              "text": "PS",
+              "word": "ps",
+              "label": "PRD",
+              "score": 0.8617,
+              "start": 204,
+              "end": 206
+            }
+          ],
+          "entities": [
+            {
+              "text": "Bank Sampah Induk Babakan Sari",
+              "label": "BANK_SAMPAH",
+              "start_char": 0,
+              "end_char": 30,
+              "start_tok": 0,
+              "end_tok": 5,
+              "sources": [
+                "BERT(ORG)",
+                "GAZETTEER_ABOX",
+                "PATTERN_RULE"
+              ],
+              "bert_score": 0.9812
+            },
+            {
+              "text": "Kecamatan Kiaracondong",
+              "label": "KECAMATAN",
+              "start_char": 41,
+              "end_char": 63,
+              "start_tok": 7,
+              "end_tok": 9,
+              "sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": 0.9757
+            },
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 85,
+              "end_char": 88,
+              "start_tok": 12,
+              "end_tok": 13,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 90,
+              "end_char": 94,
+              "start_tok": 14,
+              "end_tok": 15,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 102,
+              "end_char": 104,
+              "start_tok": 17,
+              "end_tok": 18,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "Bank Sampah Induk Sadang Serang",
+              "label": "BANK_SAMPAH",
+              "start_char": 106,
+              "end_char": 137,
+              "start_tok": 19,
+              "end_tok": 24,
+              "sources": [
+                "BERT(ORG)",
+                "GAZETTEER_ABOX",
+                "PATTERN_RULE"
+              ],
+              "bert_score": 0.9771
+            },
+            {
+              "text": "Kecamatan Coblong",
+              "label": "KECAMATAN",
+              "start_char": 148,
+              "end_char": 165,
+              "start_tok": 26,
+              "end_tok": 28,
+              "sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": 0.9766
+            },
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 187,
+              "end_char": 190,
+              "start_tok": 31,
+              "end_tok": 32,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 192,
+              "end_char": 196,
+              "start_tok": 33,
+              "end_tok": 34,
+              "sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "bert_score": null
+            },
+            {
+              "text": "PS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 204,
+              "end_char": 206,
+              "start_tok": 36,
+              "end_tok": 37,
+              "sources": [
+                "GAZETTEER_ABOX"
               ],
               "bert_score": null
             }

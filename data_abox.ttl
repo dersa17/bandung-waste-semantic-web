@@ -3043,32 +3043,25 @@ ex:BankSampah_BANDUNG23-0435 a ex:BankSampah ;
     schema:identifier "BANDUNG23-0435" ;
     schema:name "Harapan" .
 
-ex:JenisPlastik_HDPE a ex:HDPE ;
-    ex:kodeResin 2 ;
-    ex:memilikiContohProduk ex:Produk_Bangku,
-        ex:Produk_BotolDeterjen,
-        ex:Produk_PavingBlock,
-        ex:Produk_PipaDrainase ;
-    ex:search_terms "HDPE",
-        "High Density Polyethylene",
-        "PE-HD" ;
-    schema:alternateName "HDPE" ;
-    schema:description "HDPE adalah plastik berkode resin 2 yang banyak digunakan untuk botol susu, botol pemutih, ember, dan wadah kaku. Produk berbahan HDPE daur ulang antara lain botol deterjen, pipa drainase, dan bangku."@id ;
-    schema:name "High Density Polyethylene" .
+ex:BankSampah_BSI-BDG-01 a ex:BankSampah ;
+    ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
+    ex:menerimaJenisPlastik ex:JenisPlastik_LDPE,
+        ex:JenisPlastik_PET,
+        ex:JenisPlastik_PS ;
+    schema:address "Jl. Babakan Sari I No. 64" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Induk+Babakan+Sari%2C+Jl.+Babakan+Sari+I+No.+64%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
+    schema:identifier "BSI-BDG-01" ;
+    schema:name "Bank Sampah Induk Babakan Sari" .
 
-ex:JenisPlastik_LDPE a ex:LDPE ;
-    ex:kodeResin 4 ;
-    ex:memilikiContohProduk ex:Produk_AmplopPengiriman,
-        ex:Produk_KantongPelapisTempatSampah,
-        ex:Produk_PavingBlokBeton,
-        ex:Produk_UbinLantai ;
-    ex:search_terms "LDPE",
-        "Low Density Polyethylene",
-        "PE-LD",
-        "low-density polyethylene" ;
-    schema:alternateName "LDPE" ;
-    schema:description "LDPE adalah plastik berkode resin 4 yang digunakan antara lain untuk kantong, botol tekan, dan selang irigasi. Hasil daur ulangnya dapat dimanfaatkan sebagai kantong pelapis tempat sampah, amplop pengiriman, dan ubin lantai."@id ;
-    schema:name "Low Density Polyethylene" .
+ex:BankSampah_BSI-BDG-02 a ex:BankSampah ;
+    ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
+    ex:menerimaJenisPlastik ex:JenisPlastik_LDPE,
+        ex:JenisPlastik_PET,
+        ex:JenisPlastik_PS ;
+    schema:address "Jl. Sadang Tengah No. 4" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Induk+Sadang+Serang%2C+Jl.+Sadang+Tengah+No.+4%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
+    schema:identifier "BSI-BDG-02" ;
+    schema:name "Bank Sampah Induk Sadang Serang" .
 
 ex:JenisPlastik_Other a ex:Other ;
     ex:kodeResin 7 ;
@@ -3079,17 +3072,10 @@ ex:JenisPlastik_Other a ex:Other ;
     schema:description "OTHER adalah kategori kode resin 7 yang mencakup berbagai jenis plastik di luar kode 1–6, misalnya ABS, nilon, dan polikarbonat. Karena bukan satu jenis polimer tunggal, contoh produk hasil daur ulangnya harus ditentukan berdasarkan resin yang lebih spesifik."@id ;
     schema:name "Other / bahan lain-lain" .
 
-ex:JenisPlastik_PS a ex:PS ;
-    ex:kodeResin 6 ;
-    ex:memilikiContohProduk ex:Produk_BahanInsulasi,
-        ex:Produk_KartonTelur,
-        ex:Produk_Penggaris ;
-    ex:search_terms "PS",
-        "Polystyrene",
-        "polisterina" ;
-    schema:alternateName "PS" ;
-    schema:description "PS adalah plastik berkode resin 6 yang digunakan untuk baki makanan, wadah produk susu, gelas sekali pakai, dan barang tertentu. Contoh produk dari PS daur ulang meliputi bahan insulasi, penggaris, dan karton telur."@id ;
-    schema:name "Polystyrene" .
+ex:Sampah_BotolHDPE a ex:ContohSampahPlastik ;
+    ex:search_terms "botol HDPE" ;
+    ex:terbuatDari ex:JenisPlastik_HDPE ;
+    schema:name "botol HDPE"@id .
 
 ex:Sampah_BotolPET a ex:ContohSampahPlastik ;
     ex:search_terms "botol PET" ;
@@ -3101,10 +3087,25 @@ ex:Sampah_BotolPlastik a ex:ContohSampahPlastik ;
     ex:terbuatDari ex:JenisPlastik_PET ;
     schema:name "Botol plastik"@id .
 
+ex:Sampah_KantongPlastik a ex:ContohSampahPlastik ;
+    ex:search_terms "kantong plastik" ;
+    ex:terbuatDari ex:JenisPlastik_LDPE ;
+    schema:name "kantong plastik"@id .
+
 ex:Sampah_KemasanAirMineral a ex:ContohSampahPlastik ;
     ex:search_terms "kemasan air mineral" ;
     ex:terbuatDari ex:JenisPlastik_PET ;
     schema:name "kemasan air mineral"@id .
+
+ex:Sampah_KemasanElektronik a ex:ContohSampahPlastik ;
+    ex:search_terms "kemasan elektronik" ;
+    ex:terbuatDari ex:JenisPlastik_PS ;
+    schema:name "kemasan elektronik"@id .
+
+ex:Sampah_KemasanHDPE a ex:ContohSampahPlastik ;
+    ex:search_terms "kemasan HDPE" ;
+    ex:terbuatDari ex:JenisPlastik_HDPE ;
+    schema:name "kemasan HDPE"@id .
 
 ex:Sampah_PeralatanMakan a ex:ContohSampahPlastik ;
     ex:search_terms "peralatan makan" ;
@@ -3216,11 +3217,6 @@ ex:Proses_DaurUlangMekanis a ex:ProsesDaurUlang ;
         "daur ulang mekanis" ;
     schema:name "daur ulang mekanis"@id .
 
-ex:Proses_Ekstrusi a ex:ProsesDaurUlang ;
-    ex:menghasilkanProduk ex:Produk_GranulatPET ;
-    ex:search_terms "ekstrusi" ;
-    schema:name "ekstrusi"@id .
-
 ex:Proses_MetodeKering a ex:ProsesDaurUlang ;
     ex:menghasilkanProduk ex:Produk_CampuranAspalACWC ;
     ex:search_terms "metode kering" ;
@@ -3238,6 +3234,22 @@ ex:Proses_PengondisianSerpihan a ex:ProsesDaurUlang ;
     ex:search_terms "pengondisian serpihan" ;
     schema:name "pengondisian serpihan"@id .
 
+ex:JenisPlastik_HDPE a ex:HDPE ;
+    ex:dapatDiolahDengan ex:Proses_Ekstrusi,
+        ex:Proses_InjectionMolding ;
+    ex:kodeResin 2 ;
+    ex:memilikiContohProduk ex:Produk_Bangku,
+        ex:Produk_BotolDeterjen,
+        ex:Produk_PavingBlock,
+        ex:Produk_PelletHDPE,
+        ex:Produk_PipaDrainase ;
+    ex:search_terms "HDPE",
+        "High Density Polyethylene",
+        "PE-HD" ;
+    schema:alternateName "HDPE" ;
+    schema:description "HDPE adalah plastik berkode resin 2 yang banyak digunakan untuk botol susu, botol pemutih, ember, dan wadah kaku. Produk berbahan HDPE daur ulang antara lain botol deterjen, pipa drainase, dan bangku."@id ;
+    schema:name "High Density Polyethylene" .
+
 ex:Produk_CampuranAspalACWC a ex:ProdukDaurUlang ;
     ex:search_terms "campuran aspal AC-WC" ;
     schema:name "campuran aspal AC-WC"@id .
@@ -3246,10 +3258,97 @@ ex:Produk_GranulatPET a ex:ProdukDaurUlang ;
     ex:search_terms "granulat PET" ;
     schema:name "granulat PET"@id .
 
+ex:Produk_PelletHDPE a ex:ProdukDaurUlang ;
+    ex:search_terms "pellet HDPE" ;
+    schema:name "pellet HDPE"@id .
+
 ex:Proses_CompressionMolding a ex:ProsesDaurUlang ;
     ex:menghasilkanProduk ex:Produk_KlemPemegangPipaParalon ;
     ex:search_terms "compression molding" ;
     schema:name "compression molding"@id .
+
+ex:Proses_Ekstrusi a ex:ProsesDaurUlang ;
+    ex:menghasilkanProduk ex:Produk_GranulatPET,
+        ex:Produk_PelletHDPE ;
+    ex:search_terms "ekstrusi" ;
+    schema:name "ekstrusi"@id .
+
+ex:Proses_InjectionMolding a ex:ProsesDaurUlang ;
+    ex:search_terms "injection molding" ;
+    schema:name "injection molding"@id .
+
+ex:Proses_Pirolisis a ex:ProsesDaurUlang ;
+    ex:menghasilkanProduk ex:Produk_MinyakPirolisis ;
+    ex:search_terms "pirolisis" ;
+    schema:name "pirolisis"@id .
+
+ex:JenisPlastik_LDPE a ex:LDPE ;
+    ex:dapatDiolahDengan ex:Proses_Pirolisis ;
+    ex:kodeResin 4 ;
+    ex:memilikiContohProduk ex:Produk_AmplopPengiriman,
+        ex:Produk_KantongPelapisTempatSampah,
+        ex:Produk_MinyakPirolisis,
+        ex:Produk_PavingBlokBeton,
+        ex:Produk_UbinLantai ;
+    ex:search_terms "LDPE",
+        "Low Density Polyethylene",
+        "PE-LD",
+        "low-density polyethylene" ;
+    schema:alternateName "LDPE" ;
+    schema:description "LDPE adalah plastik berkode resin 4 yang digunakan antara lain untuk kantong, botol tekan, dan selang irigasi. Hasil daur ulangnya dapat dimanfaatkan sebagai kantong pelapis tempat sampah, amplop pengiriman, dan ubin lantai."@id ;
+    schema:name "Low Density Polyethylene" .
+
+ex:JenisPlastik_PP a ex:PP ;
+    ex:dapatDiolahDengan ex:Proses_CompressionMolding,
+        ex:Proses_InjectionMolding ;
+    ex:kodeResin 5 ;
+    ex:memilikiContohProduk ex:Produk_Baki,
+        ex:Produk_KlemPemegangPipaParalon,
+        ex:Produk_Palet,
+        ex:Produk_Sapu ;
+    ex:search_terms "PP",
+        "Polypropylene",
+        "polipropilen" ;
+    schema:alternateName "PP" ;
+    schema:description "PP adalah plastik berkode resin 5 yang digunakan untuk kemasan kaku, tutup botol, perlengkapan rumah tangga, dan berbagai produk lain. PP daur ulang dapat dimanfaatkan untuk membuat sapu, palet, dan baki."@id ;
+    schema:name "Polypropylene" .
+
+ex:JenisPlastik_PS a ex:PS ;
+    ex:dapatDiolahDengan ex:Proses_Pirolisis ;
+    ex:kodeResin 6 ;
+    ex:memilikiContohProduk ex:Produk_BahanInsulasi,
+        ex:Produk_KartonTelur,
+        ex:Produk_MinyakPirolisis,
+        ex:Produk_Penggaris ;
+    ex:search_terms "PS",
+        "Polystyrene",
+        "polisterina",
+        "polistirena" ;
+    schema:alternateName "PS" ;
+    schema:description "PS adalah plastik berkode resin 6 yang digunakan untuk baki makanan, wadah produk susu, gelas sekali pakai, dan barang tertentu. Contoh produk dari PS daur ulang meliputi bahan insulasi, penggaris, dan karton telur."@id ;
+    schema:name "Polystyrene" .
+
+ex:Kecamatan_BabakanCiparay a ex:Kecamatan ;
+    ex:bagianDariKota ex:Kota_Bandung ;
+    schema:name "Babakan Ciparay" .
+
+ex:Produk_KlemPemegangPipaParalon a ex:ProdukDaurUlang ;
+    ex:search_terms "klem pemegang pipa paralon",
+        "klem pipa paralon" ;
+    schema:name "klem pemegang pipa paralon"@id .
+
+ex:Produk_MinyakPirolisis a ex:ProdukDaurUlang ;
+    ex:search_terms "minyak pirolisis" ;
+    schema:name "minyak pirolisis"@id .
+
+ex:Kecamatan_BuahBatu a ex:Kecamatan ;
+    ex:bagianDariKota ex:Kota_Bandung ;
+    ex:search_terms "Kecamatan Buahbatu" ;
+    schema:name "Buah Batu" .
+
+ex:Kecamatan_CibeunyingKaler a ex:Kecamatan ;
+    ex:bagianDariKota ex:Kota_Bandung ;
+    schema:name "Cibeunying Kaler" .
 
 ex:JenisPlastik_PET a ex:PET ;
     ex:dapatDiolahDengan ex:Proses_CompressionMolding,
@@ -3272,38 +3371,6 @@ ex:JenisPlastik_PET a ex:PET ;
         "PETE" ;
     schema:description "PET adalah plastik berkode resin 1 yang digunakan antara lain untuk botol minuman dan kemasan kaku. Dalam bentuk hasil daur ulang, PET dapat dimanfaatkan untuk botol, serat tekstil, dan karpet."@id ;
     schema:name "Polyethylene Terephthalate" .
-
-ex:JenisPlastik_PP a ex:PP ;
-    ex:dapatDiolahDengan ex:Proses_CompressionMolding ;
-    ex:kodeResin 5 ;
-    ex:memilikiContohProduk ex:Produk_Baki,
-        ex:Produk_KlemPemegangPipaParalon,
-        ex:Produk_Palet,
-        ex:Produk_Sapu ;
-    ex:search_terms "PP",
-        "Polypropylene",
-        "polipropilen" ;
-    schema:alternateName "PP" ;
-    schema:description "PP adalah plastik berkode resin 5 yang digunakan untuk kemasan kaku, tutup botol, perlengkapan rumah tangga, dan berbagai produk lain. PP daur ulang dapat dimanfaatkan untuk membuat sapu, palet, dan baki."@id ;
-    schema:name "Polypropylene" .
-
-ex:Kecamatan_BabakanCiparay a ex:Kecamatan ;
-    ex:bagianDariKota ex:Kota_Bandung ;
-    schema:name "Babakan Ciparay" .
-
-ex:Produk_KlemPemegangPipaParalon a ex:ProdukDaurUlang ;
-    ex:search_terms "klem pemegang pipa paralon",
-        "klem pipa paralon" ;
-    schema:name "klem pemegang pipa paralon"@id .
-
-ex:Kecamatan_BuahBatu a ex:Kecamatan ;
-    ex:bagianDariKota ex:Kota_Bandung ;
-    ex:search_terms "Kecamatan Buahbatu" ;
-    schema:name "Buah Batu" .
-
-ex:Kecamatan_CibeunyingKaler a ex:Kecamatan ;
-    ex:bagianDariKota ex:Kota_Bandung ;
-    schema:name "Cibeunying Kaler" .
 
 ex:Kecamatan_Panyileukan a ex:Kecamatan ;
     ex:bagianDariKota ex:Kota_Bandung ;

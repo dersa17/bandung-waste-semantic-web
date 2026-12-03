@@ -2,15 +2,16 @@
   "metadata": {
     "sbert_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
     "tbox_reference": "ontology_tbox.ttl",
-    "total_artikel": 12,
-    "total_validated_unique_relations": 27,
+    "total_artikel": 17,
+    "total_validated_unique_relations": 51,
     "distribusi_predikat_unik": {
-      "ex:bagianDariKota": 1,
-      "ex:beradaDiKecamatan": 1,
-      "ex:dapatDiolahDengan": 8,
-      "ex:memilikiContohProduk": 7,
-      "ex:menghasilkanProduk": 3,
-      "ex:terbuatDari": 7
+      "ex:bagianDariKota": 3,
+      "ex:beradaDiKecamatan": 3,
+      "ex:dapatDiolahDengan": 13,
+      "ex:memilikiContohProduk": 10,
+      "ex:menerimaJenisPlastik": 6,
+      "ex:menghasilkanProduk": 5,
+      "ex:terbuatDari": 11
     },
     "total_blocked_relations": 5
   },
@@ -29,6 +30,32 @@
       ]
     },
     {
+      "subject": "ex:Kecamatan_Coblong",
+      "subject_class": "ex:Kecamatan",
+      "subject_label": "Kecamatan Coblong",
+      "predicate": "ex:bagianDariKota",
+      "object": "ex:Kota_Bandung",
+      "object_class": "ex:Kota",
+      "object_label": "Kota Bandung",
+      "max_sbert_score": 0.6114,
+      "sources": [
+        "ART017|teks_kutipan"
+      ]
+    },
+    {
+      "subject": "ex:Kecamatan_Kiaracondong",
+      "subject_class": "ex:Kecamatan",
+      "subject_label": "Kecamatan Kiaracondong",
+      "predicate": "ex:bagianDariKota",
+      "object": "ex:Kota_Bandung",
+      "object_class": "ex:Kota",
+      "object_label": "Kota Bandung",
+      "max_sbert_score": 0.6293,
+      "sources": [
+        "ART017|teks_kutipan"
+      ]
+    },
+    {
       "subject": "ex:BankSampah_BANDUNG23-0143",
       "subject_class": "ex:BankSampah",
       "subject_label": "Bank Sampah Pinter",
@@ -40,6 +67,71 @@
       "sources": [
         "ART003|teks_kutipan",
         "ART003|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:BankSampah_BSI-BDG-01",
+      "subject_class": "ex:BankSampah",
+      "subject_label": "Bank Sampah Induk Babakan Sari",
+      "predicate": "ex:beradaDiKecamatan",
+      "object": "ex:Kecamatan_Kiaracondong",
+      "object_class": "ex:Kecamatan",
+      "object_label": "Kecamatan Kiaracondong",
+      "max_sbert_score": 0.6504,
+      "sources": [
+        "ART017|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:BankSampah_BSI-BDG-02",
+      "subject_class": "ex:BankSampah",
+      "subject_label": "Bank Sampah Induk Sadang Serang",
+      "predicate": "ex:beradaDiKecamatan",
+      "object": "ex:Kecamatan_Coblong",
+      "object_class": "ex:Kecamatan",
+      "object_label": "Kecamatan Coblong",
+      "max_sbert_score": 0.6155,
+      "sources": [
+        "ART017|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_HDPE",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "HDPE",
+      "predicate": "ex:dapatDiolahDengan",
+      "object": "ex:Proses_Ekstrusi",
+      "object_class": "ex:ProsesDaurUlang",
+      "object_label": "ekstrusi",
+      "max_sbert_score": 0.706,
+      "sources": [
+        "ART013|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_HDPE",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "HDPE",
+      "predicate": "ex:dapatDiolahDengan",
+      "object": "ex:Proses_InjectionMolding",
+      "object_class": "ex:ProsesDaurUlang",
+      "object_label": "injection molding",
+      "max_sbert_score": 0.6379,
+      "sources": [
+        "ART014|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_LDPE",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "LDPE",
+      "predicate": "ex:dapatDiolahDengan",
+      "object": "ex:Proses_Pirolisis",
+      "object_class": "ex:ProsesDaurUlang",
+      "object_label": "pirolisis",
+      "max_sbert_score": 0.6441,
+      "sources": [
+        "ART015|teks_parafrasa"
       ]
     },
     {
@@ -134,6 +226,33 @@
       ]
     },
     {
+      "subject": "ex:JenisPlastik_PP",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PP",
+      "predicate": "ex:dapatDiolahDengan",
+      "object": "ex:Proses_InjectionMolding",
+      "object_class": "ex:ProsesDaurUlang",
+      "object_label": "injection molding",
+      "max_sbert_score": 0.6558,
+      "sources": [
+        "ART014|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_PS",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "polistirena",
+      "predicate": "ex:dapatDiolahDengan",
+      "object": "ex:Proses_Pirolisis",
+      "object_class": "ex:ProsesDaurUlang",
+      "object_label": "pirolisis",
+      "max_sbert_score": 0.8295,
+      "sources": [
+        "ART016|teks_kutipan",
+        "ART016|teks_parafrasa"
+      ]
+    },
+    {
       "subject": "ex:JenisPlastik_PVC",
       "subject_class": "ex:JenisPlastik",
       "subject_label": "PVC",
@@ -157,6 +276,32 @@
       "max_sbert_score": 0.8647,
       "sources": [
         "ART008|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_HDPE",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "HDPE",
+      "predicate": "ex:memilikiContohProduk",
+      "object": "ex:Produk_PelletHDPE",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "pellet HDPE",
+      "max_sbert_score": 0.7483,
+      "sources": [
+        "ART013|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:JenisPlastik_LDPE",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "LDPE",
+      "predicate": "ex:memilikiContohProduk",
+      "object": "ex:Produk_MinyakPirolisis",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "minyak pirolisis",
+      "max_sbert_score": 0.8558,
+      "sources": [
+        "ART015|teks_parafrasa"
       ]
     },
     {
@@ -226,6 +371,19 @@
       ]
     },
     {
+      "subject": "ex:JenisPlastik_PS",
+      "subject_class": "ex:JenisPlastik",
+      "subject_label": "PS",
+      "predicate": "ex:memilikiContohProduk",
+      "object": "ex:Produk_MinyakPirolisis",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "minyak pirolisis",
+      "max_sbert_score": 0.8372,
+      "sources": [
+        "ART016|teks_parafrasa"
+      ]
+    },
+    {
       "subject": "ex:JenisPlastik_PVC",
       "subject_class": "ex:JenisPlastik",
       "subject_label": "PVC",
@@ -236,6 +394,84 @@
       "max_sbert_score": 0.8205,
       "sources": [
         "ART007|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:BankSampah_BSI-BDG-01",
+      "subject_class": "ex:BankSampah",
+      "subject_label": "Bank Sampah Induk Babakan Sari",
+      "predicate": "ex:menerimaJenisPlastik",
+      "object": "ex:JenisPlastik_LDPE",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "LDPE",
+      "max_sbert_score": 0.7502,
+      "sources": [
+        "ART017|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:BankSampah_BSI-BDG-01",
+      "subject_class": "ex:BankSampah",
+      "subject_label": "Bank Sampah Induk Babakan Sari",
+      "predicate": "ex:menerimaJenisPlastik",
+      "object": "ex:JenisPlastik_PET",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "PET",
+      "max_sbert_score": 0.8201,
+      "sources": [
+        "ART017|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:BankSampah_BSI-BDG-01",
+      "subject_class": "ex:BankSampah",
+      "subject_label": "Bank Sampah Induk Babakan Sari",
+      "predicate": "ex:menerimaJenisPlastik",
+      "object": "ex:JenisPlastik_PS",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "PS",
+      "max_sbert_score": 0.7327,
+      "sources": [
+        "ART017|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:BankSampah_BSI-BDG-02",
+      "subject_class": "ex:BankSampah",
+      "subject_label": "Bank Sampah Induk Sadang Serang",
+      "predicate": "ex:menerimaJenisPlastik",
+      "object": "ex:JenisPlastik_LDPE",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "LDPE",
+      "max_sbert_score": 0.6469,
+      "sources": [
+        "ART017|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:BankSampah_BSI-BDG-02",
+      "subject_class": "ex:BankSampah",
+      "subject_label": "Bank Sampah Induk Sadang Serang",
+      "predicate": "ex:menerimaJenisPlastik",
+      "object": "ex:JenisPlastik_PET",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "PET",
+      "max_sbert_score": 0.7614,
+      "sources": [
+        "ART017|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:BankSampah_BSI-BDG-02",
+      "subject_class": "ex:BankSampah",
+      "subject_label": "Bank Sampah Induk Sadang Serang",
+      "predicate": "ex:menerimaJenisPlastik",
+      "object": "ex:JenisPlastik_PS",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "PS",
+      "max_sbert_score": 0.6027,
+      "sources": [
+        "ART017|teks_parafrasa"
       ]
     },
     {
@@ -266,6 +502,19 @@
       ]
     },
     {
+      "subject": "ex:Proses_Ekstrusi",
+      "subject_class": "ex:ProsesDaurUlang",
+      "subject_label": "ekstrusi",
+      "predicate": "ex:menghasilkanProduk",
+      "object": "ex:Produk_PelletHDPE",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "pellet HDPE",
+      "max_sbert_score": 0.8612,
+      "sources": [
+        "ART013|teks_parafrasa"
+      ]
+    },
+    {
       "subject": "ex:Proses_MetodeKering",
       "subject_class": "ex:ProsesDaurUlang",
       "subject_label": "metode kering",
@@ -276,6 +525,33 @@
       "max_sbert_score": 0.6318,
       "sources": [
         "ART007|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:Proses_Pirolisis",
+      "subject_class": "ex:ProsesDaurUlang",
+      "subject_label": "pirolisis",
+      "predicate": "ex:menghasilkanProduk",
+      "object": "ex:Produk_MinyakPirolisis",
+      "object_class": "ex:ProdukDaurUlang",
+      "object_label": "minyak pirolisis",
+      "max_sbert_score": 0.917,
+      "sources": [
+        "ART015|teks_parafrasa",
+        "ART016|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:Sampah_BotolHDPE",
+      "subject_class": "ex:ContohSampahPlastik",
+      "subject_label": "botol HDPE",
+      "predicate": "ex:terbuatDari",
+      "object": "ex:JenisPlastik_HDPE",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "HDPE",
+      "max_sbert_score": 0.514,
+      "sources": [
+        "ART014|teks_parafrasa"
       ]
     },
     {
@@ -307,6 +583,19 @@
       ]
     },
     {
+      "subject": "ex:Sampah_KantongPlastik",
+      "subject_class": "ex:ContohSampahPlastik",
+      "subject_label": "kantong plastik",
+      "predicate": "ex:terbuatDari",
+      "object": "ex:JenisPlastik_LDPE",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "LDPE",
+      "max_sbert_score": 0.7322,
+      "sources": [
+        "ART015|teks_parafrasa"
+      ]
+    },
+    {
       "subject": "ex:Sampah_KemasanAirMineral",
       "subject_class": "ex:ContohSampahPlastik",
       "subject_label": "kemasan air mineral",
@@ -317,6 +606,32 @@
       "max_sbert_score": 0.8071,
       "sources": [
         "ART006|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:Sampah_KemasanElektronik",
+      "subject_class": "ex:ContohSampahPlastik",
+      "subject_label": "kemasan elektronik",
+      "predicate": "ex:terbuatDari",
+      "object": "ex:JenisPlastik_PS",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "polistirena",
+      "max_sbert_score": 0.5633,
+      "sources": [
+        "ART016|teks_parafrasa"
+      ]
+    },
+    {
+      "subject": "ex:Sampah_KemasanHDPE",
+      "subject_class": "ex:ContohSampahPlastik",
+      "subject_label": "kemasan HDPE",
+      "predicate": "ex:terbuatDari",
+      "object": "ex:JenisPlastik_HDPE",
+      "object_class": "ex:JenisPlastik",
+      "object_label": "HDPE",
+      "max_sbert_score": 0.5705,
+      "sources": [
+        "ART013|teks_parafrasa"
       ]
     },
     {
@@ -1644,6 +1959,843 @@
         "teks_parafrasa": {
           "text": "BPOM membahas penggunaan material kemasan pangan, antara lain plastik. Istilah polietilen, polipropilen, polivinilklorida dan polisterina muncul sebagai nama polimer dalam pembahasan tersebut.",
           "validated_relations": [],
+          "blocked_relations": []
+        }
+      }
+    },
+    {
+      "id_artikel": "ART013",
+      "judul": "Pengaruh Temperatur Ekstrusi dan Kecepatan Screw Terhadap Karakteristik Pellet HDPE Daur Ulang",
+      "sumber": "Prosiding SNTI — Politeknik ATI Makassar",
+      "tanggal_publikasi": "2025-12-31",
+      "url": "https://journal.atim.ac.id/index.php/prosiding/article/view/1274",
+      "topik": "Ekstrusi dan pellet HDPE",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; pengujian skala laboratorium dengan single-screw extruder pada suhu 200-240 derajat Celsius.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Upaya daur ulang HDPE menjadi pellet merupakan solusi untuk mengurangi dampak lingkungan sekaligus mendukung penerapan ekonomi sirkular.",
+          "validated_relations": [],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Limbah kemasan HDPE dapat diolah menggunakan proses ekstrusi dengan variasi temperatur dan kecepatan screw. Pada penelitian tersebut, ekstrusi menghasilkan pellet HDPE dengan struktur kimia yang stabil.",
+          "validated_relations": [
+            {
+              "subject": "ex:Sampah_KemasanHDPE",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "kemasan HDPE",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_HDPE",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "HDPE",
+              "sbert_score": 0.5705,
+              "serialization": "kemasan HDPE terbuat dari HDPE.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "kemasan HDPE terbuat dari HDPE.",
+                  "score": 0.5705
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "kemasan HDPE memiliki contoh produk daur ulang HDPE.",
+                  "score": 0.5595
+                }
+              ],
+              "evidence": "Entitas bersarang (BENDA_PLASTIK memuat JENIS_PLASTIK)",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_HDPE",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "HDPE",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_Ekstrusi",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "ekstrusi",
+              "sbert_score": 0.706,
+              "serialization": "HDPE dapat diolah dengan ekstrusi.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "HDPE dapat diolah dengan ekstrusi.",
+                  "score": 0.706
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "HDPE terbuat dari ekstrusi.",
+                  "score": 0.6441
+                },
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "HDPE menghasilkan produk ekstrusi.",
+                  "score": 0.6135
+                }
+              ],
+              "evidence": "Pemicu proses pengolahan dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:Proses_Ekstrusi",
+              "subject_class": "ex:ProsesDaurUlang",
+              "subject_text": "ekstrusi",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_PelletHDPE",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "pellet HDPE",
+              "sbert_score": 0.8612,
+              "serialization": "ekstrusi menghasilkan produk pellet HDPE.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "ekstrusi menghasilkan produk pellet HDPE.",
+                  "score": 0.8612
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "ekstrusi dapat diolah dengan pellet HDPE.",
+                  "score": 0.8363
+                }
+              ],
+              "evidence": "Proses menghasilkan/membentuk produk dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_HDPE",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "HDPE",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_PelletHDPE",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "pellet HDPE",
+              "sbert_score": 0.7483,
+              "serialization": "HDPE memiliki contoh produk daur ulang pellet HDPE.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "HDPE terbuat dari pellet HDPE.",
+                  "score": 0.7679
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "HDPE memiliki contoh produk daur ulang pellet HDPE.",
+                  "score": 0.7483
+                }
+              ],
+              "evidence": "Pemicu pembuatan/hasil produk daur ulang dari JenisPlastik",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        }
+      }
+    },
+    {
+      "id_artikel": "ART014",
+      "judul": "Analisis Konsumsi Daya dan Laju Aliran Massa pada Proses Daur Ulang Limbah Sampah Plastik Menggunakan Mesin Injection Molding",
+      "sumber": "ELEMEN: Jurnal Teknik Mesin — Politeknik Negeri Tanah Laut",
+      "tanggal_publikasi": "2023-12-28",
+      "url": "https://je.politala.ac.id/index.php/JE/article/view/269",
+      "topik": "Injection molding HDPE dan PP",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; pengujian mesin injection molding vertikal untuk sampah botol HDPE dan PP.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "The temperature required for HDPE plastic waste is 300°C and requires 1035 Watts of power, while PP plastic waste uses a temperature of 164°C with a power of 957 watts.",
+          "validated_relations": [],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Penelitian mengolah cacahan sampah botol HDPE dan limbah PP menggunakan proses injection molding vertikal. Suhu operasi dan laju aliran massa diuji untuk daur ulang plastik HDPE serta PP melalui injection molding.",
+          "validated_relations": [
+            {
+              "subject": "ex:Sampah_BotolHDPE",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "botol HDPE",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_HDPE",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "HDPE",
+              "sbert_score": 0.514,
+              "serialization": "botol HDPE terbuat dari HDPE.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "botol HDPE memiliki contoh produk daur ulang HDPE.",
+                  "score": 0.6157
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "botol HDPE terbuat dari HDPE.",
+                  "score": 0.514
+                }
+              ],
+              "evidence": "Entitas bersarang (BENDA_PLASTIK memuat JENIS_PLASTIK)",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_HDPE",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "HDPE",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_InjectionMolding",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "injection molding",
+              "sbert_score": 0.6379,
+              "serialization": "HDPE dapat diolah dengan injection molding.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "HDPE dapat diolah dengan injection molding.",
+                  "score": 0.6379
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "HDPE terbuat dari injection molding.",
+                  "score": 0.6279
+                },
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "HDPE menghasilkan produk injection molding.",
+                  "score": 0.6133
+                }
+              ],
+              "evidence": "Pemicu proses pengolahan dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PP",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PP",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_InjectionMolding",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "injection molding",
+              "sbert_score": 0.6558,
+              "serialization": "PP dapat diolah dengan injection molding.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "PP dapat diolah dengan injection molding.",
+                  "score": 0.6558
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PP terbuat dari injection molding.",
+                  "score": 0.6547
+                },
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "PP menghasilkan produk injection molding.",
+                  "score": 0.6418
+                }
+              ],
+              "evidence": "Pemicu proses pengolahan dalam kalimat",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        }
+      }
+    },
+    {
+      "id_artikel": "ART015",
+      "judul": "Analisis Karakteristik Pirolisis Limbah Plastik Low Density Polyetylene (LDPE) Sebagai Bahan Bakar Alternatif",
+      "sumber": "TURBO: Jurnal Program Studi Teknik Mesin — Universitas Muhammadiyah Metro",
+      "tanggal_publikasi": "2020-07-02",
+      "url": "https://ojs.ummetro.ac.id/index.php/turbo/article/view/1158",
+      "topik": "Pirolisis kantong plastik LDPE",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; hasil penelitian konversi termal kantong plastik LDPE skala laboratorium, bukan rekomendasi pengolahan rumah tangga.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "This research was conducted by utilizing waste plastic bags Low-Density Polyethylene (LDPE) to be converted into fuel oil by the pyrolysis process.",
+          "validated_relations": [],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Limbah kantong plastik yang terbuat dari LDPE diolah menggunakan proses pirolisis pada variasi suhu pemanasan. Pada penelitian tersebut, pirolisis mengolah LDPE menjadi minyak pirolisis sebagai bahan bakar alternatif.",
+          "validated_relations": [
+            {
+              "subject": "ex:Sampah_KantongPlastik",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "kantong plastik",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_LDPE",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "LDPE",
+              "sbert_score": 0.7322,
+              "serialization": "kantong plastik terbuat dari LDPE.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "kantong plastik terbuat dari LDPE.",
+                  "score": 0.7322
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "kantong plastik memiliki contoh produk daur ulang LDPE.",
+                  "score": 0.6845
+                }
+              ],
+              "evidence": "Pola komposisi eksplisit ('yang terbuat dari')",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_LDPE",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "LDPE",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_Pirolisis",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "pirolisis",
+              "sbert_score": 0.6441,
+              "serialization": "LDPE dapat diolah dengan pirolisis.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "LDPE terbuat dari pirolisis.",
+                  "score": 0.6667
+                },
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "LDPE menghasilkan produk pirolisis.",
+                  "score": 0.646
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "LDPE dapat diolah dengan pirolisis.",
+                  "score": 0.6441
+                }
+              ],
+              "evidence": "Pemicu proses pengolahan dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:Proses_Pirolisis",
+              "subject_class": "ex:ProsesDaurUlang",
+              "subject_text": "pirolisis",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_MinyakPirolisis",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "minyak pirolisis",
+              "sbert_score": 0.8466,
+              "serialization": "pirolisis menghasilkan produk minyak pirolisis.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "pirolisis menghasilkan produk minyak pirolisis.",
+                  "score": 0.8466
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "pirolisis dapat diolah dengan minyak pirolisis.",
+                  "score": 0.8301
+                }
+              ],
+              "evidence": "Proses menghasilkan/membentuk produk dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_LDPE",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "LDPE",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_MinyakPirolisis",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "minyak pirolisis",
+              "sbert_score": 0.8558,
+              "serialization": "LDPE memiliki contoh produk daur ulang minyak pirolisis.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "LDPE terbuat dari minyak pirolisis.",
+                  "score": 0.8933
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "LDPE memiliki contoh produk daur ulang minyak pirolisis.",
+                  "score": 0.8558
+                }
+              ],
+              "evidence": "Pemicu pembuatan/hasil produk daur ulang dari JenisPlastik",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        }
+      }
+    },
+    {
+      "id_artikel": "ART016",
+      "judul": "Pirolisis Limbah Plastik Polistirena dengan Menggunakan Katalis Zeolit Alam dan Bentonit",
+      "sumber": "ETD Repository — Universitas Gadjah Mada",
+      "tanggal_publikasi": "2020",
+      "url": "https://etd.repository.ugm.ac.id/penelitian/detail/185500",
+      "topik": "Pirolisis polistirena (PS)",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak tesis; pengujian pirolisis katalitik polistirena skala laboratorium dengan zeolit alam dan bentonit.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Penggunaan polistirena seperti untuk dekorasi, kemasan makanan, dan kemasan elektronik. Metode pirolisis dapat dianggap sebagai salah satu metode ramah lingkungan untuk mendaur ulang sampah polistirena.",
+          "validated_relations": [
+            {
+              "subject": "ex:JenisPlastik_PS",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "polistirena",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_Pirolisis",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "pirolisis",
+              "sbert_score": 0.6021,
+              "serialization": "polistirena dapat diolah dengan pirolisis.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "polistirena menghasilkan produk pirolisis.",
+                  "score": 0.6105
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "polistirena terbuat dari pirolisis.",
+                  "score": 0.6079
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "polistirena dapat diolah dengan pirolisis.",
+                  "score": 0.6021
+                }
+              ],
+              "evidence": "Pemicu proses pengolahan dalam kalimat",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Sampah kemasan makanan dan kemasan elektronik yang berbahan polistirena atau PS sulit terurai secara alami. Limbah PS dapat diolah menggunakan proses pirolisis berkatalis yang menghasilkan minyak pirolisis.",
+          "validated_relations": [
+            {
+              "subject": "ex:Sampah_KemasanElektronik",
+              "subject_class": "ex:ContohSampahPlastik",
+              "subject_text": "kemasan elektronik",
+              "predicate": "ex:terbuatDari",
+              "object": "ex:JenisPlastik_PS",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "polistirena",
+              "sbert_score": 0.5633,
+              "serialization": "kemasan elektronik terbuat dari polistirena.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "kemasan elektronik memiliki contoh produk daur ulang polistirena.",
+                  "score": 0.6046
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "kemasan elektronik terbuat dari polistirena.",
+                  "score": 0.5633
+                }
+              ],
+              "evidence": "Pola komposisi eksplisit ('yang berbahan')",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PS",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PS",
+              "predicate": "ex:dapatDiolahDengan",
+              "object": "ex:Proses_Pirolisis",
+              "object_class": "ex:ProsesDaurUlang",
+              "object_text": "pirolisis",
+              "sbert_score": 0.8295,
+              "serialization": "PS dapat diolah dengan pirolisis.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "PS menghasilkan produk pirolisis.",
+                  "score": 0.8727
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "PS dapat diolah dengan pirolisis.",
+                  "score": 0.8295
+                },
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PS terbuat dari pirolisis.",
+                  "score": 0.8222
+                }
+              ],
+              "evidence": "Pemicu proses pengolahan dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:Proses_Pirolisis",
+              "subject_class": "ex:ProsesDaurUlang",
+              "subject_text": "pirolisis",
+              "predicate": "ex:menghasilkanProduk",
+              "object": "ex:Produk_MinyakPirolisis",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "minyak pirolisis",
+              "sbert_score": 0.917,
+              "serialization": "pirolisis menghasilkan produk minyak pirolisis.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "pirolisis dapat diolah dengan minyak pirolisis.",
+                  "score": 0.931
+                },
+                {
+                  "predicate": "ex:menghasilkanProduk",
+                  "serialization": "pirolisis menghasilkan produk minyak pirolisis.",
+                  "score": 0.917
+                }
+              ],
+              "evidence": "Proses menghasilkan/membentuk produk dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:JenisPlastik_PS",
+              "subject_class": "ex:JenisPlastik",
+              "subject_text": "PS",
+              "predicate": "ex:memilikiContohProduk",
+              "object": "ex:Produk_MinyakPirolisis",
+              "object_class": "ex:ProdukDaurUlang",
+              "object_text": "minyak pirolisis",
+              "sbert_score": 0.8372,
+              "serialization": "PS memiliki contoh produk daur ulang minyak pirolisis.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:terbuatDari",
+                  "serialization": "PS terbuat dari minyak pirolisis.",
+                  "score": 0.8922
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "PS memiliki contoh produk daur ulang minyak pirolisis.",
+                  "score": 0.8372
+                }
+              ],
+              "evidence": "Pemicu pembuatan/hasil produk daur ulang dari JenisPlastik",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        }
+      }
+    },
+    {
+      "id_artikel": "ART017",
+      "judul": "Apa saja yang Bisa Ditabung di Bank Sampah Kota Bandung?",
+      "sumber": "BandungBergerak.id (kutipan resmi Pemkot Bandung) & Portal Kota Bandung",
+      "tanggal_publikasi": "2022-02-22",
+      "url": "https://bandungbergerak.id/article/detail/2226/apa-saja-yang-bisa-ditabung-di-bank-sampah-kota-bandung",
+      "topik": "Penerimaan plastik Bank Sampah Induk Kota Bandung",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Teks merujuk keterangan resmi Pemkot Bandung (terkonfirmasi di bandung.go.id 2024): Pet bersih/pet warna (PET), LD tutup galon/kresek (LDPE), dan PS bening (PS).",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Lokasi bank sampah induk di Kota Bandung ada tiga, yaitu Jalan Babakan Sari I No 64 Kecamatan Kiaracondong (081210635356), Jalan Sadang Tengah No 4 Kecamatan Coblong (081398125221), Jalan Hollis Bandung Barat (081223781970).",
+          "validated_relations": [
+            {
+              "subject": "ex:Kecamatan_Kiaracondong",
+              "subject_class": "ex:Kecamatan",
+              "subject_text": "Kecamatan Kiaracondong",
+              "predicate": "ex:bagianDariKota",
+              "object": "ex:Kota_Bandung",
+              "object_class": "ex:Kota",
+              "object_text": "Kota Bandung",
+              "sbert_score": 0.6293,
+              "serialization": "Kecamatan Kiaracondong bagian dari kota Kota Bandung.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:beradaDiKecamatan",
+                  "serialization": "Kecamatan Kiaracondong berada di kecamatan Kota Bandung.",
+                  "score": 0.6407
+                },
+                {
+                  "predicate": "ex:bagianDariKota",
+                  "serialization": "Kecamatan Kiaracondong bagian dari kota Kota Bandung.",
+                  "score": 0.6293
+                }
+              ],
+              "evidence": "Co-occurrence Kecamatan & Kota dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:Kecamatan_Coblong",
+              "subject_class": "ex:Kecamatan",
+              "subject_text": "Kecamatan Coblong",
+              "predicate": "ex:bagianDariKota",
+              "object": "ex:Kota_Bandung",
+              "object_class": "ex:Kota",
+              "object_text": "Kota Bandung",
+              "sbert_score": 0.6114,
+              "serialization": "Kecamatan Coblong bagian dari kota Kota Bandung.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:bagianDariKota",
+                  "serialization": "Kecamatan Coblong bagian dari kota Kota Bandung.",
+                  "score": 0.6114
+                },
+                {
+                  "predicate": "ex:beradaDiKecamatan",
+                  "serialization": "Kecamatan Coblong berada di kecamatan Kota Bandung.",
+                  "score": 0.6067
+                }
+              ],
+              "evidence": "Co-occurrence Kecamatan & Kota dalam kalimat",
+              "tbox_valid": true
+            }
+          ],
+          "blocked_relations": []
+        },
+        "teks_parafrasa": {
+          "text": "Bank Sampah Induk Babakan Sari berada di Kecamatan Kiaracondong dan menerima plastik PET, LDPE, serta PS. Bank Sampah Induk Sadang Serang berada di Kecamatan Coblong dan menerima plastik PET, LDPE, serta PS.",
+          "validated_relations": [
+            {
+              "subject": "ex:BankSampah_BSI-BDG-01",
+              "subject_class": "ex:BankSampah",
+              "subject_text": "Bank Sampah Induk Babakan Sari",
+              "predicate": "ex:beradaDiKecamatan",
+              "object": "ex:Kecamatan_Kiaracondong",
+              "object_class": "ex:Kecamatan",
+              "object_text": "Kecamatan Kiaracondong",
+              "sbert_score": 0.6504,
+              "serialization": "Bank Sampah Induk Babakan Sari berada di kecamatan Kecamatan Kiaracondong.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menerimaJenisPlastik",
+                  "serialization": "Bank Sampah Induk Babakan Sari menerima jenis plastik Kecamatan Kiaracondong.",
+                  "score": 0.7984
+                },
+                {
+                  "predicate": "ex:beradaDiKecamatan",
+                  "serialization": "Bank Sampah Induk Babakan Sari berada di kecamatan Kecamatan Kiaracondong.",
+                  "score": 0.6504
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "Bank Sampah Induk Babakan Sari dapat diolah dengan Kecamatan Kiaracondong.",
+                  "score": 0.6455
+                }
+              ],
+              "evidence": "Co-occurrence BankSampah & Kecamatan dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:BankSampah_BSI-BDG-01",
+              "subject_class": "ex:BankSampah",
+              "subject_text": "Bank Sampah Induk Babakan Sari",
+              "predicate": "ex:menerimaJenisPlastik",
+              "object": "ex:JenisPlastik_PET",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PET",
+              "sbert_score": 0.8201,
+              "serialization": "Bank Sampah Induk Babakan Sari menerima jenis plastik PET.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:beradaDiKecamatan",
+                  "serialization": "Bank Sampah Induk Babakan Sari berada di kecamatan PET.",
+                  "score": 0.8328
+                },
+                {
+                  "predicate": "ex:menerimaJenisPlastik",
+                  "serialization": "Bank Sampah Induk Babakan Sari menerima jenis plastik PET.",
+                  "score": 0.8201
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "Bank Sampah Induk Babakan Sari memiliki contoh produk daur ulang PET.",
+                  "score": 0.7659
+                }
+              ],
+              "evidence": "Pemicu penerimaan bank sampah + JenisPlastik",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:BankSampah_BSI-BDG-01",
+              "subject_class": "ex:BankSampah",
+              "subject_text": "Bank Sampah Induk Babakan Sari",
+              "predicate": "ex:menerimaJenisPlastik",
+              "object": "ex:JenisPlastik_LDPE",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "LDPE",
+              "sbert_score": 0.7502,
+              "serialization": "Bank Sampah Induk Babakan Sari menerima jenis plastik LDPE.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menerimaJenisPlastik",
+                  "serialization": "Bank Sampah Induk Babakan Sari menerima jenis plastik LDPE.",
+                  "score": 0.7502
+                },
+                {
+                  "predicate": "ex:beradaDiKecamatan",
+                  "serialization": "Bank Sampah Induk Babakan Sari berada di kecamatan LDPE.",
+                  "score": 0.6314
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "Bank Sampah Induk Babakan Sari memiliki contoh produk daur ulang LDPE.",
+                  "score": 0.6183
+                }
+              ],
+              "evidence": "Pemicu penerimaan bank sampah + JenisPlastik",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:BankSampah_BSI-BDG-01",
+              "subject_class": "ex:BankSampah",
+              "subject_text": "Bank Sampah Induk Babakan Sari",
+              "predicate": "ex:menerimaJenisPlastik",
+              "object": "ex:JenisPlastik_PS",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PS",
+              "sbert_score": 0.7327,
+              "serialization": "Bank Sampah Induk Babakan Sari menerima jenis plastik PS.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menerimaJenisPlastik",
+                  "serialization": "Bank Sampah Induk Babakan Sari menerima jenis plastik PS.",
+                  "score": 0.7327
+                },
+                {
+                  "predicate": "ex:beradaDiKecamatan",
+                  "serialization": "Bank Sampah Induk Babakan Sari berada di kecamatan PS.",
+                  "score": 0.6492
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "Bank Sampah Induk Babakan Sari memiliki contoh produk daur ulang PS.",
+                  "score": 0.594
+                }
+              ],
+              "evidence": "Pemicu penerimaan bank sampah + JenisPlastik",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:BankSampah_BSI-BDG-02",
+              "subject_class": "ex:BankSampah",
+              "subject_text": "Bank Sampah Induk Sadang Serang",
+              "predicate": "ex:beradaDiKecamatan",
+              "object": "ex:Kecamatan_Coblong",
+              "object_class": "ex:Kecamatan",
+              "object_text": "Kecamatan Coblong",
+              "sbert_score": 0.6155,
+              "serialization": "Bank Sampah Induk Sadang Serang berada di kecamatan Kecamatan Coblong.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menerimaJenisPlastik",
+                  "serialization": "Bank Sampah Induk Sadang Serang menerima jenis plastik Kecamatan Coblong.",
+                  "score": 0.7546
+                },
+                {
+                  "predicate": "ex:beradaDiKecamatan",
+                  "serialization": "Bank Sampah Induk Sadang Serang berada di kecamatan Kecamatan Coblong.",
+                  "score": 0.6155
+                },
+                {
+                  "predicate": "ex:dapatDiolahDengan",
+                  "serialization": "Bank Sampah Induk Sadang Serang dapat diolah dengan Kecamatan Coblong.",
+                  "score": 0.5967
+                }
+              ],
+              "evidence": "Co-occurrence BankSampah & Kecamatan dalam kalimat",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:BankSampah_BSI-BDG-02",
+              "subject_class": "ex:BankSampah",
+              "subject_text": "Bank Sampah Induk Sadang Serang",
+              "predicate": "ex:menerimaJenisPlastik",
+              "object": "ex:JenisPlastik_PET",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PET",
+              "sbert_score": 0.7614,
+              "serialization": "Bank Sampah Induk Sadang Serang menerima jenis plastik PET.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:beradaDiKecamatan",
+                  "serialization": "Bank Sampah Induk Sadang Serang berada di kecamatan PET.",
+                  "score": 0.7718
+                },
+                {
+                  "predicate": "ex:menerimaJenisPlastik",
+                  "serialization": "Bank Sampah Induk Sadang Serang menerima jenis plastik PET.",
+                  "score": 0.7614
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "Bank Sampah Induk Sadang Serang memiliki contoh produk daur ulang PET.",
+                  "score": 0.7007
+                }
+              ],
+              "evidence": "Pemicu penerimaan bank sampah + JenisPlastik",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:BankSampah_BSI-BDG-02",
+              "subject_class": "ex:BankSampah",
+              "subject_text": "Bank Sampah Induk Sadang Serang",
+              "predicate": "ex:menerimaJenisPlastik",
+              "object": "ex:JenisPlastik_LDPE",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "LDPE",
+              "sbert_score": 0.6469,
+              "serialization": "Bank Sampah Induk Sadang Serang menerima jenis plastik LDPE.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menerimaJenisPlastik",
+                  "serialization": "Bank Sampah Induk Sadang Serang menerima jenis plastik LDPE.",
+                  "score": 0.6469
+                },
+                {
+                  "predicate": "ex:beradaDiKecamatan",
+                  "serialization": "Bank Sampah Induk Sadang Serang berada di kecamatan LDPE.",
+                  "score": 0.5427
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "Bank Sampah Induk Sadang Serang memiliki contoh produk daur ulang LDPE.",
+                  "score": 0.5274
+                }
+              ],
+              "evidence": "Pemicu penerimaan bank sampah + JenisPlastik",
+              "tbox_valid": true
+            },
+            {
+              "subject": "ex:BankSampah_BSI-BDG-02",
+              "subject_class": "ex:BankSampah",
+              "subject_text": "Bank Sampah Induk Sadang Serang",
+              "predicate": "ex:menerimaJenisPlastik",
+              "object": "ex:JenisPlastik_PS",
+              "object_class": "ex:JenisPlastik",
+              "object_text": "PS",
+              "sbert_score": 0.6027,
+              "serialization": "Bank Sampah Induk Sadang Serang menerima jenis plastik PS.",
+              "sbert_ranking": [
+                {
+                  "predicate": "ex:menerimaJenisPlastik",
+                  "serialization": "Bank Sampah Induk Sadang Serang menerima jenis plastik PS.",
+                  "score": 0.6027
+                },
+                {
+                  "predicate": "ex:beradaDiKecamatan",
+                  "serialization": "Bank Sampah Induk Sadang Serang berada di kecamatan PS.",
+                  "score": 0.5239
+                },
+                {
+                  "predicate": "ex:memilikiContohProduk",
+                  "serialization": "Bank Sampah Induk Sadang Serang memiliki contoh produk daur ulang PS.",
+                  "score": 0.467
+                }
+              ],
+              "evidence": "Pemicu penerimaan bank sampah + JenisPlastik",
+              "tbox_valid": true
+            }
+          ],
           "blocked_relations": []
         }
       }

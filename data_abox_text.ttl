@@ -4,14 +4,20 @@
 ex:BankSampah_BANDUNG23-0143 ex:beradaDiKecamatan ex:Kecamatan_BuahBatu ;
     ex:search_terms "Bank Sampah Pinter" .
 
-ex:JenisPlastik_HDPE ex:memilikiContohProduk ex:Produk_PavingBlock ;
-    ex:search_terms "PE-HD" .
+ex:BankSampah_BSI-BDG-01 ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
+    ex:menerimaJenisPlastik ex:JenisPlastik_LDPE,
+        ex:JenisPlastik_PET,
+        ex:JenisPlastik_PS .
 
-ex:JenisPlastik_LDPE ex:memilikiContohProduk ex:Produk_PavingBlokBeton ;
-    ex:search_terms "PE-LD",
-        "low-density polyethylene" .
+ex:BankSampah_BSI-BDG-02 ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
+    ex:menerimaJenisPlastik ex:JenisPlastik_LDPE,
+        ex:JenisPlastik_PET,
+        ex:JenisPlastik_PS .
 
-ex:JenisPlastik_PS ex:search_terms "polisterina" .
+ex:Sampah_BotolHDPE a ex:ContohSampahPlastik ;
+    ex:search_terms "botol HDPE" ;
+    ex:terbuatDari ex:JenisPlastik_HDPE ;
+    schema:name "botol HDPE"@id .
 
 ex:Sampah_BotolPET a ex:ContohSampahPlastik ;
     ex:search_terms "botol PET" ;
@@ -23,10 +29,25 @@ ex:Sampah_BotolPlastik a ex:ContohSampahPlastik ;
     ex:terbuatDari ex:JenisPlastik_PET ;
     schema:name "Botol plastik"@id .
 
+ex:Sampah_KantongPlastik a ex:ContohSampahPlastik ;
+    ex:search_terms "kantong plastik" ;
+    ex:terbuatDari ex:JenisPlastik_LDPE ;
+    schema:name "kantong plastik"@id .
+
 ex:Sampah_KemasanAirMineral a ex:ContohSampahPlastik ;
     ex:search_terms "kemasan air mineral" ;
     ex:terbuatDari ex:JenisPlastik_PET ;
     schema:name "kemasan air mineral"@id .
+
+ex:Sampah_KemasanElektronik a ex:ContohSampahPlastik ;
+    ex:search_terms "kemasan elektronik" ;
+    ex:terbuatDari ex:JenisPlastik_PS ;
+    schema:name "kemasan elektronik"@id .
+
+ex:Sampah_KemasanHDPE a ex:ContohSampahPlastik ;
+    ex:search_terms "kemasan HDPE" ;
+    ex:terbuatDari ex:JenisPlastik_HDPE ;
+    schema:name "kemasan HDPE"@id .
 
 ex:Sampah_PeralatanMakan a ex:ContohSampahPlastik ;
     ex:search_terms "peralatan makan" ;
@@ -56,6 +77,10 @@ ex:JenisPlastik_PVC ex:dapatDiolahDengan ex:Proses_MetodeKering ;
 ex:Kecamatan_BuahBatu ex:bagianDariKota ex:Kota_Bandung ;
     ex:search_terms "Kecamatan Buahbatu" .
 
+ex:Kecamatan_Coblong ex:bagianDariKota ex:Kota_Bandung .
+
+ex:Kecamatan_Kiaracondong ex:bagianDariKota ex:Kota_Bandung .
+
 ex:Produk_PavingBlock a ex:ProdukDaurUlang ;
     ex:search_terms "paving block" ;
     schema:name "paving block"@id .
@@ -72,11 +97,6 @@ ex:Proses_DaurUlangMekanis a ex:ProsesDaurUlang ;
     ex:search_terms "daur ulang dengan mekanis",
         "daur ulang mekanis" ;
     schema:name "daur ulang mekanis"@id .
-
-ex:Proses_Ekstrusi a ex:ProsesDaurUlang ;
-    ex:menghasilkanProduk ex:Produk_GranulatPET ;
-    ex:search_terms "ekstrusi" ;
-    schema:name "ekstrusi"@id .
 
 ex:Proses_MetodeKering a ex:ProsesDaurUlang ;
     ex:menghasilkanProduk ex:Produk_CampuranAspalACWC ;
@@ -95,6 +115,12 @@ ex:Proses_PengondisianSerpihan a ex:ProsesDaurUlang ;
     ex:search_terms "pengondisian serpihan" ;
     schema:name "pengondisian serpihan"@id .
 
+ex:JenisPlastik_HDPE ex:dapatDiolahDengan ex:Proses_Ekstrusi,
+        ex:Proses_InjectionMolding ;
+    ex:memilikiContohProduk ex:Produk_PavingBlock,
+        ex:Produk_PelletHDPE ;
+    ex:search_terms "PE-HD" .
+
 ex:Produk_CampuranAspalACWC a ex:ProdukDaurUlang ;
     ex:search_terms "campuran aspal AC-WC" ;
     schema:name "campuran aspal AC-WC"@id .
@@ -103,10 +129,54 @@ ex:Produk_GranulatPET a ex:ProdukDaurUlang ;
     ex:search_terms "granulat PET" ;
     schema:name "granulat PET"@id .
 
+ex:Produk_PelletHDPE a ex:ProdukDaurUlang ;
+    ex:search_terms "pellet HDPE" ;
+    schema:name "pellet HDPE"@id .
+
 ex:Proses_CompressionMolding a ex:ProsesDaurUlang ;
     ex:menghasilkanProduk ex:Produk_KlemPemegangPipaParalon ;
     ex:search_terms "compression molding" ;
     schema:name "compression molding"@id .
+
+ex:Proses_Ekstrusi a ex:ProsesDaurUlang ;
+    ex:menghasilkanProduk ex:Produk_GranulatPET,
+        ex:Produk_PelletHDPE ;
+    ex:search_terms "ekstrusi" ;
+    schema:name "ekstrusi"@id .
+
+ex:Proses_InjectionMolding a ex:ProsesDaurUlang ;
+    ex:search_terms "injection molding" ;
+    schema:name "injection molding"@id .
+
+ex:Proses_Pirolisis a ex:ProsesDaurUlang ;
+    ex:menghasilkanProduk ex:Produk_MinyakPirolisis ;
+    ex:search_terms "pirolisis" ;
+    schema:name "pirolisis"@id .
+
+ex:JenisPlastik_LDPE ex:dapatDiolahDengan ex:Proses_Pirolisis ;
+    ex:memilikiContohProduk ex:Produk_MinyakPirolisis,
+        ex:Produk_PavingBlokBeton ;
+    ex:search_terms "PE-LD",
+        "low-density polyethylene" .
+
+ex:JenisPlastik_PP ex:dapatDiolahDengan ex:Proses_CompressionMolding,
+        ex:Proses_InjectionMolding ;
+    ex:memilikiContohProduk ex:Produk_KlemPemegangPipaParalon ;
+    ex:search_terms "polipropilen" .
+
+ex:JenisPlastik_PS ex:dapatDiolahDengan ex:Proses_Pirolisis ;
+    ex:memilikiContohProduk ex:Produk_MinyakPirolisis ;
+    ex:search_terms "polisterina",
+        "polistirena" .
+
+ex:Produk_KlemPemegangPipaParalon a ex:ProdukDaurUlang ;
+    ex:search_terms "klem pemegang pipa paralon",
+        "klem pipa paralon" ;
+    schema:name "klem pemegang pipa paralon"@id .
+
+ex:Produk_MinyakPirolisis a ex:ProdukDaurUlang ;
+    ex:search_terms "minyak pirolisis" ;
+    schema:name "minyak pirolisis"@id .
 
 ex:JenisPlastik_PET ex:dapatDiolahDengan ex:Proses_CompressionMolding,
         ex:Proses_DaurUlangMekanis,
@@ -117,13 +187,4 @@ ex:JenisPlastik_PET ex:dapatDiolahDengan ex:Proses_CompressionMolding,
     ex:memilikiContohProduk ex:Produk_GranulatPET,
         ex:Produk_KlemPemegangPipaParalon,
         ex:Produk_PoliesterStapleFiber .
-
-ex:JenisPlastik_PP ex:dapatDiolahDengan ex:Proses_CompressionMolding ;
-    ex:memilikiContohProduk ex:Produk_KlemPemegangPipaParalon ;
-    ex:search_terms "polipropilen" .
-
-ex:Produk_KlemPemegangPipaParalon a ex:ProdukDaurUlang ;
-    ex:search_terms "klem pemegang pipa paralon",
-        "klem pipa paralon" ;
-    schema:name "klem pemegang pipa paralon"@id .
 

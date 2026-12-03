@@ -2,18 +2,18 @@
   "metadata": {
     "sbert_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
     "abox_reference": "data_abox_structured.ttl",
-    "total_artikel": 12,
-    "total_mentions": 102,
+    "total_artikel": 17,
+    "total_mentions": 154,
     "distribusi_status": {
-      "RESOLVED_ABOX_EXACT": 34,
+      "RESOLVED_ABOX_EXACT": 59,
       "RESOLVED_CATEGORY_MEMBER": 11,
       "RESOLVED_CONTEXT_SYNONYM": 3,
-      "NEW_ENTITY_DISCOVERED": 27,
-      "RESOLVED_SBERT": 10,
-      "RESOLVED_SBERT_BLOCKED": 2,
+      "NEW_ENTITY_DISCOVERED": 37,
+      "RESOLVED_SBERT": 13,
+      "RESOLVED_SBERT_BLOCKED": 4,
       "CANDIDATE_REVIEW": 2,
-      "NEW_ENTITY_DEDUPLICATED": 8,
-      "UNRESOLVED_SUBTYPE": 2,
+      "NEW_ENTITY_DEDUPLICATED": 19,
+      "UNRESOLVED_SUBTYPE": 3,
       "UNRESOLVED_AMBIGUOUS": 2,
       "OUT_OF_ONTOLOGY_SCOPE": 1
     }
@@ -3693,6 +3693,1745 @@
                     "uri": "ex:JenisPlastik_PET",
                     "score": 0.5139,
                     "matched_term": "Polyethylene Terephthalate"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART013",
+      "judul": "Pengaruh Temperatur Ekstrusi dan Kecepatan Screw Terhadap Karakteristik Pellet HDPE Daur Ulang",
+      "sumber": "Prosiding SNTI — Politeknik ATI Makassar",
+      "tanggal_publikasi": "2025-12-31",
+      "url": "https://journal.atim.ac.id/index.php/prosiding/article/view/1274",
+      "topik": "Ekstrusi dan pellet HDPE",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; pengujian skala laboratorium dengan single-screw extruder pada suhu 200-240 derajat Celsius.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Upaya daur ulang HDPE menjadi pellet merupakan solusi untuk mengurangi dampak lingkungan sekaligus mendukung penerapan ekonomi sirkular.",
+          "sentences": [
+            "Upaya daur ulang HDPE menjadi pellet merupakan solusi untuk mengurangi dampak lingkungan sekaligus mendukung penerapan ekonomi sirkular."
+          ],
+          "entities_resolved": [
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 17,
+              "end_char": 21,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_HDPE",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "HDPE",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_HDPE",
+                    "score": 1.0,
+                    "matched_term": "HDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_LDPE",
+                    "score": 0.6414,
+                    "matched_term": "LDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.5104,
+                    "matched_term": "PS"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Limbah kemasan HDPE dapat diolah menggunakan proses ekstrusi dengan variasi temperatur dan kecepatan screw. Pada penelitian tersebut, ekstrusi menghasilkan pellet HDPE dengan struktur kimia yang stabil.",
+          "sentences": [
+            "Limbah kemasan HDPE dapat diolah menggunakan proses ekstrusi dengan variasi temperatur dan kecepatan screw.",
+            "Pada penelitian tersebut, ekstrusi menghasilkan pellet HDPE dengan struktur kimia yang stabil."
+          ],
+          "entities_resolved": [
+            {
+              "text": "kemasan HDPE",
+              "label": "BENDA_PLASTIK",
+              "start_char": 7,
+              "end_char": 19,
+              "ner_sources": [
+                "PATTERN_RULE"
+              ],
+              "er": {
+                "uri": "ex:Benda_KemasanHDPE",
+                "status": "NEW_ENTITY_DISCOVERED",
+                "method": "NEW_ENTITY_DISCOVERY",
+                "sbert_score": 0.3235,
+                "lexical_overlap": 0.0,
+                "matched_term": null,
+                "note": "Entitas baru di luar A-Box terstruktur (kandidat A-Box teks)",
+                "abox_produk_top": [
+                  {
+                    "uri": "ex:Produk_BahanInsulasi",
+                    "score": 0.5084,
+                    "matched_term": "Bahan insulasi"
+                  },
+                  {
+                    "uri": "ex:Produk_Karpet",
+                    "score": 0.4348,
+                    "matched_term": "karpet"
+                  }
+                ],
+                "abox_produk_lexical": 0.0
+              }
+            },
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 15,
+              "end_char": 19,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_HDPE",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "HDPE",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_HDPE",
+                    "score": 1.0,
+                    "matched_term": "HDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_LDPE",
+                    "score": 0.6414,
+                    "matched_term": "LDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.5104,
+                    "matched_term": "PS"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "ekstrusi",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 52,
+              "end_char": 60,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Proses_Ekstrusi",
+                "status": "NEW_ENTITY_DEDUPLICATED",
+                "method": "SBERT+LEXICAL_DEDUP",
+                "sbert_score": 1.0,
+                "lexical_overlap": 1.0,
+                "matched_term": "ekstrusi",
+                "note": "Disatukan ke entitas baru kanonik 'ekstrusi'"
+              }
+            },
+            {
+              "text": "ekstrusi",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 134,
+              "end_char": 142,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Proses_Ekstrusi",
+                "status": "NEW_ENTITY_DEDUPLICATED",
+                "method": "SBERT+LEXICAL_DEDUP",
+                "sbert_score": 1.0,
+                "lexical_overlap": 1.0,
+                "matched_term": "ekstrusi",
+                "note": "Disatukan ke entitas baru kanonik 'ekstrusi'"
+              }
+            },
+            {
+              "text": "pellet HDPE",
+              "label": "BENDA_PLASTIK",
+              "start_char": 156,
+              "end_char": 167,
+              "ner_sources": [
+                "PATTERN_RULE"
+              ],
+              "er": {
+                "uri": "ex:Benda_PelletHDPE",
+                "status": "NEW_ENTITY_DISCOVERED",
+                "method": "NEW_ENTITY_DISCOVERY",
+                "sbert_score": 0.7263,
+                "lexical_overlap": 0.3333,
+                "matched_term": null,
+                "note": "Entitas baru di luar A-Box terstruktur (kandidat A-Box teks)",
+                "abox_produk_top": [
+                  {
+                    "uri": "ex:Produk_BahanInsulasi",
+                    "score": 0.5109,
+                    "matched_term": "Bahan insulasi"
+                  },
+                  {
+                    "uri": "ex:Produk_Karpet",
+                    "score": 0.3578,
+                    "matched_term": "karpet"
+                  }
+                ],
+                "abox_produk_lexical": 0.0
+              }
+            },
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 163,
+              "end_char": 167,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_HDPE",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "HDPE",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_HDPE",
+                    "score": 1.0,
+                    "matched_term": "HDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_LDPE",
+                    "score": 0.6414,
+                    "matched_term": "LDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.5104,
+                    "matched_term": "PS"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART014",
+      "judul": "Analisis Konsumsi Daya dan Laju Aliran Massa pada Proses Daur Ulang Limbah Sampah Plastik Menggunakan Mesin Injection Molding",
+      "sumber": "ELEMEN: Jurnal Teknik Mesin — Politeknik Negeri Tanah Laut",
+      "tanggal_publikasi": "2023-12-28",
+      "url": "https://je.politala.ac.id/index.php/JE/article/view/269",
+      "topik": "Injection molding HDPE dan PP",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; pengujian mesin injection molding vertikal untuk sampah botol HDPE dan PP.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "The temperature required for HDPE plastic waste is 300°C and requires 1035 Watts of power, while PP plastic waste uses a temperature of 164°C with a power of 957 watts.",
+          "sentences": [
+            "The temperature required for HDPE plastic waste is 300°C and requires 1035 Watts of power, while PP plastic waste uses a temperature of 164°C with a power of 957 watts."
+          ],
+          "entities_resolved": [
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 29,
+              "end_char": 33,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_HDPE",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "HDPE",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_HDPE",
+                    "score": 1.0,
+                    "matched_term": "HDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_LDPE",
+                    "score": 0.6414,
+                    "matched_term": "LDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.5104,
+                    "matched_term": "PS"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "PP",
+              "label": "JENIS_PLASTIK",
+              "start_char": 97,
+              "end_char": 99,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_PP",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "PP",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_PP",
+                    "score": 1.0,
+                    "matched_term": "PP"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.7388,
+                    "matched_term": "PS"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_Other",
+                    "score": 0.5104,
+                    "matched_term": "OTHER"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Penelitian mengolah cacahan sampah botol HDPE dan limbah PP menggunakan proses injection molding vertikal. Suhu operasi dan laju aliran massa diuji untuk daur ulang plastik HDPE serta PP melalui injection molding.",
+          "sentences": [
+            "Penelitian mengolah cacahan sampah botol HDPE dan limbah PP menggunakan proses injection molding vertikal.",
+            "Suhu operasi dan laju aliran massa diuji untuk daur ulang plastik HDPE serta PP melalui injection molding."
+          ],
+          "entities_resolved": [
+            {
+              "text": "botol HDPE",
+              "label": "BENDA_PLASTIK",
+              "start_char": 35,
+              "end_char": 45,
+              "ner_sources": [
+                "PATTERN_RULE"
+              ],
+              "er": {
+                "uri": "ex:Benda_BotolHDPE",
+                "status": "NEW_ENTITY_DISCOVERED",
+                "method": "NEW_ENTITY_DISCOVERY",
+                "sbert_score": 0.6958,
+                "lexical_overlap": 0.3333,
+                "matched_term": null,
+                "note": "Entitas baru di luar A-Box terstruktur (kandidat A-Box teks)",
+                "abox_produk_top": [
+                  {
+                    "uri": "ex:Produk_BotolDeterjen",
+                    "score": 0.8543,
+                    "matched_term": "Botol deterjen"
+                  },
+                  {
+                    "uri": "ex:Produk_BotolMinuman",
+                    "score": 0.809,
+                    "matched_term": "Botol minuman"
+                  }
+                ],
+                "abox_produk_lexical": 0.3333
+              }
+            },
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 41,
+              "end_char": 45,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_HDPE",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "HDPE",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_HDPE",
+                    "score": 1.0,
+                    "matched_term": "HDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_LDPE",
+                    "score": 0.6414,
+                    "matched_term": "LDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.5104,
+                    "matched_term": "PS"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "PP",
+              "label": "JENIS_PLASTIK",
+              "start_char": 57,
+              "end_char": 59,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_PP",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "PP",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_PP",
+                    "score": 1.0,
+                    "matched_term": "PP"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.7388,
+                    "matched_term": "PS"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_Other",
+                    "score": 0.5104,
+                    "matched_term": "OTHER"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "injection molding",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 79,
+              "end_char": 96,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Proses_InjectionMolding",
+                "status": "NEW_ENTITY_DISCOVERED",
+                "method": "NEW_ENTITY_DISCOVERY",
+                "sbert_score": 0.6877,
+                "lexical_overlap": 0.3333,
+                "matched_term": null,
+                "note": "Entitas baru di luar A-Box terstruktur (kandidat A-Box teks)"
+              }
+            },
+            {
+              "text": "HDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 173,
+              "end_char": 177,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_HDPE",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "HDPE",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_HDPE",
+                    "score": 1.0,
+                    "matched_term": "HDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_LDPE",
+                    "score": 0.6414,
+                    "matched_term": "LDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.5104,
+                    "matched_term": "PS"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "PP",
+              "label": "JENIS_PLASTIK",
+              "start_char": 184,
+              "end_char": 186,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_PP",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "PP",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_PP",
+                    "score": 1.0,
+                    "matched_term": "PP"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.7388,
+                    "matched_term": "PS"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_Other",
+                    "score": 0.5104,
+                    "matched_term": "OTHER"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "injection molding",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 195,
+              "end_char": 212,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Proses_InjectionMolding",
+                "status": "NEW_ENTITY_DEDUPLICATED",
+                "method": "SBERT+LEXICAL_DEDUP",
+                "sbert_score": 1.0,
+                "lexical_overlap": 1.0,
+                "matched_term": "injection molding",
+                "note": "Disatukan ke entitas baru kanonik 'injection molding'"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART015",
+      "judul": "Analisis Karakteristik Pirolisis Limbah Plastik Low Density Polyetylene (LDPE) Sebagai Bahan Bakar Alternatif",
+      "sumber": "TURBO: Jurnal Program Studi Teknik Mesin — Universitas Muhammadiyah Metro",
+      "tanggal_publikasi": "2020-07-02",
+      "url": "https://ojs.ummetro.ac.id/index.php/turbo/article/view/1158",
+      "topik": "Pirolisis kantong plastik LDPE",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak; hasil penelitian konversi termal kantong plastik LDPE skala laboratorium, bukan rekomendasi pengolahan rumah tangga.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "This research was conducted by utilizing waste plastic bags Low-Density Polyethylene (LDPE) to be converted into fuel oil by the pyrolysis process.",
+          "sentences": [
+            "This research was conducted by utilizing waste plastic bags Low-Density Polyethylene (LDPE) to be converted into fuel oil by the pyrolysis process."
+          ],
+          "entities_resolved": [
+            {
+              "text": "plastic bags Low-Density Polyethylene",
+              "label": "JENIS_PLASTIK",
+              "start_char": 47,
+              "end_char": 84,
+              "ner_sources": [
+                "BERT(PRD)+MORFO"
+              ],
+              "er": {
+                "uri": null,
+                "status": "UNRESOLVED_SUBTYPE",
+                "method": "SBERT_BELOW_THRESHOLD",
+                "sbert_score": 0.7131,
+                "margin": 0.0313,
+                "matched_term": null,
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_LDPE",
+                    "score": 0.7131,
+                    "matched_term": "Low Density Polyethylene"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_HDPE",
+                    "score": 0.6818,
+                    "matched_term": "High Density Polyethylene"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PET",
+                    "score": 0.6108,
+                    "matched_term": "Polyethylene Terephthalate"
+                  }
+                ],
+                "note": "Skor SBERT di bawah ambang dan bukan sinonim penuh 7 resin utama (mis. sub-jenis seperti styrofoam tidak disamakan penuh dengan seluruh kelas PS)."
+              }
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 86,
+              "end_char": 90,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_LDPE",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "LDPE",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_LDPE",
+                    "score": 1.0,
+                    "matched_term": "LDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_HDPE",
+                    "score": 0.6414,
+                    "matched_term": "HDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.4466,
+                    "matched_term": "PS"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Limbah kantong plastik yang terbuat dari LDPE diolah menggunakan proses pirolisis pada variasi suhu pemanasan. Pada penelitian tersebut, pirolisis mengolah LDPE menjadi minyak pirolisis sebagai bahan bakar alternatif.",
+          "sentences": [
+            "Limbah kantong plastik yang terbuat dari LDPE diolah menggunakan proses pirolisis pada variasi suhu pemanasan.",
+            "Pada penelitian tersebut, pirolisis mengolah LDPE menjadi minyak pirolisis sebagai bahan bakar alternatif."
+          ],
+          "entities_resolved": [
+            {
+              "text": "kantong plastik",
+              "label": "BENDA_PLASTIK",
+              "start_char": 7,
+              "end_char": 22,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Benda_KantongPlastik",
+                "status": "NEW_ENTITY_DISCOVERED",
+                "method": "NEW_ENTITY_DISCOVERY",
+                "sbert_score": 0.7026,
+                "lexical_overlap": 0.3333,
+                "matched_term": null,
+                "note": "Entitas baru di luar A-Box terstruktur (kandidat A-Box teks)",
+                "abox_produk_top": [
+                  {
+                    "uri": "ex:Produk_KantongPelapisTempatSampah",
+                    "score": 0.7613,
+                    "matched_term": "Kantong pelapis tempat sampah"
+                  },
+                  {
+                    "uri": "ex:Produk_Karpet",
+                    "score": 0.5826,
+                    "matched_term": "karpet"
+                  }
+                ],
+                "abox_produk_lexical": 0.2
+              }
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 41,
+              "end_char": 45,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_LDPE",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "LDPE",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_LDPE",
+                    "score": 1.0,
+                    "matched_term": "LDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_HDPE",
+                    "score": 0.6414,
+                    "matched_term": "HDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.4466,
+                    "matched_term": "PS"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "pirolisis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 72,
+              "end_char": 81,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Proses_Pirolisis",
+                "status": "NEW_ENTITY_DISCOVERED",
+                "method": "NEW_ENTITY_DISCOVERY",
+                "sbert_score": 0.6054,
+                "lexical_overlap": 0.0,
+                "matched_term": null,
+                "note": "Entitas baru di luar A-Box terstruktur (kandidat A-Box teks)"
+              }
+            },
+            {
+              "text": "pirolisis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 137,
+              "end_char": 146,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Proses_Pirolisis",
+                "status": "NEW_ENTITY_DEDUPLICATED",
+                "method": "SBERT+LEXICAL_DEDUP",
+                "sbert_score": 1.0,
+                "lexical_overlap": 1.0,
+                "matched_term": "pirolisis",
+                "note": "Disatukan ke entitas baru kanonik 'pirolisis'"
+              }
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 156,
+              "end_char": 160,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_LDPE",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "LDPE",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_LDPE",
+                    "score": 1.0,
+                    "matched_term": "LDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_HDPE",
+                    "score": 0.6414,
+                    "matched_term": "HDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.4466,
+                    "matched_term": "PS"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "minyak pirolisis",
+              "label": "BENDA_PLASTIK",
+              "start_char": 169,
+              "end_char": 185,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Benda_MinyakPirolisis",
+                "status": "NEW_ENTITY_DISCOVERED",
+                "method": "NEW_ENTITY_DISCOVERY",
+                "sbert_score": 0.4104,
+                "lexical_overlap": 0.0,
+                "matched_term": null,
+                "note": "Entitas baru di luar A-Box terstruktur (kandidat A-Box teks)",
+                "abox_produk_top": [
+                  {
+                    "uri": "ex:Produk_BahanInsulasi",
+                    "score": 0.3613,
+                    "matched_term": "Bahan insulasi"
+                  },
+                  {
+                    "uri": "ex:Produk_Karpet",
+                    "score": 0.2961,
+                    "matched_term": "karpet"
+                  }
+                ],
+                "abox_produk_lexical": 0.0
+              }
+            },
+            {
+              "text": "pirolisis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 176,
+              "end_char": 185,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Proses_Pirolisis",
+                "status": "NEW_ENTITY_DEDUPLICATED",
+                "method": "SBERT+LEXICAL_DEDUP",
+                "sbert_score": 1.0,
+                "lexical_overlap": 1.0,
+                "matched_term": "pirolisis",
+                "note": "Disatukan ke entitas baru kanonik 'pirolisis'"
+              }
+            },
+            {
+              "text": "bahan bakar alternatif",
+              "label": "BENDA_PLASTIK",
+              "start_char": 194,
+              "end_char": 216,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Benda_BahanBakarAlternatif",
+                "status": "NEW_ENTITY_DISCOVERED",
+                "method": "NEW_ENTITY_DISCOVERY",
+                "sbert_score": 0.3765,
+                "lexical_overlap": 0.0,
+                "matched_term": null,
+                "note": "Entitas baru di luar A-Box terstruktur (kandidat A-Box teks)",
+                "abox_produk_top": [
+                  {
+                    "uri": "ex:Produk_BahanInsulasi",
+                    "score": 0.4689,
+                    "matched_term": "Bahan insulasi"
+                  },
+                  {
+                    "uri": "ex:Produk_Karpet",
+                    "score": 0.345,
+                    "matched_term": "karpet"
+                  }
+                ],
+                "abox_produk_lexical": 0.25
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART016",
+      "judul": "Pirolisis Limbah Plastik Polistirena dengan Menggunakan Katalis Zeolit Alam dan Bentonit",
+      "sumber": "ETD Repository — Universitas Gadjah Mada",
+      "tanggal_publikasi": "2020",
+      "url": "https://etd.repository.ugm.ac.id/penelitian/detail/185500",
+      "topik": "Pirolisis polistirena (PS)",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Abstrak tesis; pengujian pirolisis katalitik polistirena skala laboratorium dengan zeolit alam dan bentonit.",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Penggunaan polistirena seperti untuk dekorasi, kemasan makanan, dan kemasan elektronik. Metode pirolisis dapat dianggap sebagai salah satu metode ramah lingkungan untuk mendaur ulang sampah polistirena.",
+          "sentences": [
+            "Penggunaan polistirena seperti untuk dekorasi, kemasan makanan, dan kemasan elektronik.",
+            "Metode pirolisis dapat dianggap sebagai salah satu metode ramah lingkungan untuk mendaur ulang sampah polistirena."
+          ],
+          "entities_resolved": [
+            {
+              "text": "polistirena",
+              "label": "JENIS_PLASTIK",
+              "start_char": 11,
+              "end_char": 22,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_PS",
+                "status": "RESOLVED_SBERT",
+                "method": "SBERT_ORTOGRAFI_KIMIA",
+                "sbert_score": 0.9885,
+                "normalized_query": "polystyrene",
+                "margin": 0.4404,
+                "matched_term": "Polystyrene",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.9885,
+                    "matched_term": "Polystyrene"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PP",
+                    "score": 0.5481,
+                    "matched_term": "Polypropylene"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PET",
+                    "score": 0.5139,
+                    "matched_term": "Polyethylene Terephthalate"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "kemasan makanan",
+              "label": "BENDA_PLASTIK",
+              "start_char": 47,
+              "end_char": 62,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Benda_KemasanMakanan",
+                "status": "NEW_ENTITY_DISCOVERED",
+                "method": "NEW_ENTITY_DISCOVERY",
+                "sbert_score": 0.9733,
+                "lexical_overlap": 0.3333,
+                "matched_term": null,
+                "note": "Entitas baru di luar A-Box terstruktur (kandidat A-Box teks)",
+                "abox_produk_top": [
+                  {
+                    "uri": "ex:Produk_KartonTelur",
+                    "score": 0.5151,
+                    "matched_term": "karton telur"
+                  },
+                  {
+                    "uri": "ex:Produk_Karpet",
+                    "score": 0.5127,
+                    "matched_term": "karpet"
+                  }
+                ],
+                "abox_produk_lexical": 0.0
+              }
+            },
+            {
+              "text": "kemasan elektronik",
+              "label": "BENDA_PLASTIK",
+              "start_char": 68,
+              "end_char": 86,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Benda_KemasanElektronik",
+                "status": "NEW_ENTITY_DISCOVERED",
+                "method": "NEW_ENTITY_DISCOVERY",
+                "sbert_score": 0.5621,
+                "lexical_overlap": 0.0,
+                "matched_term": null,
+                "note": "Entitas baru di luar A-Box terstruktur (kandidat A-Box teks)",
+                "abox_produk_top": [
+                  {
+                    "uri": "ex:Produk_Kabel",
+                    "score": 0.5319,
+                    "matched_term": "kabel"
+                  },
+                  {
+                    "uri": "ex:Produk_Karpet",
+                    "score": 0.5039,
+                    "matched_term": "karpet"
+                  }
+                ],
+                "abox_produk_lexical": 0.0
+              }
+            },
+            {
+              "text": "pirolisis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 95,
+              "end_char": 104,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Proses_Pirolisis",
+                "status": "NEW_ENTITY_DEDUPLICATED",
+                "method": "SBERT+LEXICAL_DEDUP",
+                "sbert_score": 1.0,
+                "lexical_overlap": 1.0,
+                "matched_term": "pirolisis",
+                "note": "Disatukan ke entitas baru kanonik 'pirolisis'"
+              }
+            },
+            {
+              "text": "polistirena",
+              "label": "JENIS_PLASTIK",
+              "start_char": 190,
+              "end_char": 201,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_PS",
+                "status": "RESOLVED_SBERT",
+                "method": "SBERT_ORTOGRAFI_KIMIA",
+                "sbert_score": 0.9885,
+                "normalized_query": "polystyrene",
+                "margin": 0.4404,
+                "matched_term": "Polystyrene",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.9885,
+                    "matched_term": "Polystyrene"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PP",
+                    "score": 0.5481,
+                    "matched_term": "Polypropylene"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PET",
+                    "score": 0.5139,
+                    "matched_term": "Polyethylene Terephthalate"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Sampah kemasan makanan dan kemasan elektronik yang berbahan polistirena atau PS sulit terurai secara alami. Limbah PS dapat diolah menggunakan proses pirolisis berkatalis yang menghasilkan minyak pirolisis.",
+          "sentences": [
+            "Sampah kemasan makanan dan kemasan elektronik yang berbahan polistirena atau PS sulit terurai secara alami.",
+            "Limbah PS dapat diolah menggunakan proses pirolisis berkatalis yang menghasilkan minyak pirolisis."
+          ],
+          "entities_resolved": [
+            {
+              "text": "kemasan makanan",
+              "label": "BENDA_PLASTIK",
+              "start_char": 7,
+              "end_char": 22,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Benda_KemasanMakanan",
+                "status": "NEW_ENTITY_DEDUPLICATED",
+                "method": "SBERT+LEXICAL_DEDUP",
+                "sbert_score": 1.0,
+                "lexical_overlap": 1.0,
+                "matched_term": "kemasan makanan",
+                "note": "Disatukan ke entitas baru kanonik 'kemasan makanan'",
+                "abox_produk_top": [
+                  {
+                    "uri": "ex:Produk_KartonTelur",
+                    "score": 0.5151,
+                    "matched_term": "karton telur"
+                  },
+                  {
+                    "uri": "ex:Produk_Karpet",
+                    "score": 0.5127,
+                    "matched_term": "karpet"
+                  }
+                ],
+                "abox_produk_lexical": 0.0
+              }
+            },
+            {
+              "text": "kemasan elektronik",
+              "label": "BENDA_PLASTIK",
+              "start_char": 27,
+              "end_char": 45,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Benda_KemasanElektronik",
+                "status": "NEW_ENTITY_DEDUPLICATED",
+                "method": "SBERT+LEXICAL_DEDUP",
+                "sbert_score": 1.0,
+                "lexical_overlap": 1.0,
+                "matched_term": "kemasan elektronik",
+                "note": "Disatukan ke entitas baru kanonik 'kemasan elektronik'",
+                "abox_produk_top": [
+                  {
+                    "uri": "ex:Produk_Kabel",
+                    "score": 0.5319,
+                    "matched_term": "kabel"
+                  },
+                  {
+                    "uri": "ex:Produk_Karpet",
+                    "score": 0.5039,
+                    "matched_term": "karpet"
+                  }
+                ],
+                "abox_produk_lexical": 0.0
+              }
+            },
+            {
+              "text": "polistirena",
+              "label": "JENIS_PLASTIK",
+              "start_char": 60,
+              "end_char": 71,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_PS",
+                "status": "RESOLVED_SBERT",
+                "method": "SBERT_ORTOGRAFI_KIMIA",
+                "sbert_score": 0.9885,
+                "normalized_query": "polystyrene",
+                "margin": 0.4404,
+                "matched_term": "Polystyrene",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.9885,
+                    "matched_term": "Polystyrene"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PP",
+                    "score": 0.5481,
+                    "matched_term": "Polypropylene"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PET",
+                    "score": 0.5139,
+                    "matched_term": "Polyethylene Terephthalate"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "PS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 77,
+              "end_char": 79,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_PS",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "PS",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 1.0,
+                    "matched_term": "PS"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PP",
+                    "score": 0.7388,
+                    "matched_term": "PP"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_Other",
+                    "score": 0.6234,
+                    "matched_term": "OTHER"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "PS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 115,
+              "end_char": 117,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_PS",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "PS",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 1.0,
+                    "matched_term": "PS"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PP",
+                    "score": 0.7388,
+                    "matched_term": "PP"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_Other",
+                    "score": 0.6234,
+                    "matched_term": "OTHER"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "pirolisis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 150,
+              "end_char": 159,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Proses_Pirolisis",
+                "status": "NEW_ENTITY_DEDUPLICATED",
+                "method": "SBERT+LEXICAL_DEDUP",
+                "sbert_score": 1.0,
+                "lexical_overlap": 1.0,
+                "matched_term": "pirolisis",
+                "note": "Disatukan ke entitas baru kanonik 'pirolisis'"
+              }
+            },
+            {
+              "text": "minyak pirolisis",
+              "label": "BENDA_PLASTIK",
+              "start_char": 189,
+              "end_char": 205,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Benda_MinyakPirolisis",
+                "status": "NEW_ENTITY_DEDUPLICATED",
+                "method": "SBERT+LEXICAL_DEDUP",
+                "sbert_score": 1.0,
+                "lexical_overlap": 1.0,
+                "matched_term": "minyak pirolisis",
+                "note": "Disatukan ke entitas baru kanonik 'minyak pirolisis'",
+                "abox_produk_top": [
+                  {
+                    "uri": "ex:Produk_BahanInsulasi",
+                    "score": 0.3613,
+                    "matched_term": "Bahan insulasi"
+                  },
+                  {
+                    "uri": "ex:Produk_Karpet",
+                    "score": 0.2961,
+                    "matched_term": "karpet"
+                  }
+                ],
+                "abox_produk_lexical": 0.0
+              }
+            },
+            {
+              "text": "pirolisis",
+              "label": "PROSES_DAUR_ULANG",
+              "start_char": 196,
+              "end_char": 205,
+              "ner_sources": [
+                "LEXICON_DOMAIN"
+              ],
+              "er": {
+                "uri": "ex:Proses_Pirolisis",
+                "status": "NEW_ENTITY_DEDUPLICATED",
+                "method": "SBERT+LEXICAL_DEDUP",
+                "sbert_score": 1.0,
+                "lexical_overlap": 1.0,
+                "matched_term": "pirolisis",
+                "note": "Disatukan ke entitas baru kanonik 'pirolisis'"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id_artikel": "ART017",
+      "judul": "Apa saja yang Bisa Ditabung di Bank Sampah Kota Bandung?",
+      "sumber": "BandungBergerak.id (kutipan resmi Pemkot Bandung) & Portal Kota Bandung",
+      "tanggal_publikasi": "2022-02-22",
+      "url": "https://bandungbergerak.id/article/detail/2226/apa-saja-yang-bisa-ditabung-di-bank-sampah-kota-bandung",
+      "topik": "Penerimaan plastik Bank Sampah Induk Kota Bandung",
+      "target_pengujian": "NER; ER; RE",
+      "catatan_validasi": "Teks merujuk keterangan resmi Pemkot Bandung (terkonfirmasi di bandung.go.id 2024): Pet bersih/pet warna (PET), LD tutup galon/kresek (LDPE), dan PS bening (PS).",
+      "segmen": {
+        "teks_kutipan": {
+          "text": "Lokasi bank sampah induk di Kota Bandung ada tiga, yaitu Jalan Babakan Sari I No 64 Kecamatan Kiaracondong (081210635356), Jalan Sadang Tengah No 4 Kecamatan Coblong (081398125221), Jalan Hollis Bandung Barat (081223781970).",
+          "sentences": [
+            "Lokasi bank sampah induk di Kota Bandung ada tiga, yaitu Jalan Babakan Sari I No 64 Kecamatan Kiaracondong (081210635356), Jalan Sadang Tengah No 4 Kecamatan Coblong (081398125221), Jalan Hollis Bandung Barat (081223781970)."
+          ],
+          "entities_resolved": [
+            {
+              "text": "Kota Bandung",
+              "label": "KOTA",
+              "start_char": 28,
+              "end_char": 40,
+              "ner_sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:Kota_Bandung",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_ABOX",
+                "sbert_score": 1.0,
+                "matched_term": "Kota Bandung",
+                "top_candidates": [
+                  {
+                    "uri": "ex:Kota_Bandung",
+                    "score": 1.0,
+                    "matched_term": "Kota Bandung"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "Kecamatan Kiaracondong",
+              "label": "KECAMATAN",
+              "start_char": 84,
+              "end_char": 106,
+              "ner_sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:Kecamatan_Kiaracondong",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_ABOX",
+                "sbert_score": 1.0,
+                "margin": 0.1908,
+                "matched_term": "Kecamatan Kiaracondong",
+                "top_candidates": [
+                  {
+                    "uri": "ex:Kecamatan_Kiaracondong",
+                    "score": 1.0,
+                    "matched_term": "Kecamatan Kiaracondong"
+                  },
+                  {
+                    "uri": "ex:Kecamatan_BabakanCiparay",
+                    "score": 0.8092,
+                    "matched_term": "Kecamatan Babakan Ciparay"
+                  },
+                  {
+                    "uri": "ex:Kecamatan_BojongloaKaler",
+                    "score": 0.7889,
+                    "matched_term": "Kecamatan Bojongloa Kaler"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "Kecamatan Coblong",
+              "label": "KECAMATAN",
+              "start_char": 148,
+              "end_char": 165,
+              "ner_sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:Kecamatan_Coblong",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_ABOX",
+                "sbert_score": 1.0,
+                "margin": 0.3296,
+                "matched_term": "Kecamatan Coblong",
+                "top_candidates": [
+                  {
+                    "uri": "ex:Kecamatan_Coblong",
+                    "score": 1.0,
+                    "matched_term": "Kecamatan Coblong"
+                  },
+                  {
+                    "uri": "ex:Kecamatan_Batununggal",
+                    "score": 0.6704,
+                    "matched_term": "Kecamatan Batununggal"
+                  },
+                  {
+                    "uri": "ex:Kecamatan_Regol",
+                    "score": 0.6588,
+                    "matched_term": "Kecamatan Regol"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "teks_parafrasa": {
+          "text": "Bank Sampah Induk Babakan Sari berada di Kecamatan Kiaracondong dan menerima plastik PET, LDPE, serta PS. Bank Sampah Induk Sadang Serang berada di Kecamatan Coblong dan menerima plastik PET, LDPE, serta PS.",
+          "sentences": [
+            "Bank Sampah Induk Babakan Sari berada di Kecamatan Kiaracondong dan menerima plastik PET, LDPE, serta PS.",
+            "Bank Sampah Induk Sadang Serang berada di Kecamatan Coblong dan menerima plastik PET, LDPE, serta PS."
+          ],
+          "entities_resolved": [
+            {
+              "text": "Bank Sampah Induk Babakan Sari",
+              "label": "BANK_SAMPAH",
+              "start_char": 0,
+              "end_char": 30,
+              "ner_sources": [
+                "BERT(ORG)",
+                "GAZETTEER_ABOX",
+                "PATTERN_RULE"
+              ],
+              "er": {
+                "uri": "ex:BankSampah_BSI-BDG-01",
+                "status": "RESOLVED_SBERT_BLOCKED",
+                "method": "LOCATION_BLOCK(ex:Kecamatan_Kiaracondong)+PREFIX_NORM+SBERT",
+                "sbert_score": 1.0,
+                "margin": 0.0259,
+                "matched_term": "Bank Sampah Induk Babakan Sari",
+                "top_candidates": [
+                  {
+                    "uri": "ex:BankSampah_BSI-BDG-01",
+                    "score": 1.0,
+                    "matched_term": "Bank Sampah Induk Babakan Sari",
+                    "norm_term": "babakan sari",
+                    "kec_uri": "ex:Kecamatan_Kiaracondong",
+                    "kec_name": "Kiaracondong"
+                  },
+                  {
+                    "uri": "ex:BankSampah_BANDUNG23-0260",
+                    "score": 0.9741,
+                    "matched_term": "Bank Sampah Babakan Sari Giat",
+                    "norm_term": "babakan sari giat",
+                    "kec_uri": "ex:Kecamatan_Kiaracondong",
+                    "kec_name": "Kiaracondong"
+                  },
+                  {
+                    "uri": "ex:BankSampah_BANDUNG23-0279",
+                    "score": 0.4692,
+                    "matched_term": "Bank Sampah Binagkit",
+                    "norm_term": "binagkit",
+                    "kec_uri": "ex:Kecamatan_Kiaracondong",
+                    "kec_name": "Kiaracondong"
+                  },
+                  {
+                    "uri": "ex:BankSampah_BANDUNG23-0270",
+                    "score": 0.4689,
+                    "matched_term": "BANK SAMPAH DAHLIA",
+                    "norm_term": "dahlia",
+                    "kec_uri": "ex:Kecamatan_Kiaracondong",
+                    "kec_name": "Kiaracondong"
+                  }
+                ],
+                "note": "Cocok dalam blok lokasi ex:Kecamatan_Kiaracondong (A-Box: 'Bank Sampah Induk Babakan Sari')"
+              }
+            },
+            {
+              "text": "Kecamatan Kiaracondong",
+              "label": "KECAMATAN",
+              "start_char": 41,
+              "end_char": 63,
+              "ner_sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:Kecamatan_Kiaracondong",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_ABOX",
+                "sbert_score": 1.0,
+                "margin": 0.1908,
+                "matched_term": "Kecamatan Kiaracondong",
+                "top_candidates": [
+                  {
+                    "uri": "ex:Kecamatan_Kiaracondong",
+                    "score": 1.0,
+                    "matched_term": "Kecamatan Kiaracondong"
+                  },
+                  {
+                    "uri": "ex:Kecamatan_BabakanCiparay",
+                    "score": 0.8092,
+                    "matched_term": "Kecamatan Babakan Ciparay"
+                  },
+                  {
+                    "uri": "ex:Kecamatan_BojongloaKaler",
+                    "score": 0.7889,
+                    "matched_term": "Kecamatan Bojongloa Kaler"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 85,
+              "end_char": 88,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_PET",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "PET",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_PET",
+                    "score": 1.0,
+                    "matched_term": "PET"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.4313,
+                    "matched_term": "PS"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_Other",
+                    "score": 0.3507,
+                    "matched_term": "OTHER"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 90,
+              "end_char": 94,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_LDPE",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "LDPE",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_LDPE",
+                    "score": 1.0,
+                    "matched_term": "LDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_HDPE",
+                    "score": 0.6414,
+                    "matched_term": "HDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.4466,
+                    "matched_term": "PS"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "PS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 102,
+              "end_char": 104,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_PS",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "PS",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 1.0,
+                    "matched_term": "PS"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PP",
+                    "score": 0.7388,
+                    "matched_term": "PP"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_Other",
+                    "score": 0.6234,
+                    "matched_term": "OTHER"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "Bank Sampah Induk Sadang Serang",
+              "label": "BANK_SAMPAH",
+              "start_char": 106,
+              "end_char": 137,
+              "ner_sources": [
+                "BERT(ORG)",
+                "GAZETTEER_ABOX",
+                "PATTERN_RULE"
+              ],
+              "er": {
+                "uri": "ex:BankSampah_BSI-BDG-02",
+                "status": "RESOLVED_SBERT_BLOCKED",
+                "method": "LOCATION_BLOCK(ex:Kecamatan_Coblong)+PREFIX_NORM+SBERT",
+                "sbert_score": 1.0,
+                "margin": 0.2467,
+                "matched_term": "Bank Sampah Induk Sadang Serang",
+                "top_candidates": [
+                  {
+                    "uri": "ex:BankSampah_BSI-BDG-02",
+                    "score": 1.0,
+                    "matched_term": "Bank Sampah Induk Sadang Serang",
+                    "norm_term": "sadang serang",
+                    "kec_uri": "ex:Kecamatan_Coblong",
+                    "kec_name": "Coblong"
+                  },
+                  {
+                    "uri": "ex:BankSampah_BANDUNG23-0244",
+                    "score": 0.7533,
+                    "matched_term": "RW 11 Kelurahan Sadang Serang",
+                    "norm_term": "rw 11 kelurahan sadang serang",
+                    "kec_uri": "ex:Kecamatan_Coblong",
+                    "kec_name": "Coblong"
+                  },
+                  {
+                    "uri": "ex:BankSampah_BANDUNG23-0245",
+                    "score": 0.7274,
+                    "matched_term": "RW 15 Kelurahan Sadang Serang",
+                    "norm_term": "rw 15 kelurahan sadang serang",
+                    "kec_uri": "ex:Kecamatan_Coblong",
+                    "kec_name": "Coblong"
+                  },
+                  {
+                    "uri": "ex:BankSampah_BANDUNG23-0225",
+                    "score": 0.6079,
+                    "matched_term": "BS Kel. Lebak Siliwangi Damai",
+                    "norm_term": "bs kel. lebak siliwangi damai",
+                    "kec_uri": "ex:Kecamatan_Coblong",
+                    "kec_name": "Coblong"
+                  }
+                ],
+                "note": "Cocok dalam blok lokasi ex:Kecamatan_Coblong (A-Box: 'Bank Sampah Induk Sadang Serang')"
+              }
+            },
+            {
+              "text": "Kecamatan Coblong",
+              "label": "KECAMATAN",
+              "start_char": 148,
+              "end_char": 165,
+              "ner_sources": [
+                "BERT(GPE)",
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:Kecamatan_Coblong",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_ABOX",
+                "sbert_score": 1.0,
+                "margin": 0.3296,
+                "matched_term": "Kecamatan Coblong",
+                "top_candidates": [
+                  {
+                    "uri": "ex:Kecamatan_Coblong",
+                    "score": 1.0,
+                    "matched_term": "Kecamatan Coblong"
+                  },
+                  {
+                    "uri": "ex:Kecamatan_Batununggal",
+                    "score": 0.6704,
+                    "matched_term": "Kecamatan Batununggal"
+                  },
+                  {
+                    "uri": "ex:Kecamatan_Regol",
+                    "score": 0.6588,
+                    "matched_term": "Kecamatan Regol"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "PET",
+              "label": "JENIS_PLASTIK",
+              "start_char": 187,
+              "end_char": 190,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_PET",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "PET",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_PET",
+                    "score": 1.0,
+                    "matched_term": "PET"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.4313,
+                    "matched_term": "PS"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_Other",
+                    "score": 0.3507,
+                    "matched_term": "OTHER"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "LDPE",
+              "label": "JENIS_PLASTIK",
+              "start_char": 192,
+              "end_char": 196,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_LDPE",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "LDPE",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_LDPE",
+                    "score": 1.0,
+                    "matched_term": "LDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_HDPE",
+                    "score": 0.6414,
+                    "matched_term": "HDPE"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 0.4466,
+                    "matched_term": "PS"
+                  }
+                ]
+              }
+            },
+            {
+              "text": "PS",
+              "label": "JENIS_PLASTIK",
+              "start_char": 204,
+              "end_char": 206,
+              "ner_sources": [
+                "GAZETTEER_ABOX"
+              ],
+              "er": {
+                "uri": "ex:JenisPlastik_PS",
+                "status": "RESOLVED_ABOX_EXACT",
+                "method": "EXACT_SEARCH_TERMS",
+                "sbert_score": 1.0,
+                "matched_term": "PS",
+                "top_candidates": [
+                  {
+                    "uri": "ex:JenisPlastik_PS",
+                    "score": 1.0,
+                    "matched_term": "PS"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_PP",
+                    "score": 0.7388,
+                    "matched_term": "PP"
+                  },
+                  {
+                    "uri": "ex:JenisPlastik_Other",
+                    "score": 0.6234,
+                    "matched_term": "OTHER"
                   }
                 ]
               }

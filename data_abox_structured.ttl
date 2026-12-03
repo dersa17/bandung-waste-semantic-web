@@ -3042,6 +3042,20 @@ ex:BankSampah_BANDUNG23-0435 a ex:BankSampah ;
     schema:identifier "BANDUNG23-0435" ;
     schema:name "Harapan" .
 
+ex:BankSampah_BSI-BDG-01 a ex:BankSampah ;
+    ex:beradaDiKecamatan ex:Kecamatan_Kiaracondong ;
+    schema:address "Jl. Babakan Sari I No. 64" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Induk+Babakan+Sari%2C+Jl.+Babakan+Sari+I+No.+64%2C+Kecamatan+Kiaracondong%2C+Kota+Bandung"^^xsd:anyURI ;
+    schema:identifier "BSI-BDG-01" ;
+    schema:name "Bank Sampah Induk Babakan Sari" .
+
+ex:BankSampah_BSI-BDG-02 a ex:BankSampah ;
+    ex:beradaDiKecamatan ex:Kecamatan_Coblong ;
+    schema:address "Jl. Sadang Tengah No. 4" ;
+    schema:hasMap "https://www.google.com/maps/search/?api=1&query=Bank+Sampah+Induk+Sadang+Serang%2C+Jl.+Sadang+Tengah+No.+4%2C+Kecamatan+Coblong%2C+Kota+Bandung"^^xsd:anyURI ;
+    schema:identifier "BSI-BDG-02" ;
+    schema:name "Bank Sampah Induk Sadang Serang" .
+
 ex:JenisPlastik_HDPE a ex:HDPE ;
     ex:kodeResin 2 ;
     ex:memilikiContohProduk ex:Produk_Bangku,
