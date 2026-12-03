@@ -391,7 +391,7 @@ class EntityResolver:
         hasil_per_idx: dict[int, dict[str, Any]] = {}
 
         # Tahap 1: Resolve KOTA & KECAMATAN lebih dulu untuk Location Blocking BANK_SAMPAH
-        kec_terdeteksi: list[str] = []
+        kec_terdeteksi: list[tuple[int, int, str]] = []
         for idx, ent in enumerate(entitas_segmen):
             teks, lbl = ent["text"], ent["label"]
             if lbl == "KOTA":
@@ -421,7 +421,7 @@ class EntityResolver:
                         "matched_term": best["matched_term"],
                         "top_candidates": top,
                     }
-                    kec_terdeteksi.append(best["uri"])
+                    kec_terdeteksi.append((ent["start_char"], ent["end_char"], best["uri"]))
                 else:
                     hasil_per_idx[idx] = {
                         "uri": None,
@@ -432,7 +432,26 @@ class EntityResolver:
                         "top_candidates": top,
                     }
 
-        kec_block = kec_terdeteksi[0] if len(set(kec_terdeteksi)) == 1 else None
+        kec_unik_segmen = {u for _, _, u in kec_terdeteksi}
+        kec_block_segmen = next(iter(kec_unik_segmen)) if len(kec_unik_segmen) == 1 else None
+
+        # Batas rentang kalimat untuk Location Blocking per kalimat (mendukung paragraf multi-kecamatan)
+        rentang_kalimat: list[tuple[int, int]] = []
+        pos_awal = 0
+        for m_end in re.finditer(r"[.!?]+(?:\s+|$)", segmen_text):
+            rentang_kalimat.append((pos_awal, m_end.end()))
+            pos_awal = m_end.end()
+        if pos_awal < len(segmen_text):
+            rentang_kalimat.append((pos_awal, len(segmen_text)))
+
+        def _kec_untuk_posisi(char_pos: int) -> str | None:
+            for s_start, s_end in rentang_kalimat:
+                if s_start <= char_pos < s_end:
+                    kec_kal = {u for ks, _, u in kec_terdeteksi if s_start <= ks < s_end}
+                    if len(kec_kal) == 1:
+                        return next(iter(kec_kal))
+                    break
+            return kec_block_segmen
 
         # Tahap 2: Resolve KODE_RESIN & JENIS_PLASTIK (exact search_terms + SBERT + ortografi kimia)
         for idx, ent in enumerate(entitas_segmen):
@@ -547,6 +566,7 @@ class EntityResolver:
             if ent["label"] != "BANK_SAMPAH":
                 continue
             teks = ent["text"]
+            kec_block = _kec_untuk_posisi(ent["start_char"])
             top = self.index.rank_bank(teks, kec_uri_filter=kec_block, k=4)
             best = top[0]
             second = top[1] if len(top) > 1 else {"score": 0.0}

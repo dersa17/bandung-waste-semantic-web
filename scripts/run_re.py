@@ -91,7 +91,8 @@ def main() -> int:
     semua_triple_unik: dict[tuple[str, str, str], dict[str, Any]] = {}
     semua_blocked: list[dict[str, Any]] = []
 
-    print("[2] Menjalankan Relation Extraction pada 12 artikel (24 segmen)...\n")
+    n_art = len(er_data["artikel"])
+    print(f"[2] Menjalankan Relation Extraction pada {n_art} artikel ({n_art * 2} segmen)...\n")
     for art in er_data["artikel"]:
         aid = art["id_artikel"]
         entri = {k: v for k, v in art.items() if k != "segmen"}

@@ -151,7 +151,8 @@ def main() -> int:
     hasil_artikel: list[dict[str, Any]] = []
     status_counter: Counter = Counter()
 
-    print("[2] Menjalankan Entity Resolution pada 12 artikel (24 segmen)...\n")
+    n_art = len(ner_data["artikel"])
+    print(f"[2] Menjalankan Entity Resolution pada {n_art} artikel ({n_art * 2} segmen)...\n")
     for art in ner_data["artikel"]:
         aid = art["id_artikel"]
         entri = {k: v for k, v in art.items() if k != "segmen"}
