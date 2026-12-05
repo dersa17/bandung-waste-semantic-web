@@ -1,0 +1,36 @@
+# =============================================================================
+# KUERI 03 (FEDERATED — WIKIDATA) — 29 KECAMATAN BANDUNG + KOORDINAT PETA
+# Endpoint : http://localhost:3030/bandung_waste/query
+# Tujuan   : Menggabungkan jumlah bank sampah lokal pada 29 kecamatan Kota
+#            Bandung dengan titik koordinat geografis (wdt:P625) secara
+#            real-time dari Wikidata.
+# Optimasi : Klausa SERVICE menarik seluruh sub-wilayah Kota Bandung (wdt:P131
+#            wd:Q10389) dalam 1 permintaan HTTP saja (ramah rate-limit Wikidata),
+#            lalu digabungkan (join) di Fuseki dengan 29 kecamatan & 437 bank
+#            sampah lokal melalui jembatan owl:sameAs.
+# =============================================================================
+
+PREFIX ex:     <https://example.org/daurulang#>
+PREFIX schema: <https://schema.org/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX wd:     <http://www.wikidata.org/entity/>
+PREFIX wdt:    <http://www.wikidata.org/prop/direct/>
+
+SELECT ?namaKecamatan ?wdKecamatan ?koordinat
+       (COUNT(DISTINCT ?bank) AS ?jumlahBankSampah)
+WHERE {
+    # 1. Tarik koordinat kecamatan Kota Bandung dari Wikidata dalam 1 HTTP request
+    SERVICE <https://query.wikidata.org/sparql> {
+        ?wdKecamatan wdt:P131 wd:Q10389 ;
+                     wdt:P625 ?koordinat .
+    }
+
+    # 2. Gabungkan hasil Wikidata ke 29 kecamatan & 437 bank sampah di Fuseki lokal
+    ?kec a ex:Kecamatan ;
+         schema:name ?namaKecamatan ;
+         owl:sameAs ?wdKecamatan .
+    ?bank a ex:BankSampah ;
+          ex:beradaDiKecamatan ?kec .
+}
+GROUP BY ?namaKecamatan ?wdKecamatan ?koordinat
+ORDER BY DESC(?jumlahBankSampah) ?namaKecamatan

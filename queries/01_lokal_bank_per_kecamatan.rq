@@ -1,0 +1,23 @@
+# =============================================================================
+# KUERI 01 (LOKAL) — PERSEBARAN BANK SAMPAH PER KECAMATAN & DATA LOKAL FUSEKI
+# Endpoint : http://localhost:3030/bandung_waste/query
+# Tujuan   : Menampilkan 10 kecamatan teratas berdasarkan jumlah bank sampah
+#            pada Knowledge Graph lokal beserta tautan Wikidata (owl:sameAs).
+# =============================================================================
+
+PREFIX ex:     <https://example.org/daurulang#>
+PREFIX schema: <https://schema.org/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+
+SELECT ?namaKecamatan ?wdKecamatan (COUNT(DISTINCT ?bank) AS ?jumlahBankSampah)
+WHERE {
+    ?kec a ex:Kecamatan ;
+         schema:name ?namaKecamatan ;
+         owl:sameAs ?wdKecamatan .
+    ?bank a ex:BankSampah ;
+          ex:beradaDiKecamatan ?kec .
+    FILTER(STRSTARTS(STR(?wdKecamatan), "http://www.wikidata.org/entity/"))
+}
+GROUP BY ?namaKecamatan ?wdKecamatan
+ORDER BY DESC(?jumlahBankSampah) ?namaKecamatan
+LIMIT 10

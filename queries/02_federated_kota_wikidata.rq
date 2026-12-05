@@ -1,0 +1,35 @@
+# =============================================================================
+# KUERI 02 (FEDERATED — WIKIDATA) — PENGAYAAN PROFIL KOTA BANDUNG REAL-TIME
+# Endpoint : http://localhost:3030/bandung_waste/query
+# Tujuan   : Menggabungkan entitas lokal ex:Kota_Bandung (termasuk total
+#            29 kecamatan & 437 bank sampah lokal) dengan data real-time dari
+#            Wikidata (populasi wdt:P1082, situs resmi wdt:P856, koordinat
+#            wdt:P625) menggunakan klausa SERVICE (pola Slide 25).
+# =============================================================================
+
+PREFIX ex:     <https://example.org/daurulang#>
+PREFIX schema: <https://schema.org/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX wdt:    <http://www.wikidata.org/prop/direct/>
+
+SELECT ?namaKota ?wdKota ?populasi ?websiteResmi ?koordinat
+       (COUNT(DISTINCT ?kec) AS ?jumlahKecamatan)
+       (COUNT(DISTINCT ?bank) AS ?jumlahBankSampah)
+WHERE {
+    # 1. Ambil entitas Kota Bandung dan jembatan owl:sameAs ke Wikidata di Fuseki lokal
+    ex:Kota_Bandung schema:name ?namaKota ;
+                    owl:sameAs ?wdKota .
+    FILTER(STRSTARTS(STR(?wdKota), "http://www.wikidata.org/entity/"))
+
+    # 2. Tarik atribut real-time Kota Bandung dari Wikidata via SERVICE (bound-join)
+    SERVICE <https://query.wikidata.org/sparql> {
+        ?wdKota wdt:P1082 ?populasi ;
+                wdt:P856  ?websiteResmi ;
+                wdt:P625  ?koordinat .
+    }
+
+    # 3. Gabungkan dengan statistik kecamatan & bank sampah lokal di Fuseki
+    ?kec ex:bagianDariKota ex:Kota_Bandung .
+    ?bank ex:beradaDiKecamatan ?kec .
+}
+GROUP BY ?namaKota ?wdKota ?populasi ?websiteResmi ?koordinat

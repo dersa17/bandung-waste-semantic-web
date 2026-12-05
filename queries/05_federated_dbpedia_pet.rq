@@ -1,0 +1,30 @@
+# =============================================================================
+# KUERI 05 (FEDERATED — DBPEDIA, OPSIONAL) — ABSTRAK ENSIKLOPEDIA KATALOG
+# Endpoint : http://localhost:3030/bandung_waste/query
+# Tujuan   : Contoh Federated Query menuju endpoint DBpedia (https://dbpedia.org/sparql)
+#            untuk menarik abstrak ensiklopedia (dbo:abstract) bagi jenis plastik PET.
+# Catatan  : Server publik DBpedia (Virtuoso) terkadang mengalami latensi tinggi /
+#            timeout bergantung beban global; untuk demo real-time yang stabil,
+#            prioritaskan kueri 02–04 (Wikidata).
+# =============================================================================
+
+PREFIX ex:     <https://example.org/daurulang#>
+PREFIX schema: <https://schema.org/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX dbo:    <http://dbpedia.org/ontology/>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?namaLokal ?dbrUri ?labelDBpedia ?ringkasanDBpedia
+WHERE {
+    ex:JenisPlastik_PET schema:name ?namaLokal ;
+                        owl:sameAs ?dbrUri .
+    FILTER(STRSTARTS(STR(?dbrUri), "http://dbpedia.org/resource/"))
+
+    SERVICE <https://dbpedia.org/sparql> {
+        ?dbrUri rdfs:label ?labelDBpedia ;
+                dbo:abstract ?ringkasanDBpedia .
+        FILTER(LANG(?labelDBpedia) = "en")
+        FILTER(LANG(?ringkasanDBpedia) = "en")
+    }
+}
+LIMIT 1

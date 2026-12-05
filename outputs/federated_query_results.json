@@ -1,0 +1,402 @@
+{
+  "endpoint": "http://localhost:3030/bandung_waste/query",
+  "all_core_passed": true,
+  "queries": [
+    {
+      "id": "Q01_LOKAL_KECAMATAN",
+      "file": "queries/01_lokal_bank_per_kecamatan.rq",
+      "title": "Kueri Lokal: Top 10 Kecamatan berdasarkan Jumlah Bank Sampah",
+      "mode": "LOCAL_FUSEKI",
+      "required": true,
+      "status": "OK",
+      "row_count": 10,
+      "elapsed_ms": 57.3,
+      "variables": [
+        "namaKecamatan",
+        "wdKecamatan",
+        "jumlahBankSampah"
+      ],
+      "rows": [
+        {
+          "namaKecamatan": "Rancasari",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727852",
+          "jumlahBankSampah": "59"
+        },
+        {
+          "namaKecamatan": "Cibeunying Kidul",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727712",
+          "jumlahBankSampah": "37"
+        },
+        {
+          "namaKecamatan": "Astana Anyar",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727576",
+          "jumlahBankSampah": "27"
+        },
+        {
+          "namaKecamatan": "Cicendo",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727734",
+          "jumlahBankSampah": "27"
+        },
+        {
+          "namaKecamatan": "Coblong",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727781",
+          "jumlahBankSampah": "24"
+        },
+        {
+          "namaKecamatan": "Kiaracondong",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727807",
+          "jumlahBankSampah": "24"
+        },
+        {
+          "namaKecamatan": "Bojongloa Kidul",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727669",
+          "jumlahBankSampah": "21"
+        },
+        {
+          "namaKecamatan": "Ujung Berung",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727915",
+          "jumlahBankSampah": "19"
+        },
+        {
+          "namaKecamatan": "Batununggal",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727640",
+          "jumlahBankSampah": "18"
+        },
+        {
+          "namaKecamatan": "Lengkong",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727820",
+          "jumlahBankSampah": "17"
+        }
+      ]
+    },
+    {
+      "id": "Q02_FED_WIKIDATA_KOTA",
+      "file": "queries/02_federated_kota_wikidata.rq",
+      "title": "Federated Query (Wikidata): Profil Kota Bandung + Total 29 Kecamatan & 437 Bank Sampah",
+      "mode": "FEDERATED_WIKIDATA",
+      "required": true,
+      "status": "OK",
+      "row_count": 1,
+      "elapsed_ms": 131.5,
+      "variables": [
+        "namaKota",
+        "wdKota",
+        "populasi",
+        "websiteResmi",
+        "koordinat",
+        "jumlahKecamatan",
+        "jumlahBankSampah"
+      ],
+      "rows": [
+        {
+          "namaKota": "Bandung",
+          "wdKota": "http://www.wikidata.org/entity/Q10389",
+          "populasi": "2875673",
+          "websiteResmi": "http://bandung.go.id",
+          "koordinat": "Point(107.606944444 -6.921944444)",
+          "jumlahKecamatan": "29",
+          "jumlahBankSampah": "437"
+        }
+      ]
+    },
+    {
+      "id": "Q03_FED_WIKIDATA_KECAMATAN",
+      "file": "queries/03_federated_kecamatan_wikidata.rq",
+      "title": "Federated Query (Wikidata): 29 Kecamatan + Jumlah Bank Sampah + Koordinat Peta (wdt:P625)",
+      "mode": "FEDERATED_WIKIDATA",
+      "required": true,
+      "status": "OK",
+      "row_count": 29,
+      "elapsed_ms": 1086.1,
+      "variables": [
+        "namaKecamatan",
+        "wdKecamatan",
+        "koordinat",
+        "jumlahBankSampah"
+      ],
+      "rows": [
+        {
+          "namaKecamatan": "Rancasari",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727852",
+          "koordinat": "Point(107.674948279 -6.947987783)",
+          "jumlahBankSampah": "59"
+        },
+        {
+          "namaKecamatan": "Cibeunying Kidul",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727712",
+          "koordinat": "Point(107.644722222 -6.902222222)",
+          "jumlahBankSampah": "37"
+        },
+        {
+          "namaKecamatan": "Astana Anyar",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727576",
+          "koordinat": "Point(107.601111111 -6.936944444)",
+          "jumlahBankSampah": "27"
+        },
+        {
+          "namaKecamatan": "Cicendo",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727734",
+          "koordinat": "Point(107.580833333 -6.901388888)",
+          "jumlahBankSampah": "27"
+        },
+        {
+          "namaKecamatan": "Coblong",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727781",
+          "koordinat": "Point(107.616111111 -6.8875)",
+          "jumlahBankSampah": "24"
+        },
+        {
+          "namaKecamatan": "Kiaracondong",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727807",
+          "koordinat": "Point(107.65 -6.921944444)",
+          "jumlahBankSampah": "24"
+        },
+        {
+          "namaKecamatan": "Bojongloa Kidul",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727669",
+          "koordinat": "Point(107.597331685 -6.941248518)",
+          "jumlahBankSampah": "21"
+        },
+        {
+          "namaKecamatan": "Ujung Berung",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727915",
+          "koordinat": "Point(107.700555555 -6.911944444)",
+          "jumlahBankSampah": "19"
+        },
+        {
+          "namaKecamatan": "Batununggal",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727640",
+          "koordinat": "Point(107.636111111 -6.925277777)",
+          "jumlahBankSampah": "18"
+        },
+        {
+          "namaKecamatan": "Lengkong",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727820",
+          "koordinat": "Point(107.625277777 -6.935)",
+          "jumlahBankSampah": "17"
+        },
+        {
+          "namaKecamatan": "Sukasari",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727891",
+          "koordinat": "Point(107.582398859 -6.868162324)",
+          "jumlahBankSampah": "17"
+        },
+        {
+          "namaKecamatan": "Bandung Kidul",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727602",
+          "koordinat": "Point(107.626111111 -6.956944444)",
+          "jumlahBankSampah": "14"
+        },
+        {
+          "namaKecamatan": "Gedebage",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727790",
+          "koordinat": "Point(107.687370499 -6.962624048)",
+          "jumlahBankSampah": "14"
+        },
+        {
+          "namaKecamatan": "Arcamanik",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727562",
+          "koordinat": "Point(107.68 -6.913333333)",
+          "jumlahBankSampah": "13"
+        },
+        {
+          "namaKecamatan": "Antapani",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727541",
+          "koordinat": "Point(107.661944444 -6.907777777)",
+          "jumlahBankSampah": "12"
+        },
+        {
+          "namaKecamatan": "Cibiru",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727725",
+          "koordinat": "Point(107.71666667 -6.91666667)",
+          "jumlahBankSampah": "12"
+        },
+        {
+          "namaKecamatan": "Mandalajati",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727831",
+          "koordinat": "Point(107.676927688 -6.895056926)",
+          "jumlahBankSampah": "11"
+        },
+        {
+          "namaKecamatan": "Sukajadi",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727877",
+          "koordinat": "Point(107.588888888 -6.887222222)",
+          "jumlahBankSampah": "11"
+        },
+        {
+          "namaKecamatan": "Bandung Wetan",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727632",
+          "koordinat": "Point(107.620833333 -6.904722222)",
+          "jumlahBankSampah": "9"
+        },
+        {
+          "namaKecamatan": "Regol",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727865",
+          "koordinat": "Point(107.611111111 -6.938611111)",
+          "jumlahBankSampah": "9"
+        },
+        {
+          "namaKecamatan": "Cinambo",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727764",
+          "koordinat": "Point(107.693210562 -6.924249519)",
+          "jumlahBankSampah": "8"
+        },
+        {
+          "namaKecamatan": "Andir",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727508",
+          "koordinat": "Point(107.579444444 -6.913888888)",
+          "jumlahBankSampah": "6"
+        },
+        {
+          "namaKecamatan": "Bojongloa Kaler",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727658",
+          "koordinat": "Point(107.590277777 -6.932777777)",
+          "jumlahBankSampah": "6"
+        },
+        {
+          "namaKecamatan": "Panyileukan",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727839",
+          "koordinat": "Point(107.699670522 -6.935991699)",
+          "jumlahBankSampah": "5"
+        },
+        {
+          "namaKecamatan": "Sumur Bandung",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727901",
+          "koordinat": "Point(107.616944444 -6.916111111)",
+          "jumlahBankSampah": "5"
+        },
+        {
+          "namaKecamatan": "Buah Batu",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727683",
+          "koordinat": "Point(107.666140687 -6.960716349)",
+          "jumlahBankSampah": "4"
+        },
+        {
+          "namaKecamatan": "Cibeunying Kaler",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727698",
+          "koordinat": "Point(107.632222222 -6.898055555)",
+          "jumlahBankSampah": "4"
+        },
+        {
+          "namaKecamatan": "Babakan Ciparay",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727588",
+          "koordinat": "Point(107.577777777 -6.938611111)",
+          "jumlahBankSampah": "3"
+        },
+        {
+          "namaKecamatan": "Bandung Kulon",
+          "wdKecamatan": "http://www.wikidata.org/entity/Q1727617",
+          "koordinat": "Point(107.564444444 -6.935555555)",
+          "jumlahBankSampah": "1"
+        }
+      ]
+    },
+    {
+      "id": "Q04_FED_WIKIDATA_KATALOG",
+      "file": "queries/04_federated_plastik_proses_wikidata.rq",
+      "title": "Federated Query (Wikidata): 6 Jenis Plastik & 4 Proses Daur Ulang + Deskripsi & Wikipedia",
+      "mode": "FEDERATED_WIKIDATA",
+      "required": true,
+      "status": "OK",
+      "row_count": 10,
+      "elapsed_ms": 493.3,
+      "variables": [
+        "kategori",
+        "kodeResin",
+        "namaLokal",
+        "wdUri",
+        "labelGlobal",
+        "deskripsiGlobal",
+        "wikipediaUrl"
+      ],
+      "rows": [
+        {
+          "kategori": "JenisPlastik",
+          "kodeResin": "1",
+          "namaLokal": "Polyethylene Terephthalate",
+          "wdUri": "http://www.wikidata.org/entity/Q145863",
+          "labelGlobal": "polyethylene terephthalate",
+          "deskripsiGlobal": "type of polyester commonly used for bottles and clothing",
+          "wikipediaUrl": "https://en.wikipedia.org/wiki/Polyethylene_terephthalate"
+        },
+        {
+          "kategori": "JenisPlastik",
+          "kodeResin": "2",
+          "namaLokal": "High Density Polyethylene",
+          "wdUri": "http://www.wikidata.org/entity/Q2641430",
+          "labelGlobal": "high-density polyethylene",
+          "deskripsiGlobal": "class of polyethylenes",
+          "wikipediaUrl": "https://en.wikipedia.org/wiki/High-density_polyethylene"
+        },
+        {
+          "kategori": "JenisPlastik",
+          "kodeResin": "3",
+          "namaLokal": "Polyvinyl Chloride",
+          "wdUri": "http://www.wikidata.org/entity/Q146368",
+          "labelGlobal": "polyvinyl chloride",
+          "deskripsiGlobal": "synthetic plastic polymer",
+          "wikipediaUrl": "https://en.wikipedia.org/wiki/Polyvinyl_chloride"
+        },
+        {
+          "kategori": "JenisPlastik",
+          "kodeResin": "4",
+          "namaLokal": "Low Density Polyethylene",
+          "wdUri": "http://www.wikidata.org/entity/Q2033818",
+          "labelGlobal": "low-density polyethylene",
+          "deskripsiGlobal": "polymer",
+          "wikipediaUrl": "https://en.wikipedia.org/wiki/Low-density_polyethylene"
+        },
+        {
+          "kategori": "JenisPlastik",
+          "kodeResin": "5",
+          "namaLokal": "Polypropylene",
+          "wdUri": "http://www.wikidata.org/entity/Q146174",
+          "labelGlobal": "polypropylene",
+          "deskripsiGlobal": "polymer",
+          "wikipediaUrl": "https://en.wikipedia.org/wiki/Polypropylene"
+        },
+        {
+          "kategori": "JenisPlastik",
+          "kodeResin": "6",
+          "namaLokal": "Polystyrene",
+          "wdUri": "http://www.wikidata.org/entity/Q146243",
+          "labelGlobal": "polystyrene",
+          "deskripsiGlobal": "thermoplastic polymer of styrene",
+          "wikipediaUrl": "https://en.wikipedia.org/wiki/Polystyrene"
+        },
+        {
+          "kategori": "ProsesDaurUlang",
+          "namaLokal": "compression molding",
+          "wdUri": "http://www.wikidata.org/entity/Q940262",
+          "labelGlobal": "compression molding",
+          "deskripsiGlobal": "method of molding",
+          "wikipediaUrl": "https://en.wikipedia.org/wiki/Compression_molding"
+        },
+        {
+          "kategori": "ProsesDaurUlang",
+          "namaLokal": "ekstrusi",
+          "wdUri": "http://www.wikidata.org/entity/Q2738101",
+          "labelGlobal": "Plastics extrusion",
+          "deskripsiGlobal": "manufacturing method",
+          "wikipediaUrl": "https://en.wikipedia.org/wiki/Plastic_extrusion"
+        },
+        {
+          "kategori": "ProsesDaurUlang",
+          "namaLokal": "injection molding",
+          "wdUri": "http://www.wikidata.org/entity/Q260606",
+          "labelGlobal": "injection molding",
+          "deskripsiGlobal": "injection molding process",
+          "wikipediaUrl": "https://en.wikipedia.org/wiki/Injection_moulding"
+        },
+        {
+          "kategori": "ProsesDaurUlang",
+          "namaLokal": "pirolisis",
+          "wdUri": "http://www.wikidata.org/entity/Q176848",
+          "labelGlobal": "pyrolysis",
+          "deskripsiGlobal": "thermal decomposition of materials at elevated temperatures in an inert atmosphere",
+          "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyrolysis"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+# =============================================================================
+# KUERI 04 (FEDERATED — WIKIDATA) — KATALOG PLASTIK & PROSES DAUR ULANG
+# Endpoint : http://localhost:3030/bandung_waste/query
+# Tujuan   : Menggabungkan katalog lokal (6 jenis plastik kode 1–6 & 4 proses
+#            daur ulang standar) dengan label global, deskripsi ringkas, serta
+#            tautan artikel Wikipedia resmi secara real-time dari Wikidata.
+# Optimasi : Klausa VALUES di dalam SERVICE mengirim 1 permintaan batch tunggal
+#            (bukan 10 permintaan terpisah) sehingga jauh lebih cepat dan ramah
+#            terhadap batas 1 RPS Wikidata, lalu di-join di Fuseki via owl:sameAs.
+# =============================================================================
+
+PREFIX ex:       <https://example.org/daurulang#>
+PREFIX schema:   <https://schema.org/>
+PREFIX owl:      <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs:     <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd:       <http://www.wikidata.org/entity/>
+PREFIX wdschema: <http://schema.org/>
+
+SELECT ?kategori ?kodeResin ?namaLokal ?wdUri ?labelGlobal ?deskripsiGlobal ?wikipediaUrl
+WHERE {
+    # 1. Tarik metadata global 6 polimer & 4 proses daur ulang dalam 1 HTTP request
+    SERVICE <https://query.wikidata.org/sparql> {
+        VALUES ?wdUri {
+            wd:Q145863 wd:Q2641430 wd:Q146368 wd:Q2033818 wd:Q146174 wd:Q146243
+            wd:Q2738101 wd:Q940262 wd:Q260606 wd:Q176848
+        }
+        ?wdUri rdfs:label ?labelGlobal ;
+               wdschema:description ?deskripsiGlobal .
+        FILTER(LANG(?labelGlobal) = "en")
+        FILTER(LANG(?deskripsiGlobal) = "en")
+        ?wikipediaUrl wdschema:about ?wdUri ;
+                      wdschema:isPartOf <https://en.wikipedia.org/> .
+    }
+
+    # 2. Gabungkan dengan entitas katalog lokal di Fuseki melalui jembatan owl:sameAs
+    {
+        ?ent ex:kodeResin ?kodeResin ;
+             schema:name ?namaLokal ;
+             owl:sameAs ?wdUri .
+        BIND("JenisPlastik" AS ?kategori)
+    }
+    UNION
+    {
+        ?ent a ex:ProsesDaurUlang ;
+             schema:name ?namaLokal ;
+             owl:sameAs ?wdUri .
+        BIND("ProsesDaurUlang" AS ?kategori)
+    }
+}
+ORDER BY ?kategori ?kodeResin ?namaLokal
