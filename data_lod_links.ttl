@@ -1,0 +1,57 @@
+@prefix ex: <https://example.org/daurulang#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+
+# =============================================================================
+# Linked Open Data (LOD) Links — owl:sameAs Terverifikasi (Tahap 3.1)
+# Menautkan individu lokal pada data_abox.ttl ke Wikidata & DBpedia.
+# =============================================================================
+
+# --- 1. Kota (1 individu) ---
+ex:Kota_Bandung owl:sameAs wd:Q10389, dbr:Bandung .
+
+# --- 2. Kecamatan di Kota Bandung (29 individu) ---
+ex:Kecamatan_Andir owl:sameAs wd:Q1727508 .
+ex:Kecamatan_Antapani owl:sameAs wd:Q1727541 .
+ex:Kecamatan_Arcamanik owl:sameAs wd:Q1727562 .
+ex:Kecamatan_AstanaAnyar owl:sameAs wd:Q1727576 .
+ex:Kecamatan_BabakanCiparay owl:sameAs wd:Q1727588 .
+ex:Kecamatan_BandungKidul owl:sameAs wd:Q1727602 .
+ex:Kecamatan_BandungKulon owl:sameAs wd:Q1727617 .
+ex:Kecamatan_BandungWetan owl:sameAs wd:Q1727632 .
+ex:Kecamatan_Batununggal owl:sameAs wd:Q1727640 .
+ex:Kecamatan_BojongloaKaler owl:sameAs wd:Q1727658 .
+ex:Kecamatan_BojongloaKidul owl:sameAs wd:Q1727669 .
+ex:Kecamatan_BuahBatu owl:sameAs wd:Q1727683 .
+ex:Kecamatan_CibeunyingKaler owl:sameAs wd:Q1727698 .
+ex:Kecamatan_CibeunyingKidul owl:sameAs wd:Q1727712 .
+ex:Kecamatan_Cibiru owl:sameAs wd:Q1727725 .
+ex:Kecamatan_Cicendo owl:sameAs wd:Q1727734 .
+ex:Kecamatan_Cinambo owl:sameAs wd:Q1727764 .
+ex:Kecamatan_Coblong owl:sameAs wd:Q1727781 .
+ex:Kecamatan_Gedebage owl:sameAs wd:Q1727790 .
+ex:Kecamatan_Kiaracondong owl:sameAs wd:Q1727807 .
+ex:Kecamatan_Lengkong owl:sameAs wd:Q1727820 .
+ex:Kecamatan_Mandalajati owl:sameAs wd:Q1727831 .
+ex:Kecamatan_Panyileukan owl:sameAs wd:Q1727839 .
+ex:Kecamatan_Rancasari owl:sameAs wd:Q1727852 .
+ex:Kecamatan_Regol owl:sameAs wd:Q1727865 .
+ex:Kecamatan_Sukajadi owl:sameAs wd:Q1727877 .
+ex:Kecamatan_Sukasari owl:sameAs wd:Q1727891 .
+ex:Kecamatan_SumurBandung owl:sameAs wd:Q1727901 .
+ex:Kecamatan_UjungBerung owl:sameAs wd:Q1727915 .
+
+# --- 3. Jenis Plastik / Polimer Kode Resin 1-6 (6 individu) ---
+ex:JenisPlastik_PET owl:sameAs wd:Q145863, dbr:Polyethylene_terephthalate .
+ex:JenisPlastik_HDPE owl:sameAs wd:Q2641430, dbr:High-density_polyethylene .
+ex:JenisPlastik_PVC owl:sameAs wd:Q146368, dbr:Polyvinyl_chloride .
+ex:JenisPlastik_LDPE owl:sameAs wd:Q2033818, dbr:Low-density_polyethylene .
+ex:JenisPlastik_PP owl:sameAs wd:Q146174, dbr:Polypropylene .
+ex:JenisPlastik_PS owl:sameAs wd:Q146243, dbr:Polystyrene .
+
+# --- 4. Proses Daur Ulang Standar (4 individu) ---
+ex:Proses_Ekstrusi owl:sameAs wd:Q2738101, dbr:Plastic_extrusion .
+ex:Proses_CompressionMolding owl:sameAs wd:Q940262, dbr:Compression_molding .
+ex:Proses_InjectionMolding owl:sameAs wd:Q260606, dbr:Injection_moulding .
+ex:Proses_Pirolisis owl:sameAs wd:Q176848, dbr:Pyrolysis .
