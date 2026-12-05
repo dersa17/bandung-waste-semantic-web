@@ -1,0 +1,42 @@
+# =============================================================================
+# TAHAP 3 (SUB-TAHAP 3.2) — KONFIGURASI APACHE JENA FUSEKI (PERSISTENT TDB)
+# Proyek : Sistem Katalog Daur Ulang Plastik & Pemetaan Bank Sampah Bandung
+# Server : Apache Jena Fuseki 2.4.1 (http://localhost:3030)
+# =============================================================================
+
+@prefix :        <http://base/#> .
+@prefix fuseki:  <http://jena.apache.org/fuseki#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tdb:     <http://jena.hpl.hp.com/2008/tdb#> .
+@prefix ja:      <http://jena.hpl.hp.com/2005/11/Assembler#> .
+
+# Konfigurasi global server Fuseki
+[] rdf:type fuseki:Server ;
+   # PENTING: Mengizinkan Federated Query (klausa SERVICE ke Wikidata & DBpedia)
+   ja:context [ ja:cxtName "arq:serviceAllowed" ; ja:cxtValue "true" ] ;
+   # Batas waktu tunggu eksekusi kueri lintas-server (30.000 ms = 30 detik)
+   ja:context [ ja:cxtName "arq:queryTimeout" ; ja:cxtValue "30000" ] ;
+   # Daftarkan service/endpoint dataset proyek
+   fuseki:services (
+       :service_bandung_waste
+   ) .
+
+# Definisi layanan SPARQL untuk dataset /bandung_waste (Mode Eksplisit / Non-Reasoning)
+# Catatan: Di Tahap 4 nanti akan ditambahkan endpoint pembanding dengan Reasoner.
+:service_bandung_waste rdf:type fuseki:Service ;
+    rdfs:label                        "Bandung Waste Semantic Web (TDB Persistent)" ;
+    fuseki:name                       "bandung_waste" ;
+    fuseki:serviceQuery               "query" ;
+    fuseki:serviceQuery               "sparql" ;
+    fuseki:serviceUpdate              "update" ;
+    fuseki:serviceUpload              "upload" ;
+    fuseki:serviceReadWriteGraphStore "data" ;
+    fuseki:serviceReadGraphStore      "get" ;
+    fuseki:dataset                    :dataset_bandung_waste ;
+    .
+
+# Penyimpanan graf persisten berbasis Apache Jena TDB (data tidak hilang saat server dimatikan)
+:dataset_bandung_waste rdf:type tdb:DatasetTDB ;
+    tdb:location "fuseki/databases/bandung_waste" ;
+    .
